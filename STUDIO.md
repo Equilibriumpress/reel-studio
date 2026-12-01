@@ -29,3 +29,6 @@ Node 22: npm install, npm run dev. Production: npm run build. In GitHub Settings
 
 ## Next validation
 Build, load on Safari and Chromium, export a silent and a voiced 13-second sample, inspect resolution, frame cadence, playback, audio and first frame. Then refine one editorial and one cartoon style using cleared original artwork before promoting either to a master. No automatic test workflow.
+
+## GitHub catalog
+Commit portable, rights-cleared project JSON to `projects/` (unique project id per production). Catalog projects are bundled on build and appear automatically in the browser library. Existing local edits are preserved; restore a published version as a separate copy from Projects. The included editorial study is a preliminary procedural sample, not an approved master.

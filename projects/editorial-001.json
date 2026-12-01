@@ -1,0 +1,50 @@
+{
+  "id": "reelcraft-editorial-001",
+  "title": "ReelCraft / Editorial motion study",
+  "brief": "Original browser motion proof. Assess timing, palette, composition and caption placement. Not a finished editorial film.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "editorial",
+    "name": "Mixed Media Editorial",
+    "bg": "#e8d8ba",
+    "ink": "#172e36",
+    "accent": "#c54f32",
+    "description": "Paper cutouts, archival assets, marks",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "One visual idea per beat. Keep captions within safe area.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Every story starts\nwith a question.",
+      "caption": "A visual study in motion.",
+      "seconds": 4,
+      "transition": "cut"
+    },
+    {
+      "id": "s02",
+      "title": "Look closer.",
+      "caption": "Observe the change in detail.",
+      "seconds": 5,
+      "transition": "fade"
+    },
+    {
+      "id": "s03",
+      "title": "A new perspective.",
+      "caption": "Make every frame count.",
+      "seconds": 4,
+      "transition": "fade"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original procedural style study.",
+  "keywords": "motion design, editorial",
+  "approved": false
+}
