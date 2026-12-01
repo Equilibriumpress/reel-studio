@@ -1,0 +1,72 @@
+{
+  "id": "reelcraft-character-002",
+  "edition": 2,
+  "title": "Minimal Character Animation / Different Reactions · 2.0",
+  "brief": "Original 3-shot illustrated production candidate, no AI or external media. ",
+  "production": {
+    "route": "original",
+    "goal": "Demonstrate Minimal Character Animation through a clear three-shot progression.",
+    "risk": "Check framing, material depth and normal-speed rhythm."
+  },
+  "rights": "rights-cleared",
+  "style": {
+    "id": "character",
+    "name": "Minimal Character Animation",
+    "bg": "#eee2cc",
+    "ink": "#2b383b",
+    "accent": "#bb624b",
+    "description": "Edition 2 production candidate",
+    "version": 2,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Meaningful motion, layered composition, original material, readable hold.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "character-v2-1",
+      "title": "One situation",
+      "caption": "Two people experience the same moment.",
+      "seconds": 4,
+      "transition": "cut",
+      "camera": "hold",
+      "intent": "Two people experience the same moment.",
+      "shot": "Establish the subject",
+      "energy": 0.25,
+      "sfx": "none"
+    },
+    {
+      "id": "character-v2-2",
+      "title": "Two reactions",
+      "caption": "Their postures and expressions differ.",
+      "seconds": 5,
+      "transition": "wipe",
+      "camera": "push",
+      "intent": "Their postures and expressions differ.",
+      "shot": "Reveal the relationship",
+      "energy": 0.5,
+      "sfx": "tap"
+    },
+    {
+      "id": "character-v2-3",
+      "title": "A different view",
+      "caption": "The contrast is the story.",
+      "seconds": 5,
+      "transition": "fade",
+      "camera": "pull",
+      "intent": "The contrast is the story.",
+      "shot": "Resolve and hold",
+      "energy": 0.3,
+      "sfx": "none"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "score": true,
+  "feedback": [],
+  "description": "Original ReelCraft edition 2 candidate, not manually approved.",
+  "keywords": "minimal character animation, motion design",
+  "approved": false
+}

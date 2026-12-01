@@ -32,3 +32,13 @@ Build, load on Safari and Chromium, export a silent and a voiced 13-second sampl
 
 ## GitHub catalog
 Commit portable, rights-cleared project JSON to `projects/` (unique project id per production). Catalog projects are bundled on build and appear automatically in the browser library. Existing local edits are preserved; restore a published version as a separate copy from Projects. The included editorial study is a preliminary procedural sample, not an approved master.
+
+## Browser edition 0.2 — RCS-21–35
+- RCS-21/22: browser-specific procedures for all 26 departments and intent/style routing, editable action script. ChatGPT/GitHub remains the executor; no autonomous browser agents.
+- RCS-23: overview and bounded 30-sample/s seeking, pixel-change curve and centroid, not native-frame tracking or speech recognition. Audio RMS/peak on imported/mixed audio, not source-video speech or LUFS.
+- RCS-24–28: original path-based artwork, separate layered scene designs, material gradients, shadows, grain, camera push/pull/pan, wipe, manually timed word/viseme/speaker controls. 3D uses existing renderer. No mesh-deformation or painted reference-match claim.
+- RCS-29: editable word timing and caption overlay; scene SRT remains scene-level. RCS-30: original synthesized score/cues, energy control, fixed attenuation and peak/RMS measurement. No licensed music catalog or automatic beat/key analysis.
+- RCS-31: structural/creative review checklist, reading-rate flags and MP4 container metadata check. Manual visual playback/listening not performed by the build.
+- RCS-32: portable v0.2 ZIP, manifest, hashes, design, motion and editable preset. Requires explicit full licence terms; imported assets excluded pending rights review. Official checker not run. No generic cross-engine importer.
+- RCS-33/35: eight new edition-2 production candidates, separate IDs; eight original studies unchanged. Candidates require visual approval before becoming masters. Original documentary illustration, schematic cartography, manually timed silent cartoon; no archival footage or real route implied.
+- RCS-34: explicit container metadata verification added after MP4 encoding. Real H.264/AAC export/playback on Safari and Chromium remains unverified until run on a supported device. No extra test Actions.

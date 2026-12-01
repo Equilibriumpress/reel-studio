@@ -1,0 +1,72 @@
+{
+  "id": "reelcraft-diorama-002",
+  "edition": 2,
+  "title": "Paper Diorama Cinema / Beyond the Ridge · 2.0",
+  "brief": "Original 3-shot illustrated production candidate, no AI or external media. ",
+  "production": {
+    "route": "original",
+    "goal": "Demonstrate Paper Diorama Cinema through a clear three-shot progression.",
+    "risk": "Check framing, material depth and normal-speed rhythm."
+  },
+  "rights": "rights-cleared",
+  "style": {
+    "id": "diorama",
+    "name": "Paper Diorama Cinema",
+    "bg": "#dfc8a4",
+    "ink": "#263b40",
+    "accent": "#a55b35",
+    "description": "Edition 2 production candidate",
+    "version": 2,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Meaningful motion, layered composition, original material, readable hold.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "diorama-v2-1",
+      "title": "The valley",
+      "caption": "Observe the depth of the paper terrain.",
+      "seconds": 4,
+      "transition": "cut",
+      "camera": "hold",
+      "intent": "Observe the depth of the paper terrain.",
+      "shot": "Establish the subject",
+      "energy": 0.25,
+      "sfx": "none"
+    },
+    {
+      "id": "diorama-v2-2",
+      "title": "Through the pass",
+      "caption": "A narrow path leads toward the mountains.",
+      "seconds": 5,
+      "transition": "wipe",
+      "camera": "push",
+      "intent": "A narrow path leads toward the mountains.",
+      "shot": "Reveal the relationship",
+      "energy": 0.5,
+      "sfx": "tap"
+    },
+    {
+      "id": "diorama-v2-3",
+      "title": "Beyond the ridge",
+      "caption": "The foreground and distant ridge separate.",
+      "seconds": 5,
+      "transition": "fade",
+      "camera": "pull",
+      "intent": "The foreground and distant ridge separate.",
+      "shot": "Resolve and hold",
+      "energy": 0.3,
+      "sfx": "none"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "score": true,
+  "feedback": [],
+  "description": "Original ReelCraft edition 2 candidate, not manually approved.",
+  "keywords": "paper diorama cinema, motion design",
+  "approved": false
+}

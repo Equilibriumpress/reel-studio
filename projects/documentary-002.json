@@ -1,0 +1,72 @@
+{
+  "id": "reelcraft-documentary-002",
+  "edition": 2,
+  "title": "Still Motion Documentary / A Quiet Landscape · 2.0",
+  "brief": "Original 3-shot illustrated production candidate, no AI or external media. Original illustration rather than archival photography.",
+  "production": {
+    "route": "original",
+    "goal": "Demonstrate Still Motion Documentary through a clear three-shot progression.",
+    "risk": "Check framing, material depth and normal-speed rhythm."
+  },
+  "rights": "rights-cleared",
+  "style": {
+    "id": "documentary",
+    "name": "Still Motion Documentary",
+    "bg": "#242825",
+    "ink": "#eee0bf",
+    "accent": "#dca655",
+    "description": "Edition 2 production candidate",
+    "version": 2,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Meaningful motion, layered composition, original material, readable hold.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "documentary-v2-1",
+      "title": "A quiet morning",
+      "caption": "Original illustrated landscape, not archival imagery.",
+      "seconds": 4,
+      "transition": "cut",
+      "camera": "hold",
+      "intent": "Original illustrated landscape, not archival imagery.",
+      "shot": "Establish the subject",
+      "energy": 0.25,
+      "sfx": "none"
+    },
+    {
+      "id": "documentary-v2-2",
+      "title": "Along the trail",
+      "caption": "A slow camera move follows the trail.",
+      "seconds": 5,
+      "transition": "wipe",
+      "camera": "push",
+      "intent": "A slow camera move follows the trail.",
+      "shot": "Reveal the relationship",
+      "energy": 0.5,
+      "sfx": "tap"
+    },
+    {
+      "id": "documentary-v2-3",
+      "title": "The last light",
+      "caption": "Hold the final image and let the scene settle.",
+      "seconds": 5,
+      "transition": "fade",
+      "camera": "pull",
+      "intent": "Hold the final image and let the scene settle.",
+      "shot": "Resolve and hold",
+      "energy": 0.3,
+      "sfx": "none"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "score": true,
+  "feedback": [],
+  "description": "Original ReelCraft edition 2 candidate, not manually approved.",
+  "keywords": "still motion documentary, motion design",
+  "approved": false
+}

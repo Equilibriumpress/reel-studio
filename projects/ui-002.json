@@ -1,0 +1,72 @@
+{
+  "id": "reelcraft-ui-002",
+  "edition": 2,
+  "title": "UI Motion Cinema / A Clearer Workspace · 2.0",
+  "brief": "Original 3-shot illustrated production candidate, no AI or external media. ",
+  "production": {
+    "route": "original",
+    "goal": "Demonstrate UI Motion Cinema through a clear three-shot progression.",
+    "risk": "Check framing, material depth and normal-speed rhythm."
+  },
+  "rights": "rights-cleared",
+  "style": {
+    "id": "ui",
+    "name": "UI Motion Cinema",
+    "bg": "#1c2335",
+    "ink": "#e7ebf5",
+    "accent": "#8ba9ed",
+    "description": "Edition 2 production candidate",
+    "version": 2,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Meaningful motion, layered composition, original material, readable hold.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "ui-v2-1",
+      "title": "Collect",
+      "caption": "Start with one input.",
+      "seconds": 4,
+      "transition": "cut",
+      "camera": "hold",
+      "intent": "Start with one input.",
+      "shot": "Establish the subject",
+      "energy": 0.25,
+      "sfx": "none"
+    },
+    {
+      "id": "ui-v2-2",
+      "title": "Organise",
+      "caption": "Give the material a clear order.",
+      "seconds": 5,
+      "transition": "wipe",
+      "camera": "push",
+      "intent": "Give the material a clear order.",
+      "shot": "Reveal the relationship",
+      "energy": 0.5,
+      "sfx": "tap"
+    },
+    {
+      "id": "ui-v2-3",
+      "title": "Publish",
+      "caption": "Make the final action easy to see.",
+      "seconds": 5,
+      "transition": "fade",
+      "camera": "pull",
+      "intent": "Make the final action easy to see.",
+      "shot": "Resolve and hold",
+      "energy": 0.3,
+      "sfx": "none"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "score": true,
+  "feedback": [],
+  "description": "Original ReelCraft edition 2 candidate, not manually approved.",
+  "keywords": "ui motion cinema, motion design",
+  "approved": false
+}

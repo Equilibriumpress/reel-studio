@@ -1,0 +1,72 @@
+{
+  "id": "reelcraft-breakdown-002",
+  "edition": 2,
+  "title": "3D Object Breakdown / Rings in Motion · 2.0",
+  "brief": "Original 3-shot illustrated production candidate, no AI or external media. ",
+  "production": {
+    "route": "original",
+    "goal": "Demonstrate 3D Object Breakdown through a clear three-shot progression.",
+    "risk": "Check framing, material depth and normal-speed rhythm."
+  },
+  "rights": "rights-cleared",
+  "style": {
+    "id": "breakdown",
+    "name": "3D Object Breakdown",
+    "bg": "#101b2c",
+    "ink": "#f0e7ce",
+    "accent": "#65b3ce",
+    "description": "Edition 2 production candidate",
+    "version": 2,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Meaningful motion, layered composition, original material, readable hold.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "breakdown-v2-1",
+      "title": "Four metal rings",
+      "caption": "A rotating metal assembly.",
+      "seconds": 4,
+      "transition": "cut",
+      "camera": "hold",
+      "intent": "A rotating metal assembly.",
+      "shot": "Establish the subject",
+      "energy": 0.25,
+      "sfx": "none"
+    },
+    {
+      "id": "breakdown-v2-2",
+      "title": "Separate the parts",
+      "caption": "Spacing reveals the individual rings.",
+      "seconds": 5,
+      "transition": "wipe",
+      "camera": "push",
+      "intent": "Spacing reveals the individual rings.",
+      "shot": "Reveal the relationship",
+      "energy": 0.5,
+      "sfx": "tap"
+    },
+    {
+      "id": "breakdown-v2-3",
+      "title": "See the assembly",
+      "caption": "The rotating assembly shows their relationship.",
+      "seconds": 5,
+      "transition": "fade",
+      "camera": "pull",
+      "intent": "The rotating assembly shows their relationship.",
+      "shot": "Resolve and hold",
+      "energy": 0.3,
+      "sfx": "none"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "score": true,
+  "feedback": [],
+  "description": "Original ReelCraft edition 2 candidate, not manually approved.",
+  "keywords": "3d object breakdown, motion design",
+  "approved": false
+}
