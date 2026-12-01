@@ -42,3 +42,5 @@ Commit portable, rights-cleared project JSON to `projects/` (unique project id p
 - RCS-32: portable v0.2 ZIP, manifest, hashes, design, motion and editable preset. Requires explicit full licence terms; imported assets excluded pending rights review. Official checker not run. No generic cross-engine importer.
 - RCS-33/35: eight new edition-2 production candidates, separate IDs; eight original studies unchanged. Candidates require visual approval before becoming masters. Original documentary illustration, schematic cartography, manually timed silent cartoon; no archival footage or real route implied.
 - RCS-34: explicit container metadata verification added after MP4 encoding. Real H.264/AAC export/playback on Safari and Chromium remains unverified until run on a supported device. No extra test Actions.
+
+Edition 0.2 follow-up: edition filters and new-project duplication from v2 candidates; three-stage 3D assembly; timed SRT for explicit word tracks; nominal palette contrast review; upstream preset role and bounded ZIP import. These remain review candidates, not approved masters.
