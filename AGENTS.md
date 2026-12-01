@@ -1,0 +1,5 @@
+# ReelCraft browser production
+
+Preserve upstream skills and notices. Studio source lives in studio/. Read the relevant upstream skill for production concepts only; the native RAEA, private audio and Claude-specific commands do not apply. Use original browser code and cleared assets. No AI-generated images unless explicitly requested, no paid rendering, no test Actions.
+
+For new reels: use Producer intake, lock a style, plan shots, create or update a project JSON, review the highest-risk visual moment first, then a complete preview. Track approved and rejected feedback separately. Never silently change other projects or the master style. Export and commit project JSON, Motion.md and rights manifest for reproducibility. Use the existing browser renderer, preview and MP4 export. Do not claim a visual or codec check has passed without evidence. Use the GitHub Pages workflow only for build/deploy.
