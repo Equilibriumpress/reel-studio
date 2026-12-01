@@ -1,0 +1,50 @@
+{
+  "id": "reelcraft-cozy-001",
+  "title": "Cozy Cartoon Cinema / One more question",
+  "brief": "Original silent procedural motion study for Cozy Cartoon Cinema. Review animation, composition, timing and caption position. No external assets. Not an approved master. Basic character motion, not lip-synced or reference-matched.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "cozy",
+    "name": "Cozy Cartoon Cinema",
+    "bg": "#293d55",
+    "ink": "#f5d6b3",
+    "accent": "#e5a060",
+    "description": "Warm light, expressive illustrated characters",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "One visual idea per beat. Keep captions within safe area.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "cozy-s1",
+      "title": "Are you asleep?",
+      "caption": "A: Are you asleep?",
+      "seconds": 4,
+      "transition": "cut"
+    },
+    {
+      "id": "cozy-s2",
+      "title": "Not anymore.",
+      "caption": "B: Not anymore.",
+      "seconds": 4,
+      "transition": "fade"
+    },
+    {
+      "id": "cozy-s3",
+      "title": "Just one question.",
+      "caption": "A: What should we have for breakfast?",
+      "seconds": 5,
+      "transition": "fade"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original procedural style study: One more question",
+  "keywords": "cozy cartoon cinema, motion design",
+  "approved": false
+}

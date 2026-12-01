@@ -1,0 +1,50 @@
+{
+  "id": "reelcraft-breakdown-001",
+  "title": "3D Object Breakdown / Inside the mechanism",
+  "brief": "Original silent procedural motion study for 3D Object Breakdown. Review animation, composition, timing and caption position. No external assets. Not an approved master. ",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "breakdown",
+    "name": "3D Object Breakdown",
+    "bg": "#101b2c",
+    "ink": "#f0e7ce",
+    "accent": "#65b3ce",
+    "description": "Rotating physical objects",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "One visual idea per beat. Keep captions within safe area.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "breakdown-s1",
+      "title": "One object.\nFour parts.",
+      "caption": "A rotating assembly of metal rings.",
+      "seconds": 4,
+      "transition": "cut"
+    },
+    {
+      "id": "breakdown-s2",
+      "title": "Separate the layers",
+      "caption": "Watch the spacing change in three dimensions.",
+      "seconds": 6,
+      "transition": "fade"
+    },
+    {
+      "id": "breakdown-s3",
+      "title": "Back together",
+      "caption": "Observe the parts as the assembly turns.",
+      "seconds": 4,
+      "transition": "fade"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original procedural style study: Inside the mechanism",
+  "keywords": "3d object breakdown, motion design",
+  "approved": false
+}

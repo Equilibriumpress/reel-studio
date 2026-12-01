@@ -1,0 +1,50 @@
+{
+  "id": "reelcraft-documentary-001",
+  "title": "Still Motion Documentary / The shape of memory",
+  "brief": "Original silent procedural motion study for Still Motion Documentary. Review animation, composition, timing and caption position. No external assets. Not an approved master. Abstract placeholder artwork, not archival photography.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "documentary",
+    "name": "Still Motion Documentary",
+    "bg": "#242825",
+    "ink": "#eee0bf",
+    "accent": "#dca655",
+    "description": "Photographs, slow camera, serif text",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "One visual idea per beat. Keep captions within safe area.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "documentary-s1",
+      "title": "A moment\nheld in time",
+      "caption": "A quiet opening in warm tones.",
+      "seconds": 4,
+      "transition": "cut"
+    },
+    {
+      "id": "documentary-s2",
+      "title": "Look again",
+      "caption": "A slow camera move draws attention.",
+      "seconds": 5,
+      "transition": "fade"
+    },
+    {
+      "id": "documentary-s3",
+      "title": "What stays\nwith us",
+      "caption": "A restrained closing beat.",
+      "seconds": 4,
+      "transition": "fade"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original procedural style study: The shape of memory",
+  "keywords": "still motion documentary, motion design",
+  "approved": false
+}

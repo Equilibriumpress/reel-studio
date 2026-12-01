@@ -1,0 +1,50 @@
+{
+  "id": "reelcraft-ui-001",
+  "title": "UI Motion Cinema / A clearer interface",
+  "brief": "Original silent procedural motion study for UI Motion Cinema. Review animation, composition, timing and caption position. No external assets. Not an approved master. ",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "ui",
+    "name": "UI Motion Cinema",
+    "bg": "#1c2335",
+    "ink": "#e7ebf5",
+    "accent": "#8ba9ed",
+    "description": "Interface cards and depth",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "One visual idea per beat. Keep captions within safe area.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "ui-s1",
+      "title": "Start with less.",
+      "caption": "Three layered interface cards.",
+      "seconds": 4,
+      "transition": "cut"
+    },
+    {
+      "id": "ui-s2",
+      "title": "Focus on the task.",
+      "caption": "Subtle depth separates the components.",
+      "seconds": 5,
+      "transition": "fade"
+    },
+    {
+      "id": "ui-s3",
+      "title": "Bring order\nto the screen.",
+      "caption": "A restrained interface motion study.",
+      "seconds": 4,
+      "transition": "fade"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original procedural style study: A clearer interface",
+  "keywords": "ui motion cinema, motion design",
+  "approved": false
+}

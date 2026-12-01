@@ -1,0 +1,50 @@
+{
+  "id": "reelcraft-diorama-001",
+  "title": "Paper Diorama Cinema / Paper landscapes",
+  "brief": "Original silent procedural motion study for Paper Diorama Cinema. Review animation, composition, timing and caption position. No external assets. Not an approved master. ",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "diorama",
+    "name": "Paper Diorama Cinema",
+    "bg": "#dfc8a4",
+    "ink": "#263b40",
+    "accent": "#a55b35",
+    "description": "Layered paper, soft shadows, depth",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "One visual idea per beat. Keep captions within safe area.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "diorama-s1",
+      "title": "A landscape\nin layers",
+      "caption": "Five paper planes create depth.",
+      "seconds": 4,
+      "transition": "cut"
+    },
+    {
+      "id": "diorama-s2",
+      "title": "Follow the hills",
+      "caption": "The foreground moves faster.",
+      "seconds": 5,
+      "transition": "fade"
+    },
+    {
+      "id": "diorama-s3",
+      "title": "Beyond the ridge",
+      "caption": "Soft shadows separate the layers.",
+      "seconds": 4,
+      "transition": "fade"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original procedural style study: Paper landscapes",
+  "keywords": "paper diorama cinema, motion design",
+  "approved": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "reelcraft-cartography-001",
+  "title": "Cinematic Cartography / Across the hills",
+  "brief": "Original silent procedural motion study for Cinematic Cartography. Review animation, composition, timing and caption position. No external assets. Not an approved master. Schematic map, not a real route.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "cartography",
+    "name": "Cinematic Cartography",
+    "bg": "#d3ded2",
+    "ink": "#243f42",
+    "accent": "#c65d39",
+    "description": "Schematic routes, terrain and labels",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "One visual idea per beat. Keep captions within safe area.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "cartography-s1",
+      "title": "From here\nto there",
+      "caption": "A schematic route across contour lines.",
+      "seconds": 4,
+      "transition": "cut"
+    },
+    {
+      "id": "cartography-s2",
+      "title": "Follow the trail",
+      "caption": "Five stops appear along the route.",
+      "seconds": 5,
+      "transition": "fade"
+    },
+    {
+      "id": "cartography-s3",
+      "title": "The final ridge",
+      "caption": "A stylised terrain and route study.",
+      "seconds": 4,
+      "transition": "fade"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original procedural style study: Across the hills",
+  "keywords": "cinematic cartography, motion design",
+  "approved": false
+}

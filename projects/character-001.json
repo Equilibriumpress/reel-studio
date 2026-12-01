@@ -1,0 +1,50 @@
+{
+  "id": "reelcraft-character-001",
+  "title": "Minimal Character Animation / Two points of view",
+  "brief": "Original silent procedural motion study for Minimal Character Animation. Review animation, composition, timing and caption position. No external assets. Not an approved master. ",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "character",
+    "name": "Minimal Character Animation",
+    "bg": "#eee2cc",
+    "ink": "#2b383b",
+    "accent": "#bb624b",
+    "description": "Expressive gestures and timing",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "One visual idea per beat. Keep captions within safe area.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "character-s1",
+      "title": "Same situation.",
+      "caption": "Two people face the same moment.",
+      "seconds": 4,
+      "transition": "cut"
+    },
+    {
+      "id": "character-s2",
+      "title": "Different reactions.",
+      "caption": "Their gestures reveal different responses.",
+      "seconds": 5,
+      "transition": "fade"
+    },
+    {
+      "id": "character-s3",
+      "title": "Perspective matters.",
+      "caption": "A simple movement study.",
+      "seconds": 4,
+      "transition": "fade"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original procedural style study: Two points of view",
+  "keywords": "minimal character animation, motion design",
+  "approved": false
+}
