@@ -1,0 +1,1 @@
+Computed great-circle route using browser engine; no actual flight path claimed. Geocoding/routing provider unavailable in current environment. Build and actual frame/MP4 checks separate.

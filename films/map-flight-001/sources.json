@@ -1,0 +1,17 @@
+{
+  "source": "https://vliegpiet.nl/GreatCircleCalculator",
+  "airportCoordinates": {
+    "EHAM": [
+      4.7639,
+      52.3086
+    ],
+    "KJFK": [
+      -73.7781,
+      40.6413
+    ]
+  },
+  "verification": "published airport reference coordinates; no route provider queried",
+  "mapAttribution": "© OpenStreetMap contributors · OpenFreeMap",
+  "externalAssets": [],
+  "status": "review-draft"
+}

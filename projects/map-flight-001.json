@@ -1,0 +1,39 @@
+{
+  "id": "map-flight-001",
+  "renderer": "custom",
+  "series": "Map Route Cinema",
+  "revision": "1.0",
+  "thumbnailTime": 3,
+  "title": "Window Seat · Amsterdam to New York",
+  "brief": "Illustrative great-circle route from Amsterdam Schiphol to New York JFK, not an actual flight track or scheduled flight. Real airport coordinates and live OpenFreeMap globe.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "map-route-cinema",
+    "name": "MapLibre Route Cinema",
+    "bg": "#23394c",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Illustrative great-circle route from Amsterdam Schiphol to New York JFK, not an actual flight track or scheduled flight. Real airport coordinates and live OpenFreeMap globe.",
+    "version": 1,
+    "grain": 0,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Real airport coordinates; illustrative path; no timetable claim.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Amsterdam to New York",
+      "caption": "",
+      "seconds": 12
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Illustrative great-circle route from Amsterdam Schiphol to New York JFK, not an actual flight track or scheduled flight. Real airport coordinates and live OpenFreeMap globe.",
+  "keywords": "Amsterdam, New York, great circle, globe, route animation",
+  "approved": false
+}

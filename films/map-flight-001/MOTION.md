@@ -1,0 +1,2 @@
+# Across the Atlantic
+12 seconds. Globe perspective, progressive great-circle path, moving plane icon and arrival marker. Illustrative geometry rather than actual flight track. No estimated flight time. Live tiles must load; fail otherwise.
