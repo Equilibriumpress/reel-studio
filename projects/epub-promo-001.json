@@ -1,0 +1,57 @@
+{
+  "id": "epub-promo-001",
+  "renderer": "custom",
+  "series": "App Promotion Candidates",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "EPUB Studio · Your Books",
+  "brief": "Source-code-based interface storyboard; functions verified against Swift views. Illustrative content, not actual screenshots, route data or photographs. Approval requires real screen references.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "app-promotion-candidates",
+    "name": "App Promotion Candidates",
+    "bg": "#23394c",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Source-code-based interface storyboard; functions verified against Swift views. Illustrative content, not actual screenshots, route data or photographs. Approval requires real screen references.",
+    "version": 1,
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Reference-driven, action-linked animation; review actual frames.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Book library",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s2",
+      "title": "Page editor",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s3",
+      "title": "Preview and export",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s4",
+      "title": "End card",
+      "caption": "",
+      "seconds": 5
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Source-code-based interface storyboard; functions verified against Swift views. Illustrative content, not actual screenshots, route data or photographs. Approval requires real screen references.",
+  "keywords": "ReelCraft, motion design, app animation",
+  "approved": false
+}

@@ -1,0 +1,69 @@
+{
+  "id": "real-app-grammar-002",
+  "renderer": "custom",
+  "series": "Real App Motion",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Real App · Motion Grammar 2.0",
+  "brief": "Action-driven camera, message overshoot and scrolling, brand reveal, website highlight, data grouping, review status and end card. Original fictional content.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "real-app-motion",
+    "name": "Real App Motion",
+    "bg": "#23394c",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Action-driven camera, message overshoot and scrolling, brand reveal, website highlight, data grouping, review status and end card. Original fictional content.",
+    "version": 1,
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Reference-driven, action-linked animation; review actual frames.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Action follows chat",
+      "caption": "",
+      "seconds": 6
+    },
+    {
+      "id": "s2",
+      "title": "Brand reveal",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s3",
+      "title": "Website action",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s4",
+      "title": "Data grouping",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s5",
+      "title": "Review",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s6",
+      "title": "End card",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Action-driven camera, message overshoot and scrolling, brand reveal, website highlight, data grouping, review status and end card. Original fictional content.",
+  "keywords": "ReelCraft, motion design, app animation",
+  "approved": false
+}

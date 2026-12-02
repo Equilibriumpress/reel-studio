@@ -1,0 +1,1 @@
+Source-derived motion concepts; original code and illustrative data. No claim of actual screen recording or exact upstream reproduction. User approval pending.

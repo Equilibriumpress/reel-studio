@@ -1,0 +1,18 @@
+{
+  "id": "app-promotion",
+  "status": "candidate",
+  "version": "0.6.0",
+  "references": [
+    "waymarked-promo-001",
+    "windowseat-promo-001",
+    "epub-promo-001"
+  ],
+  "requirements": [
+    "Current actual app screenshots or recordings",
+    "Verified feature descriptions",
+    "Rights for displayed photographs and maps",
+    "Observed camera/reading rhythm",
+    "User approval and actual MP4 export"
+  ],
+  "noMasterApproval": true
+}
