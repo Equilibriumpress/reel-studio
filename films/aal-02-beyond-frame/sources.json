@@ -11,7 +11,7 @@
       "source": "https://raw.githubusercontent.com/mdn/interactive-examples/13024db581b08fae11a0ca229497198b9b0534e7/live-examples/media/cc0-videos/flower.mp4",
       "license": "CC0-1.0",
       "gitBlob": "bd91051dc5b10dc351ea06e5430dd335fb1ffb14",
-      "acquisition": "existing build prebuild, not yet verified"
+      "acquisition": "Existing Pages build 46956912376: verified exact Git blob hash and included flower.mp4 in uploaded artifact. Native decoder playback not verified."
     }
   ],
   "aiGenerated": false,

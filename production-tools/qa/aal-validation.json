@@ -1,0 +1,59 @@
+{
+  "scope": "Local numerical checks on exact Git blob copies of aal-physical.ts and aal-morph.ts compiled with TypeScript, with matching imported core mathematical functions. Not rendered frames or browser export.",
+  "sourceHashes": {
+    "motion/aal-physical.ts": "6062c296c710f8ec3ec14cb6e2c828c418ff15f2",
+    "motion/aal-morph.ts": "fc9c4a0730689c06000dd3d536d59d0d3faeaff5"
+  },
+  "cloth": {
+    "frames": 361,
+    "grid": [
+      28,
+      21
+    ],
+    "finite": true,
+    "pinsFixed": true,
+    "maxHorizontalStretchRatio": 1.139327922080003,
+    "deterministic": true,
+    "sha256": "4e24d056a5bf906c0b59fd963d09435918fa583c9ca1c3346d6418d0154519ce"
+  },
+  "domino": {
+    "frames": 361,
+    "activated": 24,
+    "allActivatedAtSimulationSeconds": 5.333333333333333,
+    "displayPlaybackRate": 0.65,
+    "deterministic": true,
+    "sha256": "a60a05dcc32013423d0321c1998f0f8b6f0ba31383eb05deb4a973eeaa18d052"
+  },
+  "flow": {
+    "frames": 451,
+    "particles": 2200,
+    "inBounds": true,
+    "deterministic": true,
+    "sha256": "7a6bf3a29e97176555c3bdbcffeb68514aa0e1cd4607e14793919d823d1ee86d"
+  },
+  "morph": {
+    "sampled": 11000,
+    "finite": true,
+    "cubeMaxError": 1.1102230246251565e-16,
+    "stopTimePassed": true
+  },
+  "media": {
+    "gitBlob": "bd91051dc5b10dc351ea06e5430dd335fb1ffb14",
+    "verified": true,
+    "inPagesArtifact": true,
+    "run": "https://github.com/Equilibriumpress/reel-studio/actions/runs/46956912376",
+    "browserDecode": "not_run"
+  },
+  "preservation": {
+    "upstreamFilesIdentical": 219,
+    "earlierProjectsUnchanged": 46,
+    "exporterUnchanged": true
+  },
+  "browser": {
+    "actualRenderedFrames": "not_run",
+    "webglShaderCompilation": "not_run",
+    "soundPlayback": "not_run",
+    "MP4Export": "not_run",
+    "safariIPad": "not_run"
+  }
+}

@@ -5,7 +5,7 @@
   "revision": "1.0",
   "thumbnailTime": 2,
   "title": "Echoes of Motion",
-  "brief": "A choreographed ribbon and moving spheres demonstrate actual time-sampled echoes, five-subframe motion blur and time remapping. Original drawn subject, no live-action claim.",
+  "brief": "A choreographed ribbon and moving spheres demonstrate actual time-sampled echoes, seven-subframe motion blur and time remapping. Original drawn subject, no live-action claim.",
   "rights": "rights-cleared",
   "style": {
     "id": "aal-04",
@@ -14,7 +14,7 @@
     "bg": "#172a3a",
     "ink": "#f9f0dd",
     "accent": "#e5c28c",
-    "description": "A choreographed ribbon and moving spheres demonstrate actual time-sampled echoes, five-subframe motion blur and time remapping. Original drawn subject, no live-action claim.",
+    "description": "A choreographed ribbon and moving spheres demonstrate actual time-sampled echoes, seven-subframe motion blur and time remapping. Original drawn subject, no live-action claim.",
     "grain": 0,
     "safeTop": 220,
     "safeBottom": 450,
@@ -45,7 +45,7 @@
   "voiceGain": 1,
   "musicGain": 0.18,
   "feedback": [],
-  "description": "A choreographed ribbon and moving spheres demonstrate actual time-sampled echoes, five-subframe motion blur and time remapping. Original drawn subject, no live-action claim.",
+  "description": "A choreographed ribbon and moving spheres demonstrate actual time-sampled echoes, seven-subframe motion blur and time remapping. Original drawn subject, no live-action claim.",
   "keywords": "echoes of motion, Temporal Motion Effects, motion design",
   "approved": false
 }

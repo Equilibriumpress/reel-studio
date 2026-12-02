@@ -1,6 +1,6 @@
 # Advanced Animation Lab · AAL-01–12
 
-Twelve source productions, 177 seconds total. Review candidates, no AI, no paid generation. Shared renderer and browser MP4 export retained. Real footage only in AAL02; all other visual models are original procedural illustrations.
+Twelve source productions, 174 seconds total. Review candidates, no AI, no paid generation. Shared renderer and browser MP4 export retained. Real footage only in AAL02; all other visual models are original procedural illustrations.
 
 | ID | Production | Method / limit |
 |---|---|---|
@@ -18,3 +18,7 @@ Twelve source productions, 177 seconds total. Review candidates, no AI, no paid 
 | 12 | Amsterdam Through the Centuries | Schematic city growth, not cadastral geometry |
 
 Actual WebGL shader compilation, visual evaluation, audio and MP4 checks are separate from source and build validation. No master approval claimed.
+
+
+## Evidence
+See [AAL numerical and source validation](../production-tools/qa/aal-validation.json). Native footage acquisition verified in existing Pages build 46956912376. No final browser MP4 or visual approval yet.
