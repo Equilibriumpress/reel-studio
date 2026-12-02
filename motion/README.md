@@ -16,3 +16,6 @@ Source: original claude-reel-studio at 91b7ce4f7d5f6c1f3fca32409f7483bf9318e676.
 - video.ts: prepared CFR frames and companion audio; native video seek preview only. No universal in-browser MP4 demux/decoder yet.
 - real-app.ts: independently authored approximations of the original component families; not pixel-equivalent. showcase.ts: twelve concept studies, not original private assets.
 - photoreal.ts: source-clip compositor and outlined title; requires external, explicitly approved media. No generator bundled.
+
+## 0.6 completion
+Native timestamp decoder (Mediabunny 1.66.5, MPL-2.0, https://github.com/Vanilagy/mediabunny) with explicit opt-in, trim/rate and primary audio scheduling. Original package notices remain intact; dependency licence/source links recorded. Real App v2 action-linked components and split compositing; source-based app promotion candidates. MapLibre optional DEM and globe icon. Actual device and visual verification remains separate. No generative media bundled.

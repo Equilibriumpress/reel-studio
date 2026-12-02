@@ -1,0 +1,71 @@
+{
+  "id": "moon-disappeared",
+  "series": "What If Cinema",
+  "status": "blocked-provider-and-cost-approval",
+  "title": [
+    "What if the Moon",
+    "disappeared?"
+  ],
+  "provider": "Higgsfield (not connected)",
+  "modelPreference": "Seedance 2.5 only if confirmed available",
+  "requestedResolution": "1080p",
+  "aspect": "9:16",
+  "durationPerShot": 5,
+  "generateAudio": true,
+  "costEstimate": null,
+  "approvedSpend": null,
+  "jobIds": [],
+  "science": [
+    "The Sun contributes to tides, so tides would remain without the Moon, but lunar tidal forcing would disappear.",
+    "Long-term changes in Earth's obliquity are possible, not immediate. Treat disappearance as an impossible hypothetical premise; no physical explosion mechanism is claimed."
+  ],
+  "references": [
+    "https://science.nasa.gov/moon/tides/",
+    "https://www.nasa.gov/podcasts/gravity-assist/gravity-assist-podcast-your-moon-questions-answered/"
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "name": "Setup",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. Earth's curved blue horizon in black space, the Moon illuminated above. The Moon fades out as an explicitly hypothetical visual convention, without debris or explosion. Slow push-in. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "Hypothetical disappearance",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Aftermath at the shore",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. A quiet coast under daylight. Time-compressed view of a modest tide moving up and down the beach; no giant wave, no tide stopping completely. Static camera. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "Solar tides would remain",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Night sky",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. A moonless night over an uninhabited coastal landscape. Stars remain visible, dark ocean horizon, slow pan. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "Less moonlight at night",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    }
+  ],
+  "publication": "Unpublished production brief. Do not create viewer project before approved generated clips are acquired."
+}

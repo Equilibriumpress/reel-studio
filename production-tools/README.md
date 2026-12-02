@@ -20,3 +20,8 @@ Source-portable context for this runtime, not a universal executable timeline. O
 ## Advanced media
 python production-tools/prepare_clip.py input.mp4 public/media/<film>/<revision> --source <source> --license <terms>
 Normalizes to 30fps numbered JPEG frames, extracts PCM audio, verifies inventory and writes source/frame hashes. Agent-side only; final browser MP4 remains unchanged. Inspect actual frame continuity, public asset rights, memory and sound. No AI provider is called by this script.
+
+## 0.6
+- `python production-tools/route_checked.py <origin> <destination> --mode walk --out <new.json> --provider-attribution <actual provider>`: invokes original route.py with explicit mode and caches source/provenance; optional --terrain. No fake geometry.
+- `python production-tools/qa_film.py projects/<id>.json <actual-export.mp4> --audio required --out <new-evidence-dir>`: original verifier and measure.py probe/cuts/frames. Optional observed ROI curve, --zones for original zone check. No extra Actions; manual review remains required.
+- `package_film.py` now invokes unchanged official upstream checker on a temporary directory before writing ZIP. Requires Node and explicit redistribution rights; not a universal executable timeline.

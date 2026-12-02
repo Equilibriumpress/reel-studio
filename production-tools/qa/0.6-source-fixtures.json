@@ -1,0 +1,56 @@
+{
+  "scope": "Local original upstream verifier checks on synthetic SOURCE clips only, not browser output.",
+  "originalVerifierGitBlob": "4fa934284c19ab2b8277a963d7b5ae882f004b1b",
+  "originalFiles": {
+    "same": 219,
+    "missing": 0,
+    "changed": 0
+  },
+  "fixtures": [
+    {
+      "name": "native-media-001/source.mp4",
+      "gitBlob": "cca180c0682f99cdb3fb5124d89f28f159f3063d",
+      "sha256": "33dd3f98ecc4fd547dc0274cc0c51b62547433a98f9e09aca7305a61f501429a",
+      "width": 96,
+      "height": 160,
+      "frames": 5,
+      "fps": 5,
+      "duration": 1,
+      "codec": "H.264",
+      "audio": "silent",
+      "technicalVerifier": "passed",
+      "checks": [
+        "file",
+        "container",
+        "video_stream",
+        "spec",
+        "audio_policy",
+        "duration",
+        "decode",
+        "seek"
+      ]
+    },
+    {
+      "name": "local synthetic AAC fixture (not committed)",
+      "sha256": "92d6bf74422aa1163a7b0d5742aa9705c4782872d09e314caf0a126bc2ecf66d",
+      "width": 96,
+      "height": 160,
+      "frames": 5,
+      "fps": 5,
+      "duration": 1,
+      "video": "H.264",
+      "audio": "AAC",
+      "integratedLufs": -21.6,
+      "truePeakDbtp": -14.4,
+      "technicalVerifier": "passed",
+      "note": "Loudness measured, not normalized to target"
+    }
+  ],
+  "browser": {
+    "status": "blocked",
+    "reason": "Chromium local navigation blocked; insecure blank context lacks WebCodecs and WebGL2; no network for dependencies or published Pages."
+  },
+  "finalOutput": {
+    "status": "not_run"
+  }
+}

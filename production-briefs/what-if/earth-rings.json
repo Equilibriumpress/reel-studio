@@ -1,0 +1,71 @@
+{
+  "id": "earth-rings",
+  "series": "What If Cinema",
+  "status": "blocked-provider-and-cost-approval",
+  "title": [
+    "What if Earth had",
+    "rings like Saturn?"
+  ],
+  "provider": "Higgsfield (not connected)",
+  "modelPreference": "Seedance 2.5 only if confirmed available",
+  "requestedResolution": "1080p",
+  "aspect": "9:16",
+  "durationPerShot": 5,
+  "generateAudio": true,
+  "costEstimate": null,
+  "approvedSpend": null,
+  "jobIds": [],
+  "science": [
+    "Planetary rings consist of many independently orbiting particles. Saturn's main rings are largely water ice.",
+    "This is a hypothetical ring system: exact radius, composition, brightness, and effects on Earth depend on assumptions."
+  ],
+  "references": [
+    "https://science.nasa.gov/saturn/facts/",
+    "https://science.nasa.gov/mission/cassini/faq/"
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "name": "Setup",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. A realistic blue Earth seen from orbit. A broad thin equatorial ring of countless rock and dust particles becomes visible in sunlight; preserve continent shape and consistent ring tilt. Slow orbit. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "Hypothetical ring system",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Change of perspective",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. View from a fictional coastal landscape near mid-latitudes. A pale ring arc spans the sky at a fixed orientation; gradual change in perspective as camera pans, not a rapidly moving ring. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "A new feature in the sky",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Aftermath",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. Earth in space, thin equatorial rings cast a subtle shadow across part of the globe; no invented climate catastrophe. Slow pullback. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "Effects depend on the rings",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    }
+  ],
+  "publication": "Unpublished production brief. Do not create viewer project before approved generated clips are acquired."
+}

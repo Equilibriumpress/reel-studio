@@ -82,3 +82,6 @@ Use original verify_export.py, zone_check.py, caption_check.py and measure.py on
 
 ## Advanced routes
 Map route: browser-skills/map-route/SKILL.md; real app: browser-skills/real-app/SKILL.md; photorealistic cinema: browser-skills/photorealistic-cinema/SKILL.md. These extend relevant department adapters. Explicit opt-in and costs for external AI generation.
+
+## 0.6 additions
+Native source decoder: motion/native-video.ts. Real App second-generation grammar: motion/app-motion-v2.ts and source-derived promotion candidates. MapLibre DEM and collision placement: motion/maplibre.ts; checked route preparation. What-if drafts: production-briefs/what-if. QA runner and upstream official package checker under production-tools. Consult COMPLETION-STATUS.md for actual evidence before claiming any phase complete.

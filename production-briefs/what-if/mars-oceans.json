@@ -1,0 +1,71 @@
+{
+  "id": "mars-oceans",
+  "series": "What If Cinema",
+  "status": "blocked-provider-and-cost-approval",
+  "title": [
+    "What if Mars had",
+    "oceans?"
+  ],
+  "provider": "Higgsfield (not connected)",
+  "modelPreference": "Seedance 2.5 only if confirmed available",
+  "requestedResolution": "1080p",
+  "aspect": "9:16",
+  "durationPerShot": 5,
+  "generateAudio": true,
+  "costEstimate": null,
+  "approvedSpend": null,
+  "jobIds": [],
+  "science": [
+    "Evidence supports ancient surface water on Mars. Ancient oceans are a hypothesis, not a confirmed reconstruction.",
+    "A persistent present-day ocean would require substantially different atmospheric and thermal conditions."
+  ],
+  "references": [
+    "https://science.nasa.gov/mars/facts/",
+    "https://science.nasa.gov/resource/mars-evolution-from-wet-to-dry/"
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "name": "Setup",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. A recognizable rusty Mars with northern lowlands, photographed-style planet view. Hypothetical blue surface water occupies part of the basin, with thin clouds under an assumed denser atmosphere. Slow orbit. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "Hypothetical warmer Mars",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Shoreline",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. Low red rocky terrain meets a blue ocean under hazy sky. Gentle shore waves, no vegetation or inhabitants. Slow lateral track. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "Water in the lowlands",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Aftermath",
+      "seconds": 5,
+      "prompt": "Hyper-realistic 3D science explainer, high-end CGI. Vertical frame with top fifth dark and empty for title. Wide orbital view of the same hypothetical ocean system, no Earth-like vegetation, preserve rust-colored highlands. Slow pullback. Consistent physically plausible scale, light direction and material across shots. Dramatic rim lighting. No text, no people, no logos. Sound: subtle cinematic environmental texture or designed space sonification, no music and no voices. Do not depict speculation as actual footage.",
+      "caption": "A different atmosphere would be needed",
+      "review": [
+        "Correct subject and event",
+        "No synthetic text or logos",
+        "Consistent scale and lighting",
+        "No false scientific claim",
+        "Actual audio and rights check"
+      ]
+    }
+  ],
+  "publication": "Unpublished production brief. Do not create viewer project before approved generated clips are acquired."
+}
