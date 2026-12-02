@@ -1,5 +1,5 @@
 import type {FilmFrame,FrameRequest} from '../../studio/film'
-import {createMapRoute,RouteSpec} from '../../motion/maplibre'
+import {createMapRoute,RouteSpec} from '../../motion/maplibre-compat'
 import data from './route.json'
 const map=createMapRoute(data as RouteSpec)
 export const prepare=()=>map.prepare()
