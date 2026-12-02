@@ -1,0 +1,16 @@
+{
+  "id": "aal-10",
+  "name": "Digital Stop Motion",
+  "version": 1,
+  "bg": "#142839",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "A tiny clay-like gardener plants, waters and watches a seedling grow. Quantized character poses, sculpted-looking materials and a handmade miniature set.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic time, clear educational model, no AI imagery.",
+  "history": [],
+  "status": "draft",
+  "duration": 15
+}

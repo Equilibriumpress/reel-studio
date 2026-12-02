@@ -1,0 +1,1 @@
+Original same-topology vertex interpolation using sphere-to-cube radial mapping, twist and taper. Normals recalculated per frame. No AI imagery or external runtime assets. Build and actual playback/export are separate checks.

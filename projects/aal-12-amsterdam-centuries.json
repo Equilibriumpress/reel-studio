@@ -1,0 +1,51 @@
+{
+  "id": "aal-12-amsterdam-centuries",
+  "renderer": "custom",
+  "series": "Advanced Animation Lab",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Amsterdam Through the Centuries",
+  "brief": "An original miniature city grows in three phases inspired by the documented seventeenth-century canal ring, nineteenth-century expansion and twentieth-century planned neighborhoods. Schematic architecture, not a historically georeferenced reconstruction.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "aal-12",
+    "name": "Architectural Growth Animation",
+    "version": 1,
+    "bg": "#142839",
+    "ink": "#f9f0dd",
+    "accent": "#e5c28c",
+    "description": "An original miniature city grows in three phases inspired by the documented seventeenth-century canal ring, nineteenth-century expansion and twentieth-century planned neighborhoods. Schematic architecture, not a historically georeferenced reconstruction.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Deterministic time, clear educational model, no AI imagery.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "17th century · canals",
+      "caption": "",
+      "seconds": 6
+    },
+    {
+      "id": "s2",
+      "title": "19th century · expansion",
+      "caption": "",
+      "seconds": 6
+    },
+    {
+      "id": "s3",
+      "title": "20th century · planning",
+      "caption": "",
+      "seconds": 6
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "An original miniature city grows in three phases inspired by the documented seventeenth-century canal ring, nineteenth-century expansion and twentieth-century planned neighborhoods. Schematic architecture, not a historically georeferenced reconstruction.",
+  "keywords": "amsterdam through the centuries, Architectural Growth Animation, motion design",
+  "approved": false
+}

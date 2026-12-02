@@ -91,3 +91,6 @@ For full product breakdown use `motion/premium-breakdown.js`, with original spec
 
 ## Additional original example productions
 Use direct `minimal-story.js` and `character-story.js` ports for original five-pattern and timed character engine examples. For advanced effects, type, and grades use the new reference films, keeping real-footage segmentation, measured reference matching and exact homography separate. Game Cinema imports the retained game simulation and original CC0 character files, but produces a noninteractive cinematic replay. All new films are candidates, not approved masters.
+
+## Advanced Animation Lab
+For new creature, continuous-camera, temporal effects, physics, microscopic, morphing, stop-motion, atmospheric and architecture projects, consult the corresponding `films/aal-*` and `motion/aal-*` modules. Use the actual skill references and source records. Preserve each new film as a review candidate until the user approves actual output. For live footage obtain rights-cleared original assets; build-time pinned CC0 acquisition in AAL02 is explicit and hash checked, not a new video-generation service.

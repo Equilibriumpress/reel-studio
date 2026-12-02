@@ -1,0 +1,1 @@
+Three.js miniature with procedural bump texture, articulated character groups and 12 fps stepped pose updates on the 30 fps timeline. Digital stop-motion approximation, not physical clay footage. No AI imagery or external runtime assets. Build and actual playback/export are separate checks.

@@ -1,0 +1,22 @@
+{
+  "id": "advanced-animation-lab",
+  "version": "1.0.0",
+  "status": "candidate",
+  "referenceProjects": [
+    "aal-01-whale",
+    "aal-02-beyond-frame",
+    "aal-03-journey-time",
+    "aal-04-echoes-motion",
+    "aal-05-ocean-currents",
+    "aal-06-art-of-fabric",
+    "aal-07-domino-effect",
+    "aal-08-human-cell",
+    "aal-09-metamorphosis",
+    "aal-10-little-things",
+    "aal-11-morning-highlands",
+    "aal-12-amsterdam-centuries"
+  ],
+  "approval": "pending",
+  "format": "1080×1920 · 30fps",
+  "notes": "Twelve independently authored technical studies; reuse methods, not a fixed visual template."
+}

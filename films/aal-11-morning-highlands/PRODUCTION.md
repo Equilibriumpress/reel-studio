@@ -1,0 +1,1 @@
+Genuine shader ray integration of density and approximate terrain occlusion at 540×960 internal resolution, upscaled to the unchanged 1080×1920 output. Artistic terrain and sunlight; no measured DEM or true multiple scattering. No AI imagery or external runtime assets. Build and actual playback/export are separate checks.

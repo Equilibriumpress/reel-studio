@@ -1,0 +1,1 @@
+Original staged architectural growth, based on City Archives descriptions. Rings, positions, individual houses and timing are artistic schematic approximations; no fabricated georeferenced history or claim of exact cadastral reconstruction. No AI imagery or external runtime assets. Build and actual playback/export are separate checks.

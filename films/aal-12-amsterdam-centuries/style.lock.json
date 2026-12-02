@@ -1,0 +1,16 @@
+{
+  "id": "aal-12",
+  "name": "Architectural Growth Animation",
+  "version": 1,
+  "bg": "#142839",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "An original miniature city grows in three phases inspired by the documented seventeenth-century canal ring, nineteenth-century expansion and twentieth-century planned neighborhoods. Schematic architecture, not a historically georeferenced reconstruction.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic time, clear educational model, no AI imagery.",
+  "history": [],
+  "status": "draft",
+  "duration": 18
+}

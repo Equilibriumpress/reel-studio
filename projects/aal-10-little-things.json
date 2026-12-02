@@ -1,0 +1,51 @@
+{
+  "id": "aal-10-little-things",
+  "renderer": "custom",
+  "series": "Advanced Animation Lab",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "The Little Things",
+  "brief": "A tiny clay-like gardener plants, waters and watches a seedling grow. Quantized character poses, sculpted-looking materials and a handmade miniature set.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "aal-10",
+    "name": "Digital Stop Motion",
+    "version": 1,
+    "bg": "#142839",
+    "ink": "#f9f0dd",
+    "accent": "#e5c28c",
+    "description": "A tiny clay-like gardener plants, waters and watches a seedling grow. Quantized character poses, sculpted-looking materials and a handmade miniature set.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Deterministic time, clear educational model, no AI imagery.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "A small seed",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s2",
+      "title": "A little water",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s3",
+      "title": "Something grows",
+      "caption": "",
+      "seconds": 5
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "A tiny clay-like gardener plants, waters and watches a seedling grow. Quantized character poses, sculpted-looking materials and a handmade miniature set.",
+  "keywords": "the little things, Digital Stop Motion, motion design",
+  "approved": false
+}

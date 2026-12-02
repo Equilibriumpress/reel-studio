@@ -30,3 +30,10 @@ Native timestamp decoder (Mediabunny 1.66.5, MPL-2.0, https://github.com/Vanilag
 - `crystal-replay.ts`: original game logic and reference routes, seeded offline replay, no multiplayer backend.
 - `cinema-score.ts`: original synthesized sound.
 Actual frames and export remain separate acceptance checks.
+
+## Advanced Animation Lab
+- `aal-common.ts`: reusable offscreen Three.js stage, explicit resource cleanup, material and orbit helpers.
+- `aal-physical.ts`: seeded fixed-step cloth, angular domino approximation, midpoint flow tracers with replay snapshots.
+- `aal-morph.ts`: same-topology morph, stepped stop-motion time and staggered growth.
+- `aal-volume.ts`: half-resolution ray-integrated fog and procedural height field.
+- `films/aal-*`: twelve independent review candidates. AAL02 uses real pinned CC0 video prepared in the existing build; no synthetic fallback. Other studies use original programmatic art and music. Scientific, geographic and physical simplifications are recorded in each production record. No extra Actions or exporter changes.

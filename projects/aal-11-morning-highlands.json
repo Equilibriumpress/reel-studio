@@ -1,0 +1,51 @@
+{
+  "id": "aal-11-morning-highlands",
+  "renderer": "custom",
+  "series": "Advanced Animation Lab",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Morning in the Highlands",
+  "brief": "A stylized Highland-inspired valley emerges through drifting volumetric fog. A ray-integrated density field, procedural terrain and sunlight create continuous atmospheric depth.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "aal-11",
+    "name": "Volumetric Cinema",
+    "version": 1,
+    "bg": "#142839",
+    "ink": "#f9f0dd",
+    "accent": "#e5c28c",
+    "description": "A stylized Highland-inspired valley emerges through drifting volumetric fog. A ray-integrated density field, procedural terrain and sunlight create continuous atmospheric depth.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Deterministic time, clear educational model, no AI imagery.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Before sunrise",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s2",
+      "title": "Across the valley",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s3",
+      "title": "Light through mist",
+      "caption": "",
+      "seconds": 5
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "A stylized Highland-inspired valley emerges through drifting volumetric fog. A ray-integrated density field, procedural terrain and sunlight create continuous atmospheric depth.",
+  "keywords": "morning in the highlands, Volumetric Cinema, motion design",
+  "approved": false
+}

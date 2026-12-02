@@ -1,0 +1,11 @@
+import * as T from 'three'
+// Ray-integrated fog over a procedural height field. Artistic atmosphere, not measured terrain.
+export function createVolume(){const renderer=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});renderer.setSize(540,960,false);renderer.setPixelRatio(1);const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,0,1),mat=new T.ShaderMaterial({uniforms:{clock:{value:0}},vertexShader:'varying vec2 vUV;void main(){vUV=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`
+varying vec2 vUV;uniform float clock;
+float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),f.x),mix(hash(i+vec2(0.,1.)),hash(i+1.),f.x),f.y);}
+float terrain(vec2 p){return 1.15*sin(p.x*.23)+1.4*sin(p.y*.17+p.x*.15)+.85*sin(p.y*.43-p.x*.27)+1.9*n(p*.19)+.5*n(p*.73)-1.9;}
+void main(){vec2 uv=vUV*2.-1.;uv.x*=.5625;vec3 ro=vec3(-1.5+clock*.18,3.1+clock*.035,8.-clock*.10),rd=normalize(vec3(uv.x,-.14+uv.y*.7,-1.1));vec3 sun=normalize(vec3(.48,.27,-.8));float glow=pow(max(0.,dot(rd,sun)),24.);vec3 sky=mix(vec3(.54,.65,.71),vec3(.12,.25,.39),smoothstep(-.1,.75,rd.y))+vec3(.6,.34,.12)*glow;vec3 col=vec3(0.);float trans=1.;float stepLen=.60;for(int i=0;i<70;i++){float d=(float(i)+.5)*stepLen;vec3 p=ro+rd*d;float h=terrain(p.xz);if(p.y<h){float s=terrain(p.xz+vec2(.15,0.))-h;float sz=terrain(p.xz+vec2(0.,.15))-h;vec3 normal=normalize(vec3(-s/.15,1.,-sz/.15));float l=.35+.65*max(dot(normal,sun),0.);vec3 rock=mix(vec3(.09,.19,.19),vec3(.33,.37,.31),n(p.xz*.7));col+=trans*rock*l;trans=0.;break;}float valley=max(0.,p.y-h);float rho=.13*exp(-valley*.57)*(.4+.9*n(p.xz*.18+vec2(clock*.05,0.)));float a=1.-exp(-rho*stepLen);vec3 fog=mix(vec3(.38,.51,.57),vec3(.87,.67,.40),glow*.85+.12);col+=trans*a*fog;trans*=1.-a;if(trans<.008)break;}col+=trans*sky;gl_FragColor=vec4(col,1.);
+#include <colorspace_fragment>
+}
+`});const geo=new T.PlaneGeometry(2,2),quad=new T.Mesh(geo,mat);quad.frustumCulled=false;scene.add(quad);return {draw(c:CanvasRenderingContext2D,t:number){mat.uniforms.clock.value=t;renderer.render(scene,camera);c.drawImage(renderer.domElement,0,0,1080,1920)},dispose(){geo.dispose();mat.dispose();renderer.dispose();renderer.forceContextLoss()}}}

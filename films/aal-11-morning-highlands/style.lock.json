@@ -1,0 +1,16 @@
+{
+  "id": "aal-11",
+  "name": "Volumetric Cinema",
+  "version": 1,
+  "bg": "#142839",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "A stylized Highland-inspired valley emerges through drifting volumetric fog. A ray-integrated density field, procedural terrain and sunlight create continuous atmospheric depth.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic time, clear educational model, no AI imagery.",
+  "history": [],
+  "status": "draft",
+  "duration": 15
+}

@@ -1,0 +1,16 @@
+{
+  "id": "aal-09",
+  "name": "Geometric Morphing",
+  "version": 1,
+  "bg": "#142839",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "One continuous 3D surface changes from sphere into cube and then a twisting architectural sculpture. Shared vertices deform through every intermediate form; no crossfade.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic time, clear educational model, no AI imagery.",
+  "history": [],
+  "status": "draft",
+  "duration": 15
+}
