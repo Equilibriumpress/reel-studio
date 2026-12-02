@@ -44,3 +44,7 @@ Commit portable, rights-cleared project JSON to `projects/` (unique project id p
 - RCS-34: explicit container metadata verification added after MP4 encoding. Real H.264/AAC export/playback on Safari and Chromium remains unverified until run on a supported device. No extra test Actions.
 
 Edition 0.2 follow-up: edition filters and new-project duplication from v2 candidates; three-stage 3D assembly; timed SRT for explicit word tracks; nominal palette contrast review; upstream preset role and bounded ZIP import. These remain review candidates, not approved masters.
+
+## Edition 0.3 — architecture correction RCS-36–41
+
+This section supersedes the older in-browser editor workflow above. ChatGPT produces videos by reading the actual upstream skills and 26 browser adapters. The viewer now only lists projects, previews, plays, exports MP4/PNG/SRT/JSON and displays publication material. Prior local IndexedDB projects remain accessible read-only. Original sixteen catalog studies remain unchanged. The new custom-film contract loads statically compiled project-specific modules from films/<id>/film.ts. Custom films own the complete frame and optional audio. Style candidates, approved master records and feedback live in library/. No approved master has been invented. The Last Train is the first custom-coded original production candidate with four separate scene functions and synthesized original audio. Build/deploy, normal-speed playback and AAC export are separate checks. No extra test workflows. See AGENTS.md and browser-skills/RUNTIME.md.

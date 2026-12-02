@@ -1,0 +1,19 @@
+{
+  "id": "illustrated-night-cinema",
+  "version": "1.0.0",
+  "status": "candidate",
+  "referenceProject": "the-last-train-001",
+  "palette": [
+    "#101f31",
+    "#354b62",
+    "#e5b16b",
+    "#f4e4c9"
+  ],
+  "rules": [
+    "Use original layered night illustrations",
+    "Keep a warm practical light source",
+    "Move foreground and background at different rates when travelling",
+    "Use restrained editorial typography"
+  ],
+  "review": "Awaiting user approval"
+}

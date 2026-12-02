@@ -1,0 +1,14 @@
+# Shared browser runtime
+
+The agent (ChatGPT) creates videos. ReelCraft is a read-only viewer/exporter. Read upstream creative instructions and the corresponding browser adapter. Never execute upstream native RAEA scripts as the standard workflow.
+
+## Authoring contract
+- projects/<id>.json is the catalog entry. Use a unique stable ID, renderer: custom, series, revision, thumbnailTime, existing Project fields, style lock and scenes with duration and caption. Use 1080×1920 at 30 fps; current shared exporter is fixed to this format.
+- films/<id>/film.ts exports draw(frame), optional async prepare(project), optional audio(context,project). Vite discovers modules at build time. The module owns all pixels and all creative timing. The viewer adds no text, transition or visual style except optional preview-only safe-zone guides. No dynamic eval, network-required media or user-uploaded code execution. Canvas transforms are in logical 1080×1920 coordinates. Use time and local from the frame, never Date.now, live RAF, random unseeded animation or CSS playback clocks. draw is deterministic and synchronous. prepare must be idempotent and reject failed required assets; decoded media must be ready before preview/export.
+- Canvas and SVG Path2D, original drawing, prepared raster assets and Three.js offscreen rendering are supported by the frame contract. If a new capability is needed, extend shared runtime generically, not a style-specific switch. Keep all project-specific scenes in the film module.
+- audio is a synchronous OfflineAudioContext scheduling hook, mixed with optional imported voice/music. No silent fallback when AAC fails. Include actual sound requirements and sources. Reuse shared MP4 export and metadata verifier.
+- projects are bundled read-only from GitHub; old JSON-only studies use the preserved legacy renderer. Local prior work remains in IndexedDB and is available as read-only archive.
+- Provide MOTION.md, sources.json and PRODUCTION.md beside the film; style and feedback live in library/. On user approval record actual commit and style version. No AI images, paid media, extra test Actions, or changes to unrelated films.
+
+## Review
+Use actual representative frames and normal-speed playback if available; state exactly which were inspected. Verify MP4 container plus actual playback and sound, particularly Safari/iPad. Do not equate Vite build with visual or audio verification.

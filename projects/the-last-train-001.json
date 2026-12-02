@@ -1,0 +1,65 @@
+{
+  "id": "the-last-train-001",
+  "renderer": "custom",
+  "series": "Small Cinematic Stories",
+  "revision": "1.0",
+  "thumbnailTime": 1.6,
+  "title": "The Last Train",
+  "brief": "A fictional, original 20-second illustrated night journey. Four bespoke scenes move from anticipation to motion, distance and arrival.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "night-train",
+    "name": "Illustrated Night Cinema",
+    "bg": "#101f31",
+    "ink": "#f4e4c9",
+    "accent": "#e5b16b",
+    "description": "Original layered nocturnal illustration with restrained editorial titles",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Cool night, warm human light, subject-driven camera movement and readable holds.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "platform",
+      "title": "The last train",
+      "caption": "The station is almost empty.",
+      "seconds": 5,
+      "intent": "Anticipation",
+      "shot": "A lit train enters a quiet platform"
+    },
+    {
+      "id": "departure",
+      "title": "And then we move",
+      "caption": "The town slips into the night.",
+      "seconds": 5,
+      "intent": "Momentum",
+      "shot": "Side view with passing foreground and distant town"
+    },
+    {
+      "id": "window",
+      "title": "Between places",
+      "caption": "For a moment, there is nothing to do.",
+      "seconds": 5,
+      "intent": "Stillness",
+      "shot": "Interior window with reflection and moving scenery"
+    },
+    {
+      "id": "arrival",
+      "title": "Almost home",
+      "caption": "One small light in the distance.",
+      "seconds": 5,
+      "intent": "Resolution",
+      "shot": "Wide view of a train reaching a lit station"
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "A quiet illustrated short about the last train home. Original artwork and a locally synthesized instrumental soundtrack.",
+  "keywords": "night train, animated short, cinematic illustration",
+  "approved": false
+}
