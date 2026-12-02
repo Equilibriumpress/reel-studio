@@ -52,5 +52,22 @@
   },
   "finalOutput": {
     "status": "not_run"
+  },
+  "motionPackage": {
+    "sourceCommit": "0a0e36bd1b683647501817726e18f5b7693d7c2c",
+    "hashes": {
+      "index": "df1e7893877a4b64f1610495caa2772dfdd3b75e",
+      "cli": "062a3e7e606c74e2151f67fd89eca97a85d5b141",
+      "schema": "8a5fac0ae1e20c4cc8b4357fcc893acf5fe53963"
+    },
+    "localHashesMatch": true,
+    "test": {
+      "status": "passed",
+      "package": "synthetic five-payload local fixture using native test clip and sample source archive",
+      "positive": "official check returned ok:true",
+      "negative": "modified MOTION.md rejected with Hash mismatch, exit 1",
+      "restored": "official check returned ok:true"
+    },
+    "scope": "No final production archive or creative semantics validated."
   }
 }

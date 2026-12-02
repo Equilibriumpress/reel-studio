@@ -59,10 +59,10 @@ Status `implemented` refers to code or instructions, not proof of browser behavi
 | RCS-167 | partial | Original safe zone tool available; actual final output pending |
 | RCS-168 | partial | Original verifier measured local source tone -21.6 LUFS/-14.4 dBTP; final mix pending |
 | RCS-169 | partial | Original verifier passed two source fixtures; final MP4 pending |
-| RCS-170 | implemented | Exact upstream checker bundled, package_film invokes it; separate local evidence if available |
+| RCS-170 | implemented | Exact upstream checker bundled; local five-payload fixture passed and modified file rejected; production package not generated |
 | RCS-171 | candidate | Candidate style/master records, user approval required |
 | RCS-172 | implemented | AGENTS and runtime updated |
 | RCS-173 | partial | All existing files/projects retained; regression playback not run |
-| RCS-174 | partial | Intermediate deployments successful; final deployment to be checked |
+| RCS-174 | partial | Intermediate deployments successful; check final run after commit |
 
 New catalog candidates: native-media-001, map-flight-001, real-app-grammar-002, waymarked-promo-001, windowseat-promo-001, epub-promo-001. Actual app screenshots, Scotland/Amsterdam geometry and redistribution rights, secure browser playback and export, and connected AI provider are still required.
