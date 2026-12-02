@@ -1,0 +1,3 @@
+# The History of Vinyl
+
+24s, 1080×1920, 30 fps. Four original miniature sets. 0–6s: gramophone and flat disc, 1887. 6–12s: LP and record player, 1948. 12–18s: 45 rpm single, 1949. 18–24s: stylus and groove, with fade. Physical materials, textured paper, PBR light and shadows, slow camera moves, rotating discs. Continuous original music and designed surface noise. No generated clips or historical photographs. Original playbook’s generated fake-oner and true tilt-shift are not implemented. Review actual framing, reading, model accuracy and audio.

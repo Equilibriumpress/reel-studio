@@ -1,0 +1,57 @@
+{
+  "id": "history-of-vinyl-001",
+  "renderer": "custom",
+  "series": "Paper Diorama Documentary",
+  "revision": "1.0",
+  "thumbnailTime": 8,
+  "title": "The History of Vinyl",
+  "brief": "A 24-second original Three.js miniature documentary about disc recording and the vinyl LP and single. Three-dimensional paper sets, rotating discs, historic dates and original sound. Illustrative models, no archival photograph or recording.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "paper-diorama-documentary",
+    "name": "Paper Diorama Documentary",
+    "version": 1,
+    "bg": "#34261f",
+    "ink": "#fff2dc",
+    "accent": "#c26838",
+    "description": "Three-dimensional paper miniature sets, newsprint-inspired textures, tungsten light, letterpress-inspired labels and physical record models.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original miniature reconstructions, no fake historical documents, no AI images, only one burnt-orange accent.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "1887",
+      "title": "The flat disc",
+      "caption": "Berliner’s gramophone helped establish disc recording.",
+      "seconds": 6
+    },
+    {
+      "id": "1948",
+      "title": "The long-playing record",
+      "caption": "Columbia introduced the vinyl LP at 33⅓ rpm.",
+      "seconds": 6
+    },
+    {
+      "id": "1949",
+      "title": "The 45 rpm single",
+      "caption": "RCA introduced the 45 rpm single.",
+      "seconds": 6
+    },
+    {
+      "id": "groove",
+      "title": "A recorded sound",
+      "caption": "A stylus follows the recorded groove.",
+      "seconds": 6
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "From Berliner’s gramophone to the long-playing vinyl record and the 45 rpm single. Four original miniature scenes trace milestones in recorded sound.",
+  "keywords": "vinyl history, gramophone, long playing record, LP, 45 rpm, record player, paper diorama",
+  "approved": false
+}

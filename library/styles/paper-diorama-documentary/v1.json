@@ -1,0 +1,21 @@
+{
+  "id": "paper-diorama-documentary",
+  "version": "1.0.0",
+  "status": "candidate",
+  "referenceProject": "history-of-vinyl-001",
+  "style": {
+    "id": "paper-diorama-documentary",
+    "name": "Paper Diorama Documentary",
+    "version": 1,
+    "bg": "#34261f",
+    "ink": "#fff2dc",
+    "accent": "#c26838",
+    "description": "Three-dimensional paper miniature sets, newsprint-inspired textures, tungsten light, letterpress-inspired labels and physical record models.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original miniature reconstructions, no fake historical documents, no AI images, only one burnt-orange accent.",
+    "history": []
+  },
+  "approval": "pending"
+}

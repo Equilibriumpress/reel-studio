@@ -1,0 +1,26 @@
+{
+  "artwork": "Original Three.js models and procedural paper textures; no historic newspaper or image reproduction.",
+  "historical": [
+    {
+      "url": "https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/",
+      "supports": "Berliner gramophone and early disc recording, 1887."
+    },
+    {
+      "url": "https://www.americanhistory.si.edu/explore/exhibitions/americas-listening/online/berliners-gramophone",
+      "supports": "Berliner patents and early commercially successful disc record."
+    },
+    {
+      "url": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+      "supports": "Commercial LP and 45rpm formats, 1948–49."
+    },
+    {
+      "url": "https://www.si.edu/object/nmah_852763",
+      "supports": "Shellac record medium and Columbia vinyl LP / RCA 45."
+    }
+  ],
+  "creativeReference": "skills/vox-animation/references/diorama-doc.md",
+  "audio": "Original synthesis, no music recordings",
+  "externalRuntimeAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}
