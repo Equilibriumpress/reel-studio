@@ -67,5 +67,11 @@
       ]
     }
   ],
-  "publication": "Unpublished production brief. Do not create viewer project before approved generated clips are acquired."
+  "publication": "Unpublished production brief. Do not create viewer project before approved generated clips are acquired.",
+  "alternativeProduction": {
+    "method": "Three.js",
+    "project": "what-if-earth-rings-001",
+    "status": "published-review-candidate",
+    "aiGenerated": false
+  }
 }

@@ -1,0 +1,21 @@
+{
+  "id": "what-if-planetary-cinema",
+  "version": "1.0.0",
+  "status": "candidate",
+  "referenceProject": "what-if-earth-rings-001",
+  "style": {
+    "id": "what-if-planetary-cinema",
+    "name": "What If · Planetary Cinema",
+    "version": 1,
+    "bg": "#030916",
+    "ink": "#f4f4ed",
+    "accent": "#f5d69b",
+    "description": "Cinematic scientific CGI using Three.js, geographic coastlines, textured orbital rings, atmospheric light and restrained editorial titles.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Explicit hypothetical scenario. Accurate geographic silhouettes. Continuous equatorial ring plane, illustrative dimensions, no unsupported predictions. No AI images.",
+    "history": []
+  },
+  "approval": "pending"
+}

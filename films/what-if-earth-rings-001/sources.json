@@ -1,0 +1,26 @@
+{
+  "artwork": "Original programmatic Three.js and Canvas",
+  "geography": {
+    "source": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson",
+    "license": "Public domain",
+    "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "attribution": "Made with Natural Earth",
+    "features": 127,
+    "transformation": "Polygon coordinates retained and rounded to 0.001°; rasterized at runtime into a procedural geographic texture."
+  },
+  "science": [
+    {
+      "url": "https://science.nasa.gov/mission/cassini/faq/",
+      "supports": "Saturn ring particles orbit independently and include ice, dust and rock."
+    },
+    {
+      "url": "https://science.nasa.gov/saturn/facts/",
+      "supports": "Ring particles and different orbital speeds."
+    }
+  ],
+  "sound": "Original synthesized audio; no external samples",
+  "scenario": "Hypothetical ring system; not scientific simulation.",
+  "aiGenerated": false,
+  "externalRuntimeAssets": [],
+  "status": "review-draft"
+}

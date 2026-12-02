@@ -1,0 +1,61 @@
+{
+  "id": "what-if-earth-rings-001",
+  "renderer": "custom",
+  "series": "What If Cinema",
+  "revision": "1.0",
+  "thumbnailTime": 2.5,
+  "title": "What If Earth Had Rings?",
+  "brief": "20-second original Three.js science visualization of a hypothetical equatorial ring system. Natural Earth geographic outlines, procedural surface and atmosphere, four shots, original sound design. No AI video or external runtime media.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "what-if-planetary-cinema",
+    "name": "What If · Planetary Cinema",
+    "version": 1,
+    "bg": "#030916",
+    "ink": "#f4f4ed",
+    "accent": "#f5d69b",
+    "description": "Cinematic scientific CGI using Three.js, geographic coastlines, textured orbital rings, atmospheric light and restrained editorial titles.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Explicit hypothetical scenario. Accurate geographic silhouettes. Continuous equatorial ring plane, illustrative dimensions, no unsupported predictions. No AI images.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "orbit",
+      "title": "What if Earth had rings?",
+      "caption": "A hypothetical ringed Earth.",
+      "seconds": 5,
+      "intent": "Reveal a recognizable Earth with a thin equatorial ring system."
+    },
+    {
+      "id": "surface",
+      "title": "A different sky",
+      "caption": "From the ground, the rings could span the sky.",
+      "seconds": 5,
+      "intent": "Show a possible view from a midlatitude coast."
+    },
+    {
+      "id": "particles",
+      "title": "Not a solid disc",
+      "caption": "Countless particles orbit independently.",
+      "seconds": 5,
+      "intent": "Explain the particulate nature of planetary rings."
+    },
+    {
+      "id": "final",
+      "title": "A different Earth",
+      "caption": "The effects depend on the rings.",
+      "seconds": 5,
+      "intent": "Return to the complete planet, distinguish scenario from prediction."
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "What might Earth look like with Saturn-like rings? An original cinematic 3D illustration explores a ringed Earth from orbit and the ground, then examines the particles that make up planetary rings. The ring system is hypothetical; its dimensions and effects are not predictions.",
+  "keywords": "what if earth had rings, ringed earth, planetary rings, science animation, Three.js, space documentary, hypothetical astronomy",
+  "approved": false
+}

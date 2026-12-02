@@ -1,0 +1,5 @@
+# Production record
+
+User approved a standalone Three.js alternative to external AI video. Producer, director, animator, depth/texture/realism, music director and QA upstream instructions and browser adapters consulted. Own geographic texture generated from Natural Earth 1:110m land data, not NASA photography. Original shaders implement textured cloud cover, light, approximate ring shadow, translucent bands and globe occlusion. Hypothetical equatorial ring radii 1.36–2.22 Earth radii are illustrative, not a physical prediction; particle sizes and motion exaggerated for visibility. Surface shot is geometric perspective with original painted coast; no claim of actual footage or photorealism. NASA Saturn/Cassini facts support the independent particle explanation only.
+
+No Higgsfield, paid call, AI imagery, external runtime request or viewer/export modification. Source reviewed; build separate. Browser shader compilation, visual evaluation, listening and exported MP4 not verified yet. User approval pending.
