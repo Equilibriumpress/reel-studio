@@ -1,0 +1,28 @@
+{
+  "artwork": {
+    "type": "original procedural Canvas illustration",
+    "source": "film.ts",
+    "externalPixels": false
+  },
+  "sound": {
+    "type": "original Web Audio synthesis",
+    "source": "film.ts",
+    "externalSamples": false
+  },
+  "references": [
+    {
+      "url": "https://www.visitscotland.com/info/tours/glenfinnan-viaduct-glencoe-loch-shiel-706c6a0e",
+      "purpose": "Glencoe, Glenfinnan and Loch Shiel location context"
+    },
+    {
+      "url": "https://www.visitscotland.com/info/tours/glenfinnan-viaduct-tour-from-glasgow-c5dce181",
+      "purpose": "Buachaille Etive Mor and curved viaduct context"
+    },
+    {
+      "url": "https://www.visitscotland.com/places-to-go/islands/isle-skye?vss=W1",
+      "purpose": "Quiraing and Trotternish location context"
+    }
+  ],
+  "externalAssets": [],
+  "status": "review-draft"
+}

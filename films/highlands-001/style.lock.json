@@ -1,0 +1,14 @@
+{
+  "id": "highland-landscape-cinema",
+  "name": "Highland Landscape Cinema",
+  "bg": "#203a40",
+  "ink": "#f4ebd6",
+  "accent": "#dfb779",
+  "description": "Original textured 2.5D landscape illustration, restrained travel typography and continuous sound",
+  "version": 1,
+  "grain": 0.035,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Full-bleed landscape; specific silhouettes; directional light; multiple depth planes; quiet text; no synthetic photographs.",
+  "history": []
+}

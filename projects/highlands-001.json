@@ -1,0 +1,65 @@
+{
+  "id": "highlands-001",
+  "renderer": "custom",
+  "series": "Cinematic Journeys",
+  "revision": "1.0",
+  "thumbnailTime": 2.5,
+  "title": "Scotland · Into the Highlands",
+  "brief": "A 26-second original illustrated cinematic journey through the western Scottish Highlands and Skye. Interpretive landscapes, not geographic reconstruction or actual footage. English location titles, instrumental sound, no spoken narration.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "highland-landscape-cinema",
+    "name": "Highland Landscape Cinema",
+    "bg": "#203a40",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Original textured 2.5D landscape illustration, restrained travel typography and continuous sound",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Full-bleed landscape; specific silhouettes; directional light; multiple depth planes; quiet text; no synthetic photographs.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "glencoe",
+      "title": "Glencoe",
+      "caption": "Into the Highlands",
+      "seconds": 6,
+      "intent": "Immersion",
+      "shot": "Low mist reveals the angular mountain, then a winding road leads into the valley."
+    },
+    {
+      "id": "glenfinnan",
+      "title": "Glenfinnan",
+      "caption": "Across the glen",
+      "seconds": 7,
+      "intent": "Movement",
+      "shot": "A steam train follows a curved stone viaduct, with distant loch and layered hills."
+    },
+    {
+      "id": "loch-shiel",
+      "title": "Loch Shiel",
+      "caption": "A moment of stillness",
+      "seconds": 6,
+      "intent": "Release",
+      "shot": "Water reflects the mountains while ripples and mist move across the surface."
+    },
+    {
+      "id": "quiraing",
+      "title": "The Quiraing · Isle of Skye",
+      "caption": "Beyond the horizon",
+      "seconds": 7,
+      "intent": "Resolution",
+      "shot": "A slow pullback reveals the rocky pinnacles, grassy shelves and open sea. End on the landscape."
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "From the mist of Glencoe to the ridges of the Quiraing. Four original animated landscapes take you through the Scottish Highlands and the Isle of Skye.",
+  "keywords": "Scottish Highlands, Scotland travel, Glencoe, Glenfinnan Viaduct, Loch Shiel, Quiraing, Isle of Skye, cinematic travel film",
+  "approved": false
+}
