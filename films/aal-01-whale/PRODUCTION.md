@@ -1,0 +1,1 @@
+Original procedural animation or cleared media; no AI generation. Original mesh deformation and hierarchical articulated fins, not a skinned photographic whale model. No real whale recordings. Source implementation only. Build status and actual playback/export are separate checks.

@@ -1,0 +1,51 @@
+{
+  "id": "aal-03-journey-time",
+  "renderer": "custom",
+  "series": "Advanced Animation Lab",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "A Journey Through Time",
+  "brief": "One continuous 3D camera spline through an original miniature world: paper arch, print objects, vinyl record and electronic circuit. No cuts between rooms.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "aal-03",
+    "name": "Continuous Camera Cinema",
+    "version": 1,
+    "bg": "#172a3a",
+    "ink": "#f9f0dd",
+    "accent": "#e5c28c",
+    "description": "One continuous 3D camera spline through an original miniature world: paper arch, print objects, vinyl record and electronic circuit. No cuts between rooms.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Deterministic frame time; original artwork or verified source; visual approval required.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Paper",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s2",
+      "title": "Recorded sound",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s3",
+      "title": "Digital era",
+      "caption": "",
+      "seconds": 5
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "One continuous 3D camera spline through an original miniature world: paper arch, print objects, vinyl record and electronic circuit. No cuts between rooms.",
+  "keywords": "a journey through time, Continuous Camera Cinema, motion design",
+  "approved": false
+}

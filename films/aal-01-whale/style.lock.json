@@ -1,0 +1,16 @@
+{
+  "id": "aal-01",
+  "name": "Procedural Creature Animation",
+  "version": 1,
+  "bg": "#172a3a",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "An original stylized humpback whale swims and banks underwater; a deforming body, articulated flippers and vertical tail strokes demonstrate coordinated creature locomotion.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic frame time; original artwork or verified source; visual approval required.",
+  "history": [],
+  "status": "draft",
+  "duration": 15
+}

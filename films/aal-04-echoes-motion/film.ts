@@ -1,0 +1,8 @@
+import type {FilmFrame} from '../../studio/film'
+import {surface,circle,trace,seeded,clamp,smooth} from '../../motion/core'
+import {title} from '../../motion/aal-common'
+import {cinemaScore} from '../../motion/cinema-score'
+function pose(t:number){return [540+330*Math.sin(t*2.1),920+290*Math.cos(t*1.47)] as [number,number]}
+function subject(c:CanvasRenderingContext2D,t:number){const p=pose(t);const g=c.createRadialGradient(p[0]-28,p[1]-30,0,p[0],p[1],90);g.addColorStop(0,'#fff2c4');g.addColorStop(.34,'#e1a763');g.addColorStop(1,'#8a412b');c.fillStyle=g;c.beginPath();c.arc(...p,85,0,Math.PI*2);c.fill();trace(c,Array.from({length:42},(_,i)=>pose(t-i*.018)),1,'#f6c68b',7)}
+export function draw({ctx:c,index,local:t,time}:FilmFrame){c.fillStyle='#121f31';c.fillRect(0,0,1080,1920);const grid=Array.from({length:9},(_,i)=>i);for(const i of grid){trace(c,[[80,580+i*90],[1000,580+i*90]],1,'#93b7c112',1);trace(c,[[100+i*110,530],[100+i*110,1390]],1,'#93b7c112',1)}if(index===0){for(let i=10;i>=0;i--){c.save();c.globalAlpha=i===0?1:.50*(1-i/12);subject(c,time-i*.075);c.restore()}}else if(index===1){c.save();for(let j=0;j<7;j++){c.globalAlpha=1/7;subject(c,time+(j-3)/210)}c.restore();c.save();c.globalAlpha=.25;subject(c,time);c.restore()}else{const warped=10+5*(t/5)**2;for(let j=7;j>=0;j--){c.save();c.globalAlpha=j===0?1:.15;subject(c,warped-j*.08);c.restore()}}title(c,4,['Echoes of motion','Seven exposure samples','Time changes speed'][index],['Earlier positions remain visible','Subframes sampled around the frame time','Quadratic time remapping'][index],t)}
+export function audio(ctx:OfflineAudioContext){cinemaScore(ctx,[5,5,5],[110,155.56,220,311.13],.13)}

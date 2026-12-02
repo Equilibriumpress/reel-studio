@@ -1,0 +1,16 @@
+{
+  "id": "aal-03",
+  "name": "Continuous Camera Cinema",
+  "version": 1,
+  "bg": "#172a3a",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "One continuous 3D camera spline through an original miniature world: paper arch, print objects, vinyl record and electronic circuit. No cuts between rooms.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic frame time; original artwork or verified source; visual approval required.",
+  "history": [],
+  "status": "draft",
+  "duration": 15
+}

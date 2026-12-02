@@ -1,0 +1,16 @@
+{
+  "id": "aal-02",
+  "name": "Live Action Compositing",
+  "version": 1,
+  "bg": "#172a3a",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "A real CC0 flower video becomes a moving image plane, masked title and color-key cutout. The macro composition uses actual filmed footage, not a synthetic person.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic frame time; original artwork or verified source; visual approval required.",
+  "history": [],
+  "status": "draft",
+  "duration": 12
+}

@@ -1,0 +1,1 @@
+Original procedural animation or cleared media; no AI generation. CC0 source acquired during existing build with pinned Git blob verification. If unavailable, preparation fails explicitly; no invented footage. Approximate chroma separation, not ML person segmentation. Source implementation only. Build status and actual playback/export are separate checks.

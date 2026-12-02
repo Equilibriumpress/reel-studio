@@ -1,0 +1,10 @@
+{
+  "references": [
+    "skills/video-effects/references/compositing-recipes.md",
+    "skills/animator/references/depth-texture-realism.md"
+  ],
+  "artwork": "Original programmatic graphics and audio",
+  "externalAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

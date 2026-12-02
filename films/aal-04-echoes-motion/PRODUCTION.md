@@ -1,0 +1,1 @@
+Original procedural animation or cleared media; no AI generation. Analytic temporal sampling, Canvas opacity accumulation is an approximation to linear-light exposure. Source implementation only. Build status and actual playback/export are separate checks.

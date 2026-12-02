@@ -1,0 +1,51 @@
+{
+  "id": "aal-01-whale",
+  "renderer": "custom",
+  "series": "Advanced Animation Lab",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "The Secret Life of a Whale",
+  "brief": "An original stylized humpback whale swims and banks underwater; a deforming body, articulated flippers and vertical tail strokes demonstrate coordinated creature locomotion.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "aal-01",
+    "name": "Procedural Creature Animation",
+    "version": 1,
+    "bg": "#172a3a",
+    "ink": "#f9f0dd",
+    "accent": "#e5c28c",
+    "description": "An original stylized humpback whale swims and banks underwater; a deforming body, articulated flippers and vertical tail strokes demonstrate coordinated creature locomotion.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Deterministic frame time; original artwork or verified source; visual approval required.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Glide",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s2",
+      "title": "Tail stroke",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s3",
+      "title": "Bank and ascend",
+      "caption": "",
+      "seconds": 5
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "An original stylized humpback whale swims and banks underwater; a deforming body, articulated flippers and vertical tail strokes demonstrate coordinated creature locomotion.",
+  "keywords": "the secret life of a whale, Procedural Creature Animation, motion design",
+  "approved": false
+}

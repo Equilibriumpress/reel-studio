@@ -1,0 +1,19 @@
+{
+  "references": [
+    "https://github.com/mdn/interactive-examples/tree/13024db581b08fae11a0ca229497198b9b0534e7/live-examples/media/cc0-videos",
+    "https://interactive-examples.mdn.mozilla.net/pages/tabbed/video.html",
+    "skills/video-effects/references/compositing-recipes.md"
+  ],
+  "artwork": "Original programmatic graphics and audio",
+  "externalAssets": [
+    {
+      "path": "public/media/aal-02/flower.mp4",
+      "source": "https://raw.githubusercontent.com/mdn/interactive-examples/13024db581b08fae11a0ca229497198b9b0534e7/live-examples/media/cc0-videos/flower.mp4",
+      "license": "CC0-1.0",
+      "gitBlob": "bd91051dc5b10dc351ea06e5430dd335fb1ffb14",
+      "acquisition": "existing build prebuild, not yet verified"
+    }
+  ],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

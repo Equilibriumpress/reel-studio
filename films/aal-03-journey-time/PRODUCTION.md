@@ -1,0 +1,1 @@
+Original procedural animation or cleared media; no AI generation. A single Catmull-Rom camera path in one actual world, no external footage. Illustrative props. Source implementation only. Build status and actual playback/export are separate checks.

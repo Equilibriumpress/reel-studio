@@ -1,0 +1,11 @@
+import type {FilmFrame,FrameRequest} from '../../studio/film'
+import {nativeVideo} from '../../motion/native-video'
+import {surface,smooth,label,rect,clamp} from '../../motion/core'
+import {title} from '../../motion/aal-common'
+import {cinemaScore} from '../../motion/cinema-score'
+const clip=nativeVideo({url:import.meta.env.BASE_URL+'media/aal-02/flower.mp4',duration:3,mute:true,source:'MDN CC0 flower.mp4',license:'CC0-1.0'});let plate:HTMLCanvasElement|undefined,mask:HTMLCanvasElement|undefined
+export async function prepare(){await clip.prepare();plate??=surface(540,960);mask??=surface(540,960)}
+export async function beforeFrame(r:FrameRequest){await clip.frame((r.local*.68)%3,r)}
+export function release(){clip.release();plate=mask=undefined}
+export function draw({ctx:c,index,local:t}:FilmFrame){if(!plate||!mask)throw Error('Verified source clip not prepared');const q=plate.getContext('2d')!,m=mask.getContext('2d')!;q.clearRect(0,0,540,960);clip.draw(q,0,0,540,960,'cover');c.fillStyle='#192b32';c.fillRect(0,0,1080,1920);if(index===0){const u=smooth(t/2),w=880+120*u,h=w*1.25;c.save();c.beginPath();c.roundRect(540-w/2,610,w,h,34);c.clip();c.drawImage(plate,540-w/2,610,w,h);c.restore()}else if(index===1){m.clearRect(0,0,540,960);m.save();m.fillStyle='#fff';m.textAlign='center';m.font='900 100px Arial';m.fillText('BLOOM',270,470,510);m.globalCompositeOperation='source-in';m.drawImage(plate,0,0);m.restore();c.drawImage(mask,0,0,1080,1920);c.save();c.globalAlpha=.22;c.drawImage(plate,150,1020,780,365);c.restore()}else{c.save();c.globalAlpha=.28;c.drawImage(plate,0,0,1080,1920);c.restore();c.save();c.font='900 185px Arial';c.fillStyle='#e7c48b';c.textAlign='center';c.fillText('DETAIL',540,1010,1000);c.restore();const img=q.getImageData(0,0,540,960),d=img.data;for(let i=0;i<d.length;i+=4){const r=d[i],g=d[i+1],b=d[i+2];const warmth=(r-Math.max(g,b))*.65+(Math.min(r,g)-b)*.35;d[i+3]=Math.round(255*clamp((warmth-10)/48))}m.putImageData(img,0,0);c.drawImage(mask,0,0,1080,1920)}title(c,2,['Beyond the frame','Text becomes a window','Color separates layers'][index],['Real filmed macro footage','Moving footage inside letterforms','Approximate warm-color matte · not person segmentation'][index],t)}
+export function audio(ctx:OfflineAudioContext){cinemaScore(ctx,[4,4,4],[110,164.81,220,293.66],.11)}
