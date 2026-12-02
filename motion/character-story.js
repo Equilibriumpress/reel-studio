@@ -33,8 +33,8 @@ function fitText(g, text, o) {
   }
   g.font = `${wt} ${min}px ${o.family}`; return {lines: wrap(g, text, o.maxW).slice(0, n), size: min};
 }
-</script>
-<script>
+
+
 
 export function createCharacterStory(S){const DEFAULT=S;
 const W=1080,H=1920;
