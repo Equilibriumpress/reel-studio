@@ -1,0 +1,75 @@
+{
+  "id": "cinematic-color-001",
+  "renderer": "custom",
+  "series": "Cinematic Color Collection",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Cinematic Color Collection",
+  "brief": "Seven color looks including the original, using the same original landscape plate. True 3D LUT interpolation and before/after wipes, not AI relighting or matches to copyrighted film stills.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "cinematic-color-collection",
+    "name": "Cinematic Color Collection",
+    "version": 1,
+    "bg": "#142330",
+    "ink": "#f4efe6",
+    "accent": "#e2ad76",
+    "description": "Seven color looks including the original, using the same original landscape plate. True 3D LUT interpolation and before/after wipes, not AI relighting or matches to copyrighted film stills.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original or cleared material, measured composition and readable labels.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Original",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s2",
+      "title": "Warm editorial",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s3",
+      "title": "Cool noir",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s4",
+      "title": "Muted documentary",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s5",
+      "title": "Teal and amber",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s6",
+      "title": "Silver monochrome",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s7",
+      "title": "Faded print",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Seven color looks including the original, using the same original landscape plate. True 3D LUT interpolation and before/after wipes, not AI relighting or matches to copyrighted film stills.",
+  "keywords": "cinematic color collection, motion design, ReelCraft",
+  "approved": false
+}

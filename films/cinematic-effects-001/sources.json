@@ -1,0 +1,10 @@
+{
+  "references": [
+    "skills/video-effects/references/compositing-recipes.md",
+    "skills/ui-motion-graphics/assets/showcase-lab.tsx"
+  ],
+  "artwork": "Original programmatic plates and graphics",
+  "externalAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

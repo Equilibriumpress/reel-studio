@@ -1,0 +1,16 @@
+{
+  "id": "cinematic-typography",
+  "name": "Cinematic Typography",
+  "version": 1,
+  "bg": "#142330",
+  "ink": "#f4efe6",
+  "accent": "#e2ad76",
+  "description": "Thirteen typographic motion studies adapted from the original A1–A13 reference. Original animated landscape plates, masks, staggered letters, a perspective surface and designed timing.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original or cleared material, measured composition and readable labels.",
+  "history": [],
+  "status": "draft",
+  "duration": 39
+}

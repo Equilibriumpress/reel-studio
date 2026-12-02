@@ -1,0 +1,16 @@
+{
+  "id": "cinematic-color-collection",
+  "name": "Cinematic Color Collection",
+  "version": 1,
+  "bg": "#142330",
+  "ink": "#f4efe6",
+  "accent": "#e2ad76",
+  "description": "Seven color looks including the original, using the same original landscape plate. True 3D LUT interpolation and before/after wipes, not AI relighting or matches to copyrighted film stills.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original or cleared material, measured composition and readable labels.",
+  "history": [],
+  "status": "draft",
+  "duration": 28
+}

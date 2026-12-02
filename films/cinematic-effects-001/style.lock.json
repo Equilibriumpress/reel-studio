@@ -1,0 +1,16 @@
+{
+  "id": "advanced-visual-effects",
+  "name": "Advanced Visual Effects",
+  "version": 1,
+  "bg": "#142330",
+  "ink": "#f4efe6",
+  "accent": "#e2ad76",
+  "description": "Eight distinct compositing demonstrations on an original animated landscape and subject plate. Masks, moving image planes and layer occlusion rather than real-person segmentation.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original or cleared material, measured composition and readable labels.",
+  "history": [],
+  "status": "draft",
+  "duration": 32
+}

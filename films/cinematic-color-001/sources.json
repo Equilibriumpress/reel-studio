@@ -1,0 +1,11 @@
+{
+  "references": [
+    "skills/color-grading/references/relighting-lessons.md",
+    "skills/color-grading/scripts/refgrade.py",
+    "skills/reference-analyst/references/example-showcase-analysis.md"
+  ],
+  "artwork": "Original programmatic plates and graphics",
+  "externalAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

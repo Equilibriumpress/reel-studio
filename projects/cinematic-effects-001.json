@@ -1,0 +1,81 @@
+{
+  "id": "cinematic-effects-001",
+  "renderer": "custom",
+  "series": "Advanced Visual Effects",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Cinematic Effects Showcase",
+  "brief": "Eight distinct compositing demonstrations on an original animated landscape and subject plate. Masks, moving image planes and layer occlusion rather than real-person segmentation.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "advanced-visual-effects",
+    "name": "Advanced Visual Effects",
+    "version": 1,
+    "bg": "#142330",
+    "ink": "#f4efe6",
+    "accent": "#e2ad76",
+    "description": "Eight distinct compositing demonstrations on an original animated landscape and subject plate. Masks, moving image planes and layer occlusion rather than real-person segmentation.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original or cleared material, measured composition and readable labels.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Depth Scatter",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s2",
+      "title": "Frame Break",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s3",
+      "title": "Mosaic",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s4",
+      "title": "DocPull",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s5",
+      "title": "Sticky Text",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s6",
+      "title": "Pixel Stretch",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s7",
+      "title": "3D Video Wall",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s8",
+      "title": "Shrink to Print",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Eight distinct compositing demonstrations on an original animated landscape and subject plate. Masks, moving image planes and layer occlusion rather than real-person segmentation.",
+  "keywords": "cinematic effects showcase, motion design, ReelCraft",
+  "approved": false
+}

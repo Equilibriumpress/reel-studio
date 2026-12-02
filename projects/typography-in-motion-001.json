@@ -1,0 +1,111 @@
+{
+  "id": "typography-in-motion-001",
+  "renderer": "custom",
+  "series": "Cinematic Typography",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Typography in Motion",
+  "brief": "Thirteen typographic motion studies adapted from the original A1–A13 reference. Original animated landscape plates, masks, staggered letters, a perspective surface and designed timing.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "cinematic-typography",
+    "name": "Cinematic Typography",
+    "version": 1,
+    "bg": "#142330",
+    "ink": "#f4efe6",
+    "accent": "#e2ad76",
+    "description": "Thirteen typographic motion studies adapted from the original A1–A13 reference. Original animated landscape plates, masks, staggered letters, a perspective surface and designed timing.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original or cleared material, measured composition and readable labels.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Type-on",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s2",
+      "title": "Word pop",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s3",
+      "title": "Stretch",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s4",
+      "title": "Boil",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s5",
+      "title": "Gap cut",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s6",
+      "title": "Text as window",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s7",
+      "title": "Colour shift",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s8",
+      "title": "Path text",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s9",
+      "title": "Text on a surface",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s10",
+      "title": "Text behind subject",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s11",
+      "title": "Neon CTA",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s12",
+      "title": "Counter",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s13",
+      "title": "Blur reveal",
+      "caption": "",
+      "seconds": 3
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Thirteen typographic motion studies adapted from the original A1–A13 reference. Original animated landscape plates, masks, staggered letters, a perspective surface and designed timing.",
+  "keywords": "typography in motion, motion design, ReelCraft",
+  "approved": false
+}
