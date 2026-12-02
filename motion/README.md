@@ -19,3 +19,6 @@ Source: original claude-reel-studio at 91b7ce4f7d5f6c1f3fca32409f7483bf9318e676.
 
 ## 0.6 completion
 Native timestamp decoder (Mediabunny 1.66.5, MPL-2.0, https://github.com/Vanilagy/mediabunny) with explicit opt-in, trim/rate and primary audio scheduling. Original package notices remain intact; dependency licence/source links recorded. Real App v2 action-linked components and split compositing; source-based app promotion candidates. MapLibre optional DEM and globe icon. Actual device and visual verification remains separate. No generative media bundled.
+
+## Premium product cinema
+`premium-breakdown.js` adapts the retained upstream breakdown HTML at source level, including its material and texture system, complete shape library, copy/grid geometry, bounding-box camera fit and part-anchored labels. Use an original or verified part specification. The smartphone and keyboard films are direct examples; new instances use detached canvases, no global autoplay and explicit disposal. Actual rendered frames and browser export remain separate acceptance checks.

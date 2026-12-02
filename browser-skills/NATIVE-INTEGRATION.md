@@ -85,3 +85,6 @@ Map route: browser-skills/map-route/SKILL.md; real app: browser-skills/real-app/
 
 ## 0.6 additions
 Native source decoder: motion/native-video.ts. Real App second-generation grammar: motion/app-motion-v2.ts and source-derived promotion candidates. MapLibre DEM and collision placement: motion/maplibre.ts; checked route preparation. What-if drafts: production-briefs/what-if. QA runner and upstream official package checker under production-tools. Consult COMPLETION-STATUS.md for actual evidence before claiming any phase complete.
+
+## Premium cinema examples
+For full product breakdown use `motion/premium-breakdown.js`, with original spec format and original upstream mode. For non-AI paper diorama use `films/history-of-vinyl-001` as a candidate reference: physical props, paper texture, restrained burnt-orange accent and lighting. Do not treat either style as approved master without user review. Historical facts and illustrative geometry must be distinguished.
