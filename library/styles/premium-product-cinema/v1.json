@@ -1,0 +1,11 @@
+{
+  "id": "premium-product-cinema",
+  "version": "1.0.0",
+  "status": "candidate",
+  "referenceProjects": [
+    "inside-smartphone-001",
+    "inside-mechanical-keyboard-001"
+  ],
+  "source": "skills/animator/modes/breakdown/assets/template.html",
+  "approval": "pending"
+}

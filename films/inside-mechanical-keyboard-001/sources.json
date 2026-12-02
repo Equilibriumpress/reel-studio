@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/Atheeb00158U/claude-reel-studio/blob/main/skills/animator/modes/breakdown/examples/mechanical-keyboard.json",
+  "partDefinitions": 7,
+  "originalGeometry": true,
+  "license": "MIT; see retained animate-skills license",
+  "renderer": "skills/animator/modes/breakdown/assets/template.html",
+  "aiGenerated": false,
+  "externalAssets": [],
+  "status": "review-draft"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "inside-smartphone-001",
+  "renderer": "custom",
+  "series": "Inside Things",
+  "revision": "1.0",
+  "thumbnailTime": 7,
+  "title": "Inside a Smartphone",
+  "brief": "12-second original upstream example, adapted to deterministic browser playback and export. Silent technical visualization.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "premium-product-cinema",
+    "name": "Premium 3D Product Cinema",
+    "version": 1,
+    "bg": "#121419",
+    "ink": "#ffffff",
+    "accent": "#bda078",
+    "description": "Original upstream breakdown geometry and PBR materials, turntable reveal, tracked callouts.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original example geometry, readable labels, no product-specific performance claims.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "reveal",
+      "title": "Assembled",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "explode",
+      "title": "The parts separate",
+      "caption": "",
+      "seconds": 2
+    },
+    {
+      "id": "inspect",
+      "title": "Inside the assembly",
+      "caption": "",
+      "seconds": 7
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Inside a Smartphone — an illustrative assembly based on the original breakdown example, not a specific commercial product or service manual.",
+  "keywords": "3D exploded view, product cinema, smartphone, engineering visualization",
+  "approved": false
+}

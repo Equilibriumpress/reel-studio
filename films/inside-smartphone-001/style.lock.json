@@ -1,0 +1,17 @@
+{
+  "id": "premium-product-cinema",
+  "name": "Premium 3D Product Cinema",
+  "version": 1,
+  "bg": "#121419",
+  "ink": "#ffffff",
+  "accent": "#bda078",
+  "description": "Original upstream breakdown geometry and PBR materials, turntable reveal, tracked callouts.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original example geometry, readable labels, no product-specific performance claims.",
+  "history": [],
+  "status": "draft",
+  "duration": 12,
+  "sourceSpec": "skills/animator/modes/breakdown/examples/smartphone.json"
+}
