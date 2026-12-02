@@ -1,0 +1,18 @@
+# Agent-side production tools
+Use the original retained scripts when the current execution environment supports their dependencies. Inspect source and --help before execution. Python, ffmpeg, numpy, Pillow, OpenCV, librosa are agent-side, never required in the viewer or Pages. Record passed, failed or not_run per actual check.
+## Reference
+python skills/production/scripts/measure.py probe reference.mp4
+python skills/production/scripts/measure.py cuts reference.mp4
+python skills/production/scripts/measure.py frames reference.mp4 --range 0:5 --out frames.jpg
+Use curve, ink, look, events and extract with the documented arguments. Use original recreate measurement/register/observe helpers and motion/reconstruction.ts for editable reconstruction.
+## Typography
+Use original prepare_font.py, font_specimen.py, stack_layout.py, caption_check.py. Match input schemas in script headers. Convert optical stack results to motion/typography.ts InkLine positions. Record licensed fonts and actual speech timing.
+## Audio and color
+Use original analyze_track.py, plan_music.py, score_mix.py and refgrade.py with actual media when dependencies are available. Measure actual loudness via ffmpeg/available tools. motion/audio.ts schedules cues, ducking and measures sample peak/RMS only; motion/effects.ts applies precomputed LUTs. No private audio pack.
+## Delivery
+python skills/production/scripts/verify_export.py final.mp4 --width 1080 --height 1920 --fps 30 --duration <expected> --audio required
+python skills/qa-delivery/scripts/zone_check.py final.mp4 --platform reels --out-dir qa
+Use check_assets.py only with its expected schema. Verify rendered frames, real-time playback, listening, loudness, technical decoding and seek independently. No extra Actions; build success is not QA.
+## Package
+python production-tools/package_film.py <project-id> <output.zip> --license-id <SPDX-or-LicenseRef> --license-file <explicit-terms-file>
+Source-portable context for this runtime, not a universal executable timeline. Official schema/checker validation still required.

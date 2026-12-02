@@ -12,3 +12,6 @@ The agent (ChatGPT) creates videos. ReelCraft is a read-only viewer/exporter. Re
 
 ## Review
 Use actual representative frames and normal-speed playback if available; state exactly which were inspected. Verify MP4 container plus actual playback and sound, particularly Safari/iPad. Do not equate Vite build with visual or audio verification.
+
+## Shared native techniques
+Read NATIVE-INTEGRATION.md. Import motion/core, vox, animator, breakdown, reconstruction, ui, effects, typography and audio as relevant. They do not impose an outer template. Prepare external media before frame draw. Use agent-side original Python tools, not in viewer. Original reconstruction is imported unchanged. Full style schema lives in library/styles/SCHEMA.md.

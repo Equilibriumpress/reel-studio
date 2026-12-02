@@ -1,0 +1,234 @@
+{
+  "id": "native-editorial",
+  "name": "Native Editorial",
+  "version": "1.0.0",
+  "status": "draft",
+  "client": "ReelCraft",
+  "brand": "Editorial",
+  "use_for": [
+    "illustrated explainers"
+  ],
+  "not_for": [
+    "photoreal reconstruction"
+  ],
+  "references": [],
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "length_s": [
+      12,
+      60
+    ],
+    "structure": [
+      "hook",
+      "development",
+      "resolution"
+    ]
+  },
+  "script_voice": {
+    "voice": "none",
+    "speed": null,
+    "tone": "clear",
+    "hook_rule": "specific subject",
+    "cta": null,
+    "rules": [
+      "No assumed voice"
+    ]
+  },
+  "footage": {
+    "rights": "copyright_free",
+    "rights_default": "copyright_free",
+    "sources": [
+      "original code",
+      "licensed public assets"
+    ],
+    "min_height": 1080,
+    "rules": [
+      "Document redistribution rights"
+    ]
+  },
+  "edit": {
+    "cut_rule": "meaning first",
+    "median_shot_s": 5,
+    "max_shot_s": 8,
+    "transitions": {
+      "default": "cut",
+      "vocabulary": [
+        {
+          "name": "cut",
+          "frames": 0,
+          "detail": "semantic handoff",
+          "sfx": null
+        }
+      ],
+      "budget": 2
+    },
+    "rules": [
+      "Hold actual copy"
+    ]
+  },
+  "captions": {
+    "mode": "phrase",
+    "words_per_chunk": [
+      1,
+      6
+    ],
+    "max_chars_per_line": 30,
+    "fonts": {
+      "main": "Arial",
+      "accent": "Georgia"
+    },
+    "sizes_px": {
+      "main": 48,
+      "accent": 72
+    },
+    "case": "sentence",
+    "tracking": 0,
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "emphasis_per_phrase": 1,
+    "treatment": {
+      "type": "scrim"
+    },
+    "reveal": "timed",
+    "position": {
+      "y": 1360
+    },
+    "stack": {
+      "allowed": true,
+      "shapes": [
+        "small-big-small"
+      ],
+      "small_cap": 0.36,
+      "g_start": 0.28,
+      "min_clear": 0.28,
+      "per_min": 3
+    },
+    "rules": [
+      "Use actual timestamps"
+    ]
+  },
+  "typography": {
+    "display_face": "Georgia",
+    "accent_face": "Arial",
+    "scale": [
+      24,
+      48,
+      88
+    ],
+    "accent_colour": "#dfb779",
+    "animations": [
+      "reveal",
+      "hold"
+    ],
+    "placement": {
+      "safeTop": 220,
+      "safeBottom": 450
+    },
+    "rules": [
+      "Measure ink bounds"
+    ]
+  },
+  "ui_motion": {
+    "easing": "out cubic",
+    "durations_f": {
+      "enter": 15,
+      "settle": 12
+    },
+    "palette": {
+      "surface": "#f6f7f8",
+      "ink": "#243b42"
+    },
+    "components": [
+      "phone"
+    ],
+    "rules": [
+      "Action and response coupled"
+    ]
+  },
+  "video_effects": {
+    "vocabulary": [
+      "mask",
+      "parallax",
+      "texture"
+    ],
+    "budget": 3,
+    "rules": [
+      "Meaningful effects only"
+    ]
+  },
+  "vfx_glitch": {
+    "default": "none",
+    "types": [],
+    "budget": 0,
+    "rules": [
+      "No flashes by default"
+    ]
+  },
+  "color": {
+    "look": "muted editorial",
+    "lut": null,
+    "reference_frames": [],
+    "grain": 0.035,
+    "vignette": false,
+    "rules": [
+      "No fake relighting"
+    ]
+  },
+  "sound": {
+    "music": {
+      "rule": "original continuous bed",
+      "rights": "copyright_free",
+      "tracks": [],
+      "level_vs_vo_db": -16,
+      "duck_db": -8,
+      "avoid": [
+        "commercial songs"
+      ],
+      "arc": {
+        "mode": "one_track",
+        "template": "gentle rise",
+        "max_switches_per_min": 0,
+        "min_section_s": 4,
+        "transitions": [],
+        "moods": [
+          "curious",
+          "resolved"
+        ]
+      }
+    },
+    "sfx": {
+      "events_per_min": 8,
+      "palette": [
+        {
+          "event": "reveal",
+          "sound": "original soft cue",
+          "db": -24
+        }
+      ],
+      "never": [
+        "per-word ticks"
+      ]
+    },
+    "master": {
+      "lufs": -14,
+      "true_peak_db": -1
+    },
+    "rules": [
+      "Measure actual audio before claiming target"
+    ]
+  },
+  "end_card": {
+    "rule": "quiet hold"
+  },
+  "kit": [
+    "motion/core.ts",
+    "motion/vox.ts",
+    "motion/animator.ts"
+  ],
+  "examples": [],
+  "approved": [],
+  "rejected": []
+}

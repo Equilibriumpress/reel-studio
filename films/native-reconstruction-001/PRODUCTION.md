@@ -1,0 +1,1 @@
+Original candidate using shared motion library. Upstream skill concepts and browser adaptation applied. No external media. Build, visual playback and MP4 checks are separate. Actual visual and export evidence not yet obtained.

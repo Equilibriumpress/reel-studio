@@ -1,0 +1,51 @@
+{
+  "id": "native-object-001",
+  "renderer": "custom",
+  "series": "Native Skills Showcase",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Inside a Simple Bearing",
+  "brief": "An illustrative mechanical assembly, not an engineering specification. Parts, materials and separation.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "native-breakdown",
+    "name": "3D Object Breakdown",
+    "bg": "#203342",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "An illustrative mechanical assembly, not an engineering specification. Parts, materials and separation.",
+    "version": 1,
+    "grain": 0.035,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original content, measured type, meaningful motion, no paid media.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "A simple assembly",
+      "caption": "A stylised mechanical bearing.",
+      "seconds": 5
+    },
+    {
+      "id": "s2",
+      "title": "Separate the parts",
+      "caption": "The rings and balls separate.",
+      "seconds": 6
+    },
+    {
+      "id": "s3",
+      "title": "Together again",
+      "caption": "The parts return to their assembled state.",
+      "seconds": 5
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "An illustrative mechanical assembly, not an engineering specification. Parts, materials and separation.",
+  "keywords": "motion design, original illustration, ReelCraft",
+  "approved": false
+}

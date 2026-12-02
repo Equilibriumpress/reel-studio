@@ -1,0 +1,81 @@
+# Native technical skill routing (mandatory for new productions)
+
+Read this alongside the selected upstream skill and existing browser adapter. This supplements, not replaces, their creative instructions.
+
+## producer
+Read library/styles/SCHEMA.md and motion/README.md. Route by intent and plan component use or justify bespoke code.
+
+## director
+Use motion/core.ts camera/trace and upstream action-script, motion-craft. Specify actual key events and evidence.
+
+## production
+Read production-tools/README.md. Use original measure and verify scripts when executable; no RAEA. Record dependencies and evidence.
+
+## recreate
+Use motion/reconstruction.ts (actual upstream Canvas code) for source-derived masks, textures and particles. Use upstream measure/register/observe scripts.
+
+## template-to-video
+Read exact GitHub style/film source and reuse relevant motion modules; do not copy unrelated scene content.
+
+## video-to-template
+Use production-tools/package_film.py with explicit licence. Record checker results separately; no generic import claim.
+
+## media
+Use cleared committed source and prepared raster/decoded media. Original generator integrations remain opt-in only.
+
+## design
+Use motion/typography.ts and actual frame evidence for title and thumbnail; no mandatory viewer controls.
+
+## game
+Keep original game kits as separate reference; no playable app in viewer.
+
+## openmotion-cloud
+Optional reference only, no mandatory account or paid media.
+
+## style-library
+Read library/styles/SCHEMA.md, original full schema and versioned draft. Keep department keys, evidence and approvals.
+
+## reference-analyst
+Use original measure.py probe/cuts/frames/curve/ink/look/extract and recreate helpers where available. Record measured values and screenshots.
+
+## script-and-voice
+Use real timed transcript from source audio; no automatic voice provider or guessed timestamps.
+
+## footage-research
+Use original asset checker only with matching schema. Record creator, URL, licence and actual permitted redistribution.
+
+## editor
+Use actual cut frames and core timing; motion/read/hold separately; use original measure.py for observed source rhythm.
+
+## captions
+Use original stack_layout.py, caption_check.py and zone_check.py with actual frames; draw measured layout via motion/typography.ts.
+
+## typography-titles
+Use original prepare_font.py and font_specimen.py when available; motion/typography.ts fits actual ink and draws provided layouts.
+
+## ui-motion-graphics
+Use motion/ui.ts state-driven phone and followAction; read real-app grammar for actual UI reconstruction; not all upstream apps ported.
+
+## animator
+Read relevant MODE.md. Use motion/animator.ts graph, five patterns, route, stick; motion/breakdown.ts for parts/materials. Paid zachdfilms remains opt-in, not ported as photoreal engine.
+
+## vox-animation
+Use motion/vox.ts paper/cutout/marks/charts/camera/spotlight/captions. Original VoxKit remains visual reference.
+
+## video-effects
+Use motion/effects.ts matte and source compositing; motion/reconstruction.ts texture and particles.
+
+## vfx-glitch
+Use motion/effects.ts bounded source-block version only when style needs it. No flashing default.
+
+## color-grading
+Use original refgrade.py for reference LUT where available and motion/effects.ts parseCube/applyCube.
+
+## music-director
+Use original analyze_track.py/plan_music.py/score_mix.py with real tracks when available. Use motion/audio.ts schedule; no fake BPM or LUFS.
+
+## sound-design
+Use motion/audio.ts cues, ducking and sample analysis; actual loudness via original tools/ffmpeg.
+
+## qa-delivery
+Use original verify_export.py, zone_check.py, caption_check.py and measure.py on actual output if accessible. Keep separate not_run status for unavailable evidence.

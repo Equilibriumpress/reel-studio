@@ -2,7 +2,7 @@ name: ReelCraft Pages
 on:
   push:
     branches: [main]
-    paths: ['studio/**','projects/**','films/**','library/**','index.html','package.json','vite.config.ts','.github/workflows/reelcraft-pages.yml']
+    paths: ['studio/**','motion/**','projects/**','films/**','library/**','index.html','package.json','vite.config.ts','.github/workflows/reelcraft-pages.yml']
   workflow_dispatch:
 permissions:
   contents: read

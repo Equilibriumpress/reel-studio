@@ -10,3 +10,6 @@ ChatGPT is the producer, director, researcher, animator, editor and sound design
 5. Commit through GitHub. The existing Pages workflow builds and deploys. No extra test Actions. The viewer renders and exports the committed film. Check deployment and communicate any blocker. Do not claim playback or MP4 verification without running it.
 
 For scoped feedback, read existing film source and feedback, adjust only requested shots and preserve approved masters unless the user explicitly approves a master change. All upstream native paths, RAEA commands and paid/AI media calls are subordinate to the browser adapters and user constraints. The studio never executes agents itself.
+
+## Native skill integration (0.4)
+Before creating film-specific code, read browser-skills/NATIVE-INTEGRATION.md, motion/README.md and the selected original MODE.md/component source. Reuse shared components where appropriate; bespoke scenes remain unrestricted. Read production-tools/README.md for agent-side measurement, font, caption, audio and export tools; execute only when accessible and report evidence. Full style locks use library/styles/SCHEMA.md. No extra viewer screens or test workflows.
