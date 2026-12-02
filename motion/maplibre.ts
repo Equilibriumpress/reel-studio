@@ -1,4 +1,5 @@
 import maplibregl from 'maplibre-gl'
+import 'maplibre-gl/dist/maplibre-gl.css'
 import type {FrameRequest} from '../studio/film'
 import {clamp,smooth,lerp,rect,label,circle} from './core'
 type P=[number,number]

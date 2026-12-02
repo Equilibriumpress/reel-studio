@@ -1,0 +1,63 @@
+{
+  "id": "real-app-lab-002",
+  "renderer": "custom",
+  "series": "Real App Motion",
+  "revision": "1.0",
+  "thumbnailTime": 1.6,
+  "title": "Real App Lab · Google & Documents",
+  "brief": "Browser adaptation study of upstream component concepts. Fictional data and approximate UI reconstruction, not recorded app footage.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "real-app-motion",
+    "name": "Real App Motion",
+    "bg": "#23394c",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Browser adaptation study of upstream component concepts. Fictional data and approximate UI reconstruction, not recorded app footage.",
+    "version": 1,
+    "grain": 0,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Original or cleared material; review actual frames.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "google-search",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s2",
+      "title": "google-sheets",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s3",
+      "title": "google-forms",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s4",
+      "title": "google-calendar",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s5",
+      "title": "chrome-pdf",
+      "caption": "",
+      "seconds": 5
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Browser adaptation study of upstream component concepts. Fictional data and approximate UI reconstruction, not recorded app footage.",
+  "keywords": "ReelCraft, motion design, technical study",
+  "approved": false
+}

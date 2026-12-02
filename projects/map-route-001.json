@@ -1,0 +1,39 @@
+{
+  "id": "map-route-001",
+  "renderer": "custom",
+  "series": "Map Route Cinema",
+  "revision": "1.0",
+  "thumbnailTime": 1.6,
+  "title": "New York · Times Square to Empire State",
+  "brief": "Original upstream walking-route fixture; live map, 3D buildings and route animation. Not current navigation advice.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "map-route-cinema",
+    "name": "MapLibre Route Cinema",
+    "bg": "#23394c",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Original upstream walking-route fixture; live map, 3D buildings and route animation. Not current navigation advice.",
+    "version": 1,
+    "grain": 0,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Original or cleared material; review actual frames.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Times Square to Empire State",
+      "caption": "",
+      "seconds": 8
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original upstream walking-route fixture; live map, 3D buildings and route animation. Not current navigation advice.",
+  "keywords": "ReelCraft, motion design, technical study",
+  "approved": false
+}

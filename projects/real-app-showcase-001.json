@@ -1,0 +1,105 @@
+{
+  "id": "real-app-showcase-001",
+  "renderer": "custom",
+  "series": "Real App Motion",
+  "revision": "1.0",
+  "thumbnailTime": 1.6,
+  "title": "Real App · Showcase Lab",
+  "brief": "Twelve original browser adaptations of upstream showcase concepts, using synthetic geometric artwork rather than the original private footage.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "real-app-motion",
+    "name": "Showcase Lab",
+    "bg": "#23394c",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Twelve original browser adaptations of upstream showcase concepts, using synthetic geometric artwork rather than the original private footage.",
+    "version": 1,
+    "grain": 0,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Original or cleared material; review actual frames.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "held-card",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s2",
+      "title": "paper-cut",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s3",
+      "title": "doodle-boil",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s4",
+      "title": "depth-scatter",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s5",
+      "title": "sticky-text",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s6",
+      "title": "before-after",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s7",
+      "title": "frame-break",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s8",
+      "title": "orbit",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s9",
+      "title": "green-screen",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s10",
+      "title": "digital-zoom",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s11",
+      "title": "comment-cta",
+      "caption": "",
+      "seconds": 3
+    },
+    {
+      "id": "s12",
+      "title": "grade-ledger",
+      "caption": "",
+      "seconds": 3
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Twelve original browser adaptations of upstream showcase concepts, using synthetic geometric artwork rather than the original private footage.",
+  "keywords": "ReelCraft, motion design, technical study",
+  "approved": false
+}
