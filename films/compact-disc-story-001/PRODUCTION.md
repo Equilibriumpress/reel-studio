@@ -1,0 +1,1 @@
+Original upstream creative references and browser contract used. Original illustrated CD and deck, no archival photograph. Philips/Sony dates and optical/digital mechanism verified; waveform is illustrative, not recovered CD audio. No paid generation. Source review only; user approval and actual export not verified.

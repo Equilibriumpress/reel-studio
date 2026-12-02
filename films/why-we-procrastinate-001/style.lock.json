@@ -1,0 +1,16 @@
+{
+  "id": "advanced-character-stories",
+  "name": "Advanced Character Stories",
+  "version": 1,
+  "bg": "#f0e9dc",
+  "ink": "#202124",
+  "accent": "#e2ad76",
+  "description": "An office cartoon about delaying a task for immediate relief, followed by a deadline. An illustrative example of short-term mood regulation, not a universal explanation.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original or cleared assets; actual render review required.",
+  "history": [],
+  "status": "draft",
+  "duration": 9
+}

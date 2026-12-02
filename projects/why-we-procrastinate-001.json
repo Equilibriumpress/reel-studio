@@ -1,0 +1,39 @@
+{
+  "id": "why-we-procrastinate-001",
+  "renderer": "custom",
+  "series": "Advanced Character Stories",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Why We Procrastinate",
+  "brief": "An office cartoon about delaying a task for immediate relief, followed by a deadline. An illustrative example of short-term mood regulation, not a universal explanation.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "advanced-character-stories",
+    "name": "Advanced Character Stories",
+    "version": 1,
+    "bg": "#f0e9dc",
+    "ink": "#202124",
+    "accent": "#e2ad76",
+    "description": "An office cartoon about delaying a task for immediate relief, followed by a deadline. An illustrative example of short-term mood regulation, not a universal explanation.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original or cleared assets; actual render review required.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "The office and the deadline",
+      "seconds": 9,
+      "caption": ""
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "An office cartoon about delaying a task for immediate relief, followed by a deadline. An illustrative example of short-term mood regulation, not a universal explanation.",
+  "keywords": "why we procrastinate, motion design, ReelCraft",
+  "approved": false
+}

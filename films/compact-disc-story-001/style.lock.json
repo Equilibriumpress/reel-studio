@@ -1,0 +1,16 @@
+{
+  "id": "mixed-media-documentary",
+  "name": "Mixed Media Documentary",
+  "version": 1,
+  "bg": "#F2C14E",
+  "ink": "#151515",
+  "accent": "#e2ad76",
+  "description": "Four editorial scenes explain Philips and Sony’s compact disc, its 1982 launch in Japan, optical reading and digital playback. Original illustrated cutouts rather than historic photographs.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original or cleared assets; actual render review required.",
+  "history": [],
+  "status": "draft",
+  "duration": 20
+}

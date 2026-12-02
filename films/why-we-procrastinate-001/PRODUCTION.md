@@ -1,0 +1,1 @@
+Original upstream creative references and browser contract used. Original pose engine, props, facial animation and original office beats retained, timing extended; answer revised to reflect Sirois and Pychyl (2013). Silent. No paid generation. Source review only; user approval and actual export not verified.

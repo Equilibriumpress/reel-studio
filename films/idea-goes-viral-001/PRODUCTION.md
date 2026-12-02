@@ -1,0 +1,1 @@
+Original upstream creative references and browser contract used. Original spread engine and branches/depth retained. Silent, no empirical forecast. No paid generation. Source review only; user approval and actual export not verified.

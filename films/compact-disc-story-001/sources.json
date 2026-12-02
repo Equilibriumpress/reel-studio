@@ -1,0 +1,13 @@
+{
+  "references": [
+    "skills/vox-animation/assets/VoxDemo.tsx",
+    "skills/vox-animation/references/native-build.md",
+    "https://www.philips.nl/en/a-w/philips-museum/stories/compact-disc.html",
+    "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-07.html",
+    "https://www.computerhistory.org/storageengine/philips-demonstrates-digital-compact-disc/"
+  ],
+  "artwork": "Original programmatic graphics or retained MIT source adaptation",
+  "externalAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

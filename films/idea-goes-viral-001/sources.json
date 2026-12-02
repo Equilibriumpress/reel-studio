@@ -1,0 +1,10 @@
+{
+  "references": [
+    "skills/animator/modes/minimal-graphics/examples/idea-goes-viral.json",
+    "skills/animator/modes/minimal-graphics/assets/template.html"
+  ],
+  "artwork": "Original programmatic graphics or retained MIT source adaptation",
+  "externalAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

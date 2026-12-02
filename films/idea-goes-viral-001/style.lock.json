@@ -1,0 +1,16 @@
+{
+  "id": "minimal-graphics-cinema",
+  "name": "Minimal Graphics Cinema",
+  "version": 1,
+  "bg": "#C95F3C",
+  "ink": "#f4efe6",
+  "accent": "#e2ad76",
+  "description": "A branching network grows from one idea; an illustrative model in which each person reaches three new people, not a forecast of social-media reach.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original or cleared assets; actual render review required.",
+  "history": [],
+  "status": "draft",
+  "duration": 12
+}

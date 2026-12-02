@@ -1,0 +1,11 @@
+{
+  "references": [
+    "skills/animator/modes/stick-figure/examples/procrastination.json",
+    "skills/animator/modes/stick-figure/assets/template.html",
+    "https://doi.org/10.1111/spc3.12011"
+  ],
+  "artwork": "Original programmatic graphics or retained MIT source adaptation",
+  "externalAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}
