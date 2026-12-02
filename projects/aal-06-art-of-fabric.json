@@ -1,0 +1,51 @@
+{
+  "id": "aal-06-art-of-fabric",
+  "renderer": "custom",
+  "series": "Advanced Animation Lab",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "The Art of Fabric",
+  "brief": "A suspended textile responds to gravity and changing wind. A fixed-step position-based constraint solver deforms an actual triangulated surface.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "aal-06",
+    "name": "Soft Body & Cloth Animation",
+    "version": 1,
+    "bg": "#142839",
+    "ink": "#f9f0dd",
+    "accent": "#e5c28c",
+    "description": "A suspended textile responds to gravity and changing wind. A fixed-step position-based constraint solver deforms an actual triangulated surface.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Deterministic time, clear educational model, no AI imagery.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Suspended textile",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s2",
+      "title": "Wind and tension",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s3",
+      "title": "Material in motion",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "A suspended textile responds to gravity and changing wind. A fixed-step position-based constraint solver deforms an actual triangulated surface.",
+  "keywords": "the art of fabric, Soft Body & Cloth Animation, motion design",
+  "approved": false
+}

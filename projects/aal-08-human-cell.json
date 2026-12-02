@@ -1,0 +1,51 @@
+{
+  "id": "aal-08-human-cell",
+  "renderer": "custom",
+  "series": "Advanced Animation Lab",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "Inside a Human Cell",
+  "brief": "A stylized 3D cutaway of a human cell shows membrane, nucleus, mitochondria and ribosomes. Camera movement and particle transport emphasize organelles rather than exact microscopy.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "aal-08",
+    "name": "Microscopic Cinema",
+    "version": 1,
+    "bg": "#142839",
+    "ink": "#f9f0dd",
+    "accent": "#e5c28c",
+    "description": "A stylized 3D cutaway of a human cell shows membrane, nucleus, mitochondria and ribosomes. Camera movement and particle transport emphasize organelles rather than exact microscopy.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Deterministic time, clear educational model, no AI imagery.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "The cell",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s2",
+      "title": "Nucleus and mitochondria",
+      "caption": "",
+      "seconds": 5
+    },
+    {
+      "id": "s3",
+      "title": "Ribosomes and proteins",
+      "caption": "",
+      "seconds": 5
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "A stylized 3D cutaway of a human cell shows membrane, nucleus, mitochondria and ribosomes. Camera movement and particle transport emphasize organelles rather than exact microscopy.",
+  "keywords": "inside a human cell, Microscopic Cinema, motion design",
+  "approved": false
+}

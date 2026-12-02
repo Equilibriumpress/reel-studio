@@ -1,0 +1,16 @@
+{
+  "id": "aal-05",
+  "name": "Fluid Cinema",
+  "version": 1,
+  "bg": "#142839",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "Illustrative moving tracer particles in deterministic velocity fields show wind-driven surface motion, rotating circulation and a schematic density-driven circulation loop. Not a real ocean forecast or Navier-Stokes simulation.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic time, clear educational model, no AI imagery.",
+  "history": [],
+  "status": "draft",
+  "duration": 15
+}

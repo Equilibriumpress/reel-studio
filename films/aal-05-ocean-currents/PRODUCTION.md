@@ -1,0 +1,1 @@
+Uses seeded midpoint-integrated tracer advection with analytic fields and stored snapshots. Does not solve pressure, conservation of mass or ocean heat transport. Loop overlay is schematic, not observed water trajectories. No AI imagery or external runtime assets. Build and actual playback/export are separate checks.

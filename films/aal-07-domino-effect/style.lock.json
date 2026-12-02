@@ -1,0 +1,16 @@
+{
+  "id": "aal-07",
+  "name": "Physics Cinema",
+  "version": 1,
+  "bg": "#142839",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "Twenty-four dominoes transfer a falling motion along a line. A reduced rotational dynamics model integrates angular acceleration and transfers momentum at a fixed contact threshold.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic time, clear educational model, no AI imagery.",
+  "history": [],
+  "status": "draft",
+  "duration": 12
+}

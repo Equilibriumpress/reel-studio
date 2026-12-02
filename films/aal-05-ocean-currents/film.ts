@@ -1,0 +1,11 @@
+import type {FilmFrame} from '../../studio/film'
+import {flowReplay,currentField} from '../../motion/aal-physical'
+import {title} from '../../motion/aal-common'
+import {surface,seeded,clamp,label,trace,circle} from '../../motion/core'
+import {cinemaScore} from '../../motion/cinema-score'
+let frames:Float32Array[]|undefined,plate:HTMLCanvasElement|undefined
+export async function prepare(){frames??=flowReplay(15,2200);plate??=surface(1080,1920,c=>{const g=c.createLinearGradient(0,0,1080,1920);g.addColorStop(0,'#1b5064');g.addColorStop(.4,'#0c344b');g.addColorStop(1,'#041626');c.fillStyle=g;c.fillRect(0,0,1080,1920);for(let i=0;i<600;i++){const x=seeded(i+5)*1080,y=seeded(i+234)*1920,r=30+seeded(i+790)*95;const q=c.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,'#6bc2c909');q.addColorStop(1,'#6bc2c900');c.fillStyle=q;c.fillRect(x-r,y-r,r*2,r*2)}})}
+export async function beforeFrame(){if(!frames)await prepare()}
+export function release(){frames=undefined;plate=undefined}
+export function draw({ctx:c,index,time,local}:FilmFrame){if(!frames||!plate)throw Error('Flow simulation not prepared');c.drawImage(plate,0,0);const x0=65,y0=520,w=950,h=740,frame=Math.min(frames.length-1,Math.floor(time*30)),p=frames[frame];c.save();c.beginPath();c.roundRect(x0,y0,w,h,22);c.clip();for(let j=0;j<3;j++){c.beginPath();for(let i=j*2;i<p.length;i+=6){for(let k=0;k<8;k++){const a=frames[Math.max(0,frame-k*2)],x=a[i],y=a[i+1];if(k===0)c.moveTo(x0+x*w,y0+y*h);else{const b=frames[Math.max(0,frame-(k-1)*2)];if(Math.abs(x-b[i])>.5||Math.abs(y-b[i+1])>.5)c.moveTo(x0+x*w,y0+y*h);else c.lineTo(x0+x*w,y0+y*h)}}}c.strokeStyle=['#a1eddf65','#4eb9d28a','#e8c28282'][j];c.lineWidth=1.6+j*.4;c.stroke()}if(index===2){c.save();c.globalAlpha=.78;trace(c,[[180,665],[810,665],[850,1110],[225,1110],[180,665]],1,'#f1cb88',5);label(c,'WARMER / SURFACE',200,590,25,'#f1cb88');label(c,'COLDER / DEEPER',230,1165,25,'#a8e7f2');c.restore()}c.restore();title(c,5,['How ocean currents work','Circulation','Water density matters'][index],['Wind transfers momentum to surface water','Rotating circulation · illustrative field','Temperature and salinity affect density'][index],local,'#9bdbde');label(c,'SCHEMATIC FLOW · NOT A GEOGRAPHIC MODEL',76,1420,22,'#bbd9dd')}
+export function audio(ctx:OfflineAudioContext){cinemaScore(ctx,[5,5,5],[73.42,110,146.83,220],.11)}

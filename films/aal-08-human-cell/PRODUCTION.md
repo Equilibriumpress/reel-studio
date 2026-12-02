@@ -1,0 +1,1 @@
+Original 3D educational model. Organelles not to scale, positions and moving particles illustrative; no real microscopic footage or molecular simulation. No AI imagery or external runtime assets. Build and actual playback/export are separate checks.

@@ -1,0 +1,51 @@
+{
+  "id": "aal-07-domino-effect",
+  "renderer": "custom",
+  "series": "Advanced Animation Lab",
+  "revision": "1.0",
+  "thumbnailTime": 2,
+  "title": "The Domino Effect",
+  "brief": "Twenty-four dominoes transfer a falling motion along a line. A reduced rotational dynamics model integrates angular acceleration and transfers momentum at a fixed contact threshold.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "aal-07",
+    "name": "Physics Cinema",
+    "version": 1,
+    "bg": "#142839",
+    "ink": "#f9f0dd",
+    "accent": "#e5c28c",
+    "description": "Twenty-four dominoes transfer a falling motion along a line. A reduced rotational dynamics model integrates angular acceleration and transfers momentum at a fixed contact threshold.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Deterministic time, clear educational model, no AI imagery.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "One small push",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s2",
+      "title": "A chain reaction",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s3",
+      "title": "The final fall",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Twenty-four dominoes transfer a falling motion along a line. A reduced rotational dynamics model integrates angular acceleration and transfers momentum at a fixed contact threshold.",
+  "keywords": "the domino effect, Physics Cinema, motion design",
+  "approved": false
+}

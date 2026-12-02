@@ -1,0 +1,16 @@
+{
+  "id": "aal-08",
+  "name": "Microscopic Cinema",
+  "version": 1,
+  "bg": "#142839",
+  "ink": "#f9f0dd",
+  "accent": "#e5c28c",
+  "description": "A stylized 3D cutaway of a human cell shows membrane, nucleus, mitochondria and ribosomes. Camera movement and particle transport emphasize organelles rather than exact microscopy.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Deterministic time, clear educational model, no AI imagery.",
+  "history": [],
+  "status": "draft",
+  "duration": 15
+}

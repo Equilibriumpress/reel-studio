@@ -1,0 +1,1 @@
+Reduced rotational ODE at 240 Hz with threshold-based momentum transfer. No rigid-body collision manifold or contact solver; illustrative, not engineering simulation. Sound ticks are tied to simulated activation. No AI imagery or external runtime assets. Build and actual playback/export are separate checks.

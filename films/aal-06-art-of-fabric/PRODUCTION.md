@@ -1,0 +1,1 @@
+Verlet-style position integration at 120 Hz, structural/shear/bending distance constraints, 6 iterations, three fixed points. Precomputed 30 fps snapshots. Not a calibrated real material; no self-collision. No AI imagery or external runtime assets. Build and actual playback/export are separate checks.
