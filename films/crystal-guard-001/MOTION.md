@@ -1,0 +1,3 @@
+# Crystal Guard
+
+24s, 1080×1920, 30 fps. 5s arena introduction, 6s first replay segment, 7s middle replay segment, 6s concluding segment. Original game ticks run at 20 Hz and are compressed to the film timeline. Actual simulation state drives positions, enemies, health, waves and result. KayKit rigs use embedded clips. No server, no user input, no implied gameplay recording. Original music. Verify actual model loading, animation pose, replay outcome, pacing and export.

@@ -88,3 +88,6 @@ Native source decoder: motion/native-video.ts. Real App second-generation gramma
 
 ## Premium cinema examples
 For full product breakdown use `motion/premium-breakdown.js`, with original spec format and original upstream mode. For non-AI paper diorama use `films/history-of-vinyl-001` as a candidate reference: physical props, paper texture, restrained burnt-orange accent and lighting. Do not treat either style as approved master without user review. Historical facts and illustrative geometry must be distinguished.
+
+## Additional original example productions
+Use direct `minimal-story.js` and `character-story.js` ports for original five-pattern and timed character engine examples. For advanced effects, type, and grades use the new reference films, keeping real-footage segmentation, measured reference matching and exact homography separate. Game Cinema imports the retained game simulation and original CC0 character files, but produces a noninteractive cinematic replay. All new films are candidates, not approved masters.

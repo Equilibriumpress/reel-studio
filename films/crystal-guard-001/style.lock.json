@@ -1,0 +1,16 @@
+{
+  "id": "game-cinema",
+  "name": "3D Game Cinema",
+  "version": 1,
+  "bg": "#17283a",
+  "ink": "#fff0d6",
+  "accent": "#e2bf86",
+  "description": "Original game logic replay, animated CC0 KayKit characters, 3D arena and HUD.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Actual deterministic simulation state, no invented victory, no interactive server.",
+  "history": [],
+  "status": "draft",
+  "duration": 24
+}

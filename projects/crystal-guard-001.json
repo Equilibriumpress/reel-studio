@@ -1,0 +1,57 @@
+{
+  "id": "crystal-guard-001",
+  "renderer": "custom",
+  "series": "3D Game Cinema",
+  "revision": "1.0",
+  "thumbnailTime": 8,
+  "title": "Crystal Guard",
+  "brief": "24-second cinematic replay of original Crystal Guard logic using its retained Mage and Knight GLB rigs, scripted reference inputs and seeded simulation. A film, not a playable multiplayer game.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "game-cinema",
+    "name": "3D Game Cinema",
+    "version": 1,
+    "bg": "#17283a",
+    "ink": "#fff0d6",
+    "accent": "#e2bf86",
+    "description": "Original game logic replay, animated CC0 KayKit characters, 3D arena and HUD.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Actual deterministic simulation state, no invented victory, no interactive server.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Crystal Guard",
+      "seconds": 5,
+      "caption": ""
+    },
+    {
+      "id": "s2",
+      "title": "The first wave",
+      "seconds": 6,
+      "caption": ""
+    },
+    {
+      "id": "s3",
+      "title": "Hold the arena",
+      "seconds": 7,
+      "caption": ""
+    },
+    {
+      "id": "s4",
+      "title": "The final result",
+      "seconds": 6,
+      "caption": ""
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "A cinematic time-compressed replay of a crystal-defense game with two animated characters. The original game's authoritative state determines the objective, waves and outcome.",
+  "keywords": "Crystal Guard, game cinema, KayKit, game replay, 3D motion",
+  "approved": false
+}

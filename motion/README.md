@@ -22,3 +22,11 @@ Native timestamp decoder (Mediabunny 1.66.5, MPL-2.0, https://github.com/Vanilag
 
 ## Premium product cinema
 `premium-breakdown.js` adapts the retained upstream breakdown HTML at source level, including its material and texture system, complete shape library, copy/grid geometry, bounding-box camera fit and part-anchored labels. Use an original or verified part specification. The smartphone and keyboard films are direct examples; new instances use detached canvases, no global autoplay and explicit disposal. Actual rendered frames and browser export remain separate acceptance checks.
+
+## Advanced examples — second production round
+- `minimal-story.js`, `character-story.js`: direct retained MIT original template adapters, detached canvases and deterministic render time.
+- `editorial-plates.ts`, `advanced-compositing.ts`: original animated illustration layers, masks, grid and pixel stretch, tessellated quadrilateral mapping. Not live-action segmentation.
+- `cinematic-grades.ts`: original 17³ LUT curves, trilinear interpolation and cube text export helper. Not measured reference matching or relighting.
+- `crystal-replay.ts`: original game logic and reference routes, seeded offline replay, no multiplayer backend.
+- `cinema-score.ts`: original synthesized sound.
+Actual frames and export remain separate acceptance checks.

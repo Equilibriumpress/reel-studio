@@ -1,0 +1,19 @@
+{
+  "references": [
+    "skills/game/assets/kits/coop-3d/logic.js",
+    "skills/game/assets/kits/coop-3d/design/plan.md",
+    "skills/game/assets/kits/characters/README.md"
+  ],
+  "models": {
+    "files": [
+      "skills/game/assets/kits/characters/Mage.glb",
+      "skills/game/assets/kits/characters/Knight.glb"
+    ],
+    "creator": "Kay Lousberg, KayKit Adventurers 1.0",
+    "license": "CC0; retained LICENSE-KayKit.txt"
+  },
+  "artwork": "Original arena, enemies, HUD and score",
+  "externalRuntimeAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}
