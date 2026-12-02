@@ -1,0 +1,13 @@
+{
+  "id": "map-route-cinema",
+  "version": "1.0.0",
+  "status": "candidate",
+  "referenceProject": "map-route-001",
+  "rules": [
+    "Verified geometry",
+    "Attribution in every frame",
+    "Fail on tile readiness error",
+    "Never invent route time"
+  ],
+  "approval": "pending"
+}

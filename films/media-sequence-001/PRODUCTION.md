@@ -1,0 +1,1 @@
+Tests deterministic media-layer code path with a known synthetic indexed source, not native MP4 decoding or AI generation. No runtime test performed at authoring.

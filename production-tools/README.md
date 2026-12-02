@@ -16,3 +16,7 @@ Use check_assets.py only with its expected schema. Verify rendered frames, real-
 ## Package
 python production-tools/package_film.py <project-id> <output.zip> --license-id <SPDX-or-LicenseRef> --license-file <explicit-terms-file>
 Source-portable context for this runtime, not a universal executable timeline. Official schema/checker validation still required.
+
+## Advanced media
+python production-tools/prepare_clip.py input.mp4 public/media/<film>/<revision> --source <source> --license <terms>
+Normalizes to 30fps numbered JPEG frames, extracts PCM audio, verifies inventory and writes source/frame hashes. Agent-side only; final browser MP4 remains unchanged. Inspect actual frame continuity, public asset rights, memory and sound. No AI provider is called by this script.

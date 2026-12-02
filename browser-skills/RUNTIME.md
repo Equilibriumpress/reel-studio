@@ -15,3 +15,6 @@ Use actual representative frames and normal-speed playback if available; state e
 
 ## Shared native techniques
 Read NATIVE-INTEGRATION.md. Import motion/core, vox, animator, breakdown, reconstruction, ui, effects, typography and audio as relevant. They do not impose an outer template. Prepare external media before frame draw. Use agent-side original Python tools, not in viewer. Original reconstruction is imported unchanged. Full style schema lives in library/styles/SCHEMA.md.
+
+### Async frame contract
+Optional beforeFrame({project,scene,index,time,local,mode,signal}) awaits required decoded media/tiles. It runs in a per-film queue before synchronous draw, including export and thumbnail. release() frees WebGL or video resources when leaving a project. Async posters deliberately show a text cover to avoid allocating all map/video engines at once. Preview coalesces requests and may skip frames if a map is slow; export waits for every frame. mediaLayer supports numbered CFR assets for strict export, HTMLVideoElement seeking for preview only. Audio companion must be extracted if source has required audio. Agent-side preparation is not final rendering.

@@ -1,0 +1,6 @@
+---
+name: real-app
+description: Real App Motion browser components and reference-driven UI animation.
+---
+Read original ui-motion-graphics/SKILL.md, real-app-kit.tsx, real-app-hooks.tsx, showcase-lab.tsx and real-app-motion-grammar.md. Use motion/real-app.ts and motion/showcase.ts for reusable browser studies. The port contains approximate independently authored screens, not pixel-exact clones. Reconstruct actual product interface from current reference screenshots and confirmed behavior before calling it a real app recording. All financial and personal data fictional; never generate deceptively real payment proof. Use one zoom per beat, action-following pan, active cursor/row/message, measured speech timing and meaningful holds. No random floating cards. Source assets and fonts require redistribution rights. 
+Inventory: phone/browser, status, messaging, family hooks, iOS year calendar and notification, search, sheets, forms, calendar, PDF, messages, market, pay, social/CTA, caption and end card. Twelve showcase concepts have separate authored draws; the original matte/footage-specific effect fidelity still needs further work. Split-screen uses mediaLayer + clip/mask; no original private footage. The app promotion master remains a candidate until user-approved with actual app assets.

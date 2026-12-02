@@ -1,0 +1,15 @@
+{
+  "id": "photorealistic-cinema",
+  "version": "1.0.0",
+  "status": "blocked-candidate",
+  "referenceProjects": [],
+  "rules": [
+    "Explicit AI and spend approval",
+    "Verified facts and scenario distinction",
+    "Retain original audio where permitted",
+    "White/yellow outlined title",
+    "Source/job/rights log"
+  ],
+  "approval": "pending",
+  "blocker": "External provider not connected; no generated media"
+}

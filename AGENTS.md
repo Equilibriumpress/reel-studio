@@ -13,3 +13,6 @@ For scoped feedback, read existing film source and feedback, adjust only request
 
 ## Native skill integration (0.4)
 Before creating film-specific code, read browser-skills/NATIVE-INTEGRATION.md, motion/README.md and the selected original MODE.md/component source. Reuse shared components where appropriate; bespoke scenes remain unrestricted. Read production-tools/README.md for agent-side measurement, font, caption, audio and export tools; execute only when accessible and report evidence. Full style locks use library/styles/SCHEMA.md. No extra viewer screens or test workflows.
+
+## Advanced engines (0.5)
+Read browser-skills/map-route/SKILL.md, real-app/SKILL.md or photorealistic-cinema/SKILL.md when relevant. Route research and external generation are agent-side only. AI generation is strictly opt-in for named project and approved cost; no keys, calls or billing in viewer. Use asynchronous beforeFrame for maps and prepared media; source MP4 seeking is preview-only. For strict export, prepare a numbered CFR sequence and separate audio; no silent substitutions. No new editor, no additional test Actions.

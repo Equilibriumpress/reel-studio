@@ -19,7 +19,7 @@ add("MOTION.md",(film/"MOTION.md").read_bytes(),"motion")
 add("presets/project.json",project.read_bytes(),"preset")
 buf=io.BytesIO()
 with zipfile.ZipFile(buf,"w",zipfile.ZIP_DEFLATED) as z:
-    for folder in [film,ROOT/"motion",ROOT/"studio",ROOT/"LICENSES"]:
+    for folder in [film,ROOT/"motion",ROOT/"studio",ROOT/"LICENSES",ROOT/"public"/"media"/args.id]:
         for path in folder.rglob("*"):
             if path.is_file(): z.write(path,path.relative_to(ROOT).as_posix())
     for name in ["NOTICE","package.json","vite.config.ts","index.html","skills/recreate/assets/reconstruction.js"]:

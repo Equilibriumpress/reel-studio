@@ -10,3 +10,9 @@ Production tools for ChatGPT, not viewer presets. Import only relevant component
 - typography: measured text fit, precomputed optical stack placement, timed word drawing. Use original stack_layout.py for optical collision calculations.
 - audio: scheduling and sample peak/RMS, not LUFS.
 Source: original claude-reel-studio at 91b7ce4f7d5f6c1f3fca32409f7483bf9318e676. Original notices and licences retained. Ports are new code based on original concepts; reconstruction imports original code.
+
+## Advanced engines 0.5
+- maplibre.ts: live OpenFreeMap route layer, actual coordinates, camera, extrusion, globe, attribution, strict tile wait, GeoJSON/GPX parser. No antimeridian split or DEM; actual device performance pending.
+- video.ts: prepared CFR frames and companion audio; native video seek preview only. No universal in-browser MP4 demux/decoder yet.
+- real-app.ts: independently authored approximations of the original component families; not pixel-equivalent. showcase.ts: twelve concept studies, not original private assets.
+- photoreal.ts: source-clip compositor and outlined title; requires external, explicitly approved media. No generator bundled.

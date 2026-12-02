@@ -1,0 +1,20 @@
+{
+  "id": "real-app-motion",
+  "version": "1.0.0",
+  "status": "candidate",
+  "referenceProjects": [
+    "real-app-lab-001",
+    "real-app-lab-002",
+    "real-app-lab-003",
+    "real-app-lab-004",
+    "real-app-showcase-001"
+  ],
+  "rules": [
+    "Accurate reference-driven UI",
+    "Fictional demo values",
+    "One zoom per beat, follow active action",
+    "Readable hold, measured word timing"
+  ],
+  "approval": "pending",
+  "limitations": "Approximate screens; no verified actual app screenshots."
+}

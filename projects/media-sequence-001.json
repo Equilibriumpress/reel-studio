@@ -1,0 +1,39 @@
+{
+  "id": "media-sequence-001",
+  "renderer": "custom",
+  "series": "Advanced Engine Labs",
+  "revision": "1.0",
+  "thumbnailTime": 0.5,
+  "title": "Media Layer · Frame Sequence",
+  "brief": "Original synthetic 30-frame SVG sequence to exercise deterministic browser media preparation. Not generated AI footage or a native MP4 decoding test.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "media-sequence",
+    "name": "Media Layer",
+    "bg": "#203447",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Original synthetic 30-frame SVG sequence to exercise deterministic browser media preparation. Not generated AI footage or a native MP4 decoding test.",
+    "version": 1,
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Exact indexed source frame.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Frame sequence",
+      "caption": "",
+      "seconds": 1
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original synthetic 30-frame SVG sequence to exercise deterministic browser media preparation. Not generated AI footage or a native MP4 decoding test.",
+  "keywords": "browser media, frame sequence",
+  "approved": false
+}

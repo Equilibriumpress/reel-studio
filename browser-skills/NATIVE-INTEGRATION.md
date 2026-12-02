@@ -79,3 +79,6 @@ Use motion/audio.ts cues, ducking and sample analysis; actual loudness via origi
 
 ## qa-delivery
 Use original verify_export.py, zone_check.py, caption_check.py and measure.py on actual output if accessible. Keep separate not_run status for unavailable evidence.
+
+## Advanced routes
+Map route: browser-skills/map-route/SKILL.md; real app: browser-skills/real-app/SKILL.md; photorealistic cinema: browser-skills/photorealistic-cinema/SKILL.md. These extend relevant department adapters. Explicit opt-in and costs for external AI generation.

@@ -1,0 +1,2 @@
+# Media Layer · Frame Sequence
+One-second original synthetic frame fixture at 30 fps. Indexed source graphics and browser title compositing. No external media or audio. Actual output still requires browser playback and export inspection.
