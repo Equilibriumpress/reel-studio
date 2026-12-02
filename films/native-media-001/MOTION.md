@@ -1,0 +1,2 @@
+# Native Video · MP4 Layers
+Three-second silent technical fixture; 5fps source and 30fps output; two independent clips and rounded mask. Verify actual decoded frame timestamps, not inferred frame count.

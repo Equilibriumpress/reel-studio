@@ -1,0 +1,1 @@
+Local source fixture ffprobe checked at 5fps and 1 second. Browser decoding and export not yet tested. No external assets.

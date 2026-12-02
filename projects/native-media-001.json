@@ -1,0 +1,45 @@
+{
+  "id": "native-media-001",
+  "renderer": "custom",
+  "series": "Advanced Engine Labs",
+  "revision": "1.0",
+  "thumbnailTime": 0.5,
+  "title": "Native Video · MP4 Layers",
+  "brief": "Original one-second silent 5fps H.264 source, displayed at 30fps with two independent native clip layers and speed change. Technical test, not AI footage.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "native-video",
+    "name": "Native Video",
+    "bg": "#203447",
+    "ink": "#f4ebd6",
+    "accent": "#dfb779",
+    "description": "Original one-second silent 5fps H.264 source, displayed at 30fps with two independent native clip layers and speed change. Technical test, not AI footage.",
+    "version": 1,
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Timestamp-based frame selection",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Native source",
+      "caption": "",
+      "seconds": 1
+    },
+    {
+      "id": "s2",
+      "title": "Half speed",
+      "caption": "",
+      "seconds": 2
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original one-second silent 5fps H.264 source, displayed at 30fps with two independent native clip layers and speed change. Technical test, not AI footage.",
+  "keywords": "native MP4, Mediabunny, browser decoding",
+  "approved": false
+}
