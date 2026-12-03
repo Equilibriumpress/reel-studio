@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "prebuild": "node production-tools/prepare-aal-media.mjs && node production-tools/prepare-anidoodle.mjs && node production-tools/check-anidoodle.mjs",
+    "prebuild": "node production-tools/prepare-aal-media.mjs && node production-tools/prepare-anidoodle.mjs && node production-tools/check-anidoodle.mjs && node production-tools/check-acm.mjs",
     "predev": "node production-tools/prepare-anidoodle.mjs"
   },
   "dependencies": {

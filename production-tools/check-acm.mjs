@@ -1,0 +1,51 @@
+// The existing Pages build runs this bounded source/actual-browser smoke check.
+// Not the full Anidoodle gate, not a new Action. No browser dependency or service in the viewer.
+import {build} from 'esbuild';
+import {writeFile,readFile,mkdir,mkdtemp,rm} from 'node:fs/promises';
+import {existsSync} from 'node:fs';
+import {join,resolve,extname} from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {spawn,execFileSync} from 'node:child_process';
+import {createServer} from 'node:http';
+import {tmpdir} from 'node:os';
+const root=fileURLToPath(new URL('../',import.meta.url)),dir=join(root,'.anidoodle-generated'),report={scope:'Original validate, original caption rules and sampled native-host frames; not full motion gate or MP4 delivery',source:null,browser:null};
+const src=`
+import {masters,acmEvidence,miraRainPose,shopMix} from '../motion/acm-films';
+import {validate} from './engine/src/canvas-core/film';
+import {readingTime} from './engine/tools/textrules.mjs';
+import {mira} from './engine/src/canvas-core/characters/mira';
+const films=masters.map(f=>({title:f.meta.title,width:f.meta.W,height:f.meta.H,frames:f.meta.durationFrames,errors:validate(f),reading:readingTime(f.meta.captions,f.meta.fps)}));
+if(films.some(f=>f.errors.length||f.width!==1080||f.height!==1920||f.reading.status!=='PASS'))throw Error(JSON.stringify(films));
+let validPoses=0;const poseIssues=[];for(let f=0;f<1800;f+=15){try{mira.pose(miraRainPose(f));validPoses++}catch(e){poseIssues.push({frame:f,error:String(e)})}}
+let music;try{const m=shopMix(48000);music={frames:m.L.length,finite:m.L.every(Number.isFinite)&&m.R.every(Number.isFinite),lufs:m.lufs,dbtp:m.dbtp,ok:m.ok,cues:m.audibility.map(x=>({kind:x.kind,ok:x.ok,marginDb:x.marginDb})),harsh:m.harshness.map(x=>({kind:x.kind,ok:x.ok}))}}catch(e){music={error:String(e)}}
+export const result={films,validPoses,poseIssues,evidence:acmEvidence,music};
+`;
+await writeFile(join(dir,'acm-check-source.ts'),src);await build({entryPoints:[join(dir,'acm-check-source.ts')],outfile:join(dir,'acm-check-source.mjs'),bundle:true,platform:'node',format:'esm',target:'node22',logLevel:'warning'});
+report.source=(await import(pathToFileURL(join(dir,'acm-check-source.mjs')).href)).result;console.log('ACM_SOURCE '+JSON.stringify(report.source));
+const entry=`
+import {masters} from '../motion/acm-films';
+import {nativeAnidoodle} from '../motion/anidoodle-native';
+import {safeZoneHits} from './engine/tools/textrules.mjs';
+const canvas=document.createElement('canvas');canvas.width=270;canvas.height=480;document.body.appendChild(canvas);
+const c=canvas.getContext('2d',{willReadFrequently:true})!;
+function snapshot(){return new Uint8ClampedArray(c.getImageData(0,0,270,480).data)}
+function diff(a:Uint8ClampedArray,b:Uint8ClampedArray){let changed=0,opaque=0;for(let i=0;i<a.length;i+=4){if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2])>12)changed++;if(b[i+3]===255)opaque++}return {changed:changed/(a.length/4),opaque:opaque/(a.length/4)}}
+function exact(a:Uint8ClampedArray,b:Uint8ClampedArray){return a.every((v,i)=>v===b[i])}
+(globalThis as any).runACM=async()=>{const out=[];for(const film of masters){let host:ReturnType<typeof nativeAnidoodle>|undefined;try{host=nativeAnidoodle(film);await host.prepare();const n=film.meta.durationFrames,frames=[0,Math.floor(n*.33),Math.floor(n*.68),n-1],probes:any[]=[];let current=0;const times:number[]=[];(globalThis as any).__ANIDOODLE_PROBE__=(r:any)=>probes.push({...r,frame:current});
+async function draw(f:number){current=f;await host!.beforeFrame({mode:'thumbnail'} as any);c.setTransform(.25,0,0,.25,0,0);c.clearRect(0,0,1080,1920);const t=performance.now();host!.draw({ctx:c,time:f/30} as any);times.push(Math.round(performance.now()-t));return snapshot()}
+const shots=[];let first=await draw(frames[0]),prev=first;for(const f of frames.slice(1)){const p=await draw(f);shots.push({frame:f,...diff(prev,p)});prev=p}
+const repeated=await draw(frames[0]);const cold=exact(first,repeated);const adjacent=await draw(Math.min(n-1,frames[1]+1)),base=await draw(frames[1]);out.push({title:film.meta.title,frames,shots,repeatedIdentical:cold,adjacentChanged:diff(adjacent,base).changed,safeZones:safeZoneHits(probes,270,480),drawMs:times});}catch(e){out.push({title:film.meta.title,error:String(e),stack:String((e as Error).stack).slice(0,800)})}finally{delete (globalThis as any).__ANIDOODLE_PROBE__;host?.release()}}return out}
+`;
+const browserEntry=join(dir,'acm-browser.ts'),bundle=join(dir,'acm-browser.js');await writeFile(browserEntry,entry);await build({entryPoints:[browserEntry],outfile:bundle,bundle:true,platform:'browser',format:'iife',target:'chrome120',define:{'import.meta.env.BASE_URL':JSON.stringify('/')},logLevel:'warning'});
+let chrome=process.env.CHROME_BIN;for(const name of ['google-chrome','chromium','chromium-browser'])if(!chrome){try{chrome=execFileSync('which',[name],{encoding:'utf8'}).trim()}catch{}}
+if(!chrome||!existsSync(chrome)){report.browser={status:'not_run',reason:'No installed Chrome binary'};}else{
+const profile=await mkdtemp(join(tmpdir(),'acm-chrome-'));let server,child,socket;
+try{
+server=createServer(async(req,res)=>{try{const p=new URL(req.url,'http://127.0.0.1').pathname;if(p==='/'){res.setHeader('content-type','text/html');res.end('<!doctype html><meta charset="utf-8"><body><script src="/qa.js"></script>');return}if(p==='/qa.js'){res.setHeader('content-type','text/javascript');res.end(await readFile(bundle));return}const file=resolve(root,'public','.'+p);if(!file.startsWith(resolve(root,'public')+'/'))throw Error('bad path');res.setHeader('content-type',extname(file)==='.json'?'application/json':extname(file)==='.ttf'?'font/ttf':'image/svg+xml');res.end(await readFile(file))}catch(e){res.statusCode=404;res.end('Missing asset')}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port+'/';
+child=spawn(chrome,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});const sleep=ms=>new Promise(r=>setTimeout(r,ms));let port;for(let i=0;i<100;i++){try{port=(await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0];break}catch{await sleep(100)}}if(!port)throw Error('Chrome did not start');const pages=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();const page=pages.find(p=>p.type==='page');socket=new WebSocket(page.webSocketDebuggerUrl);await new Promise((ok,no)=>{socket.onopen=ok;socket.onerror=no});let id=0;const calls=new Map();socket.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&calls.has(m.id)){const {ok,no,timer}=calls.get(m.id);calls.delete(m.id);clearTimeout(timer);m.error?no(Error(JSON.stringify(m.error))):ok(m.result)}};
+const call=(method,params={},timeout=15000)=>new Promise((ok,no)=>{const n=++id,timer=setTimeout(()=>{calls.delete(n);no(Error('CDP timeout '+method))},timeout);calls.set(n,{ok,no,timer});socket.send(JSON.stringify({id:n,method,params}))});
+await call('Page.navigate',{url});let loaded=false;for(let i=0;i<100;i++){try{const v=await call('Runtime.evaluate',{expression:'typeof globalThis.runACM === "function"',returnByValue:true});if(v.result?.value){loaded=true;break}}catch{}await sleep(100)}if(!loaded)throw Error('Browser bundle failed to initialise');
+const result=await call('Runtime.evaluate',{expression:'globalThis.runACM()',awaitPromise:true,returnByValue:true},180000);if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));report.browser={status:'sampled',chrome:execFileSync(chrome,['--version'],{encoding:'utf8'}).trim(),width:270,height:480,films:result.result.value};
+}catch(e){report.browser={status:'failed',error:String(e)}}finally{socket?.close();child?.kill('SIGTERM');if(server)await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true}).catch(()=>{})}}
+console.log('ACM_BROWSER '+JSON.stringify(report.browser));await mkdir(join(root,'public/licenses/anidoodle'),{recursive:true});await writeFile(join(root,'public/licenses/anidoodle/acm-validation.json'),JSON.stringify(report,null,2));
