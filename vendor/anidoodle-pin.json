@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/alexgreensh/anidoodle",
+  "commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "tree": "44966b2a8919c632ba60614b95742cb80d70979b",
+  "engineVersion": "0.10.1",
+  "license": "Apache-2.0",
+  "skillFiles": 1310,
+  "styles": 32,
+  "optionalSoundPack": "not installed"
+}

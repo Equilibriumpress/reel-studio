@@ -37,3 +37,6 @@ Actual frames and export remain separate acceptance checks.
 - `aal-morph.ts`: same-topology morph, stepped stop-motion time and staggered growth.
 - `aal-volume.ts`: half-resolution ray-integrated fog and procedural height field.
 - `films/aal-*`: twelve independent review candidates. AAL02 uses real pinned CC0 video prepared in the existing build; no synthetic fallback. Other studies use original programmatic art and music. Scientific, geographic and physical simplifications are recorded in each production record. No extra Actions or exporter changes.
+
+## Anidoodle
+Original pinned upstream Git submodule, unchanged source. prepare-anidoodle.mjs stages the engine and mechanical example in .anidoodle-generated; anidoodle-adapter.ts hosts the original frame runtime, anidoodle-gallery.ts maps all 32 original drawing films, and anidoodle-score.ts composes an original score with original DSP/SFX. Original portrait-safe inset keeps the original art aspect ratio. No replacement drawing engine.

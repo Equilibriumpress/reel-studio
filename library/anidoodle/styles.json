@@ -1,0 +1,194 @@
+[
+  {
+    "id": "balloon",
+    "name": "Crayon",
+    "module": "balloonDraw",
+    "medium": "wax crayon on toothed paper: back-and-forth scribble fills that skip the valleys, a darker crayon on the shade side, a white one burnishing the highlight, a fat contour gone over twice"
+  },
+  {
+    "id": "blueprint",
+    "name": "Cyanotype blueprint",
+    "module": "blueprint",
+    "medium": "ruling pen and spring-bow compass in white ink on Prussian-blue cyanotype stock"
+  },
+  {
+    "id": "brokenColour",
+    "name": "Broken colour",
+    "module": "brokenColour",
+    "medium": "opaque oil dabs from a loaded flat hog brush on primed linen, unmixed colours side by side for the eye to mix"
+  },
+  {
+    "id": "charcoalErasure",
+    "name": "Charcoal, erased and redrawn",
+    "module": "charcoalErasure",
+    "medium": "vine and compressed charcoal on heavy rag paper, stumped, lifted with a kneaded eraser, redrawn over its own residue"
+  },
+  {
+    "id": "colouredPencil",
+    "name": "Coloured pencil",
+    "module": "colouredPencil",
+    "medium": "wax coloured pencils hatched in one diagonal on toothy cream cartridge paper, hues layered, darks cross-hatched"
+  },
+  {
+    "id": "dreamGlaze",
+    "name": "Dream glaze",
+    "module": "dreamGlazeDraw",
+    "medium": "resin-thinned oil glazes laid with a very small soft brush on a smooth white ground: no visible stroke, every form turned pixel by pixel under one low sun, every edge hard"
+  },
+  {
+    "id": "embroidery",
+    "name": "Hand embroidery",
+    "module": "embroidery",
+    "medium": "stranded cotton floss stitched through natural plain-weave linen in a beech hoop"
+  },
+  {
+    "id": "flatVector",
+    "name": "Flat vector",
+    "module": "flatVector",
+    "medium": "pen-tool paths in a vector app, flat fills that land when a path closes, long-shadow shapes with a transparency ramp, a raster grain brush over the shade sides"
+  },
+  {
+    "id": "folkTale",
+    "name": "Folk-tale storybook",
+    "module": "folkTale",
+    "medium": "gouache and watercolour over an HB pencil drawing on cream cartridge: opaque, dry-brushed paint in the foreground thinning to a pale wash and then to bare pencil in the distance"
+  },
+  {
+    "id": "fox",
+    "name": "Cut-paper collage",
+    "module": "foxDraw",
+    "medium": "zero drawn lines: torn pieces with a white fibrous edge, scissor pieces crisp, each lifting a soft shadow off the piece below"
+  },
+  {
+    "id": "halftone",
+    "name": "Newsprint halftone",
+    "module": "halftone",
+    "medium": "web-offset newspaper print: black on a 45 degree AM screen plus one orange spot at 15 degrees, oil ink gaining into unbleached groundwood newsprint"
+  },
+  {
+    "id": "isometric",
+    "name": "Isometric cutaway",
+    "module": "isometric",
+    "medium": "flat vector planes on a true 2:1 isometric grid, three tones per material, crisp edges, pen-tool order"
+  },
+  {
+    "id": "koi",
+    "name": "Marker comic",
+    "module": "koiDraw",
+    "medium": "alcohol-marker cel fills with a hard shadow edge under one heavy contour that thickens away from the light"
+  },
+  {
+    "id": "lighthouse",
+    "name": "Risograph",
+    "module": "lighthouseDraw",
+    "medium": "soy ink, one layer per drum multiplied through its own registration offset; every other colour an overprint, tone a halftone screen per ink angle, white is bare paper"
+  },
+  {
+    "id": "lowPoly",
+    "name": "Low-poly",
+    "module": "lowPoly",
+    "medium": "triangle meshes projected by hand through a pinhole camera, each facet flat-shaded by its normal against one low sun, painter-sorted far to near; no 3D engine"
+  },
+  {
+    "id": "mellan",
+    "name": "Single-line engraving",
+    "module": "mellanUnspool",
+    "medium": "one unbroken engraved line whose width follows a procedural tone field: the whole picture is a single stroke"
+  },
+  {
+    "id": "midCentury",
+    "name": "Mid-century gouache",
+    "module": "midCentury",
+    "medium": "opaque matte designer's gouache on warm illustration board, a dry brush dragged over the flats, a loose brush-and-ink line printed off register"
+  },
+  {
+    "id": "moonPhases",
+    "name": "Chalkboard",
+    "module": "moonPhasesDraw",
+    "medium": "side-of-the-chalk scumble on a slate board, lit limbs worked twice, every stroke broken by the board's tooth with dust either side, ghosts of old lessons"
+  },
+  {
+    "id": "paintedOil",
+    "name": "Oil on canvas",
+    "module": "paintedOil",
+    "medium": "opaque oil paint with hog-bristle brushes on a toned linen canvas, lean block-in to fat impasto"
+  },
+  {
+    "id": "paperCraft",
+    "name": "Toy-theatre paper collage",
+    "module": "paperCraft",
+    "medium": "a cardboard toy theatre: patterned and sugar papers cut and torn, gouache-painted cut-outs with a white sticker margin, every piece with a card edge and a gap to the flat behind"
+  },
+  {
+    "id": "pixelArt",
+    "name": "Pixel art",
+    "module": "pixelArt",
+    "medium": "a 120x120 grid of cells, each one of 16 declared palette colours, laid one cell at a time and blown up by a whole number, no smoothing"
+  },
+  {
+    "id": "pocketWatch",
+    "name": "Ballpoint sketch",
+    "module": "pocketWatchDraw",
+    "medium": "one blue ballpoint on cream cartridge, near-constant weight; tone only from where the hatching sits, plus the blob where a firm stroke stops"
+  },
+  {
+    "id": "ranunculus",
+    "name": "Pencil & watercolour",
+    "module": "ranunculusDraw",
+    "medium": "graphite and pan watercolour on cold-press: washes that never quite fill their outline, form shaded toward one light, graphite over the paint"
+  },
+  {
+    "id": "rubberHose",
+    "name": "Rubber hose",
+    "module": "rubberHose",
+    "medium": "India ink at one pressure on a clear cel over a blue-pencil rough, flat grey paint on the back, photographed and printed on black-and-white film"
+  },
+  {
+    "id": "scrapbook",
+    "name": "Archival scrapbook",
+    "module": "scrapbook",
+    "medium": "foxed rag-paper album page; torn cards, cellulose tape, a clothespin on twine; copperplate engravings hand-tinted; typewriter, ransom-note cut letters, red pen, rubber stamp"
+  },
+  {
+    "id": "scratchboard",
+    "name": "Scratchboard",
+    "module": "scratchboard",
+    "medium": "white china clay under black India ink; every mark is ink scraped away with a knife or scratch nib"
+  },
+  {
+    "id": "stipple",
+    "name": "Pen-and-ink stipple",
+    "module": "stipple",
+    "medium": "one 0.25 mm technical pen dotted straight down onto hot-press bristol; tone is dot density only"
+  },
+  {
+    "id": "storybook",
+    "name": "Storybook pencil + watercolour",
+    "module": "storybookDraw",
+    "medium": "storybook graphite and gentle pan watercolour, drawn for a recurring character"
+  },
+  {
+    "id": "sumiE",
+    "name": "Sumi-e ink painting",
+    "module": "sumiE",
+    "medium": "one loaded soft brush of sumi ink, five dilutions, on unsized absorbent xuan paper, with a cinnabar seal"
+  },
+  {
+    "id": "toyBrick",
+    "name": "Toy brick",
+    "module": "toyBrick",
+    "medium": "moulded ABS toy bricks, rendered flat-plastic in orthographic view: face tones by the cube rule, bevel highlights, seam hairlines, real studs, a soft ground shadow"
+  },
+  {
+    "id": "woodcut",
+    "name": "Ukiyo-e colour woodblock",
+    "module": "woodcut",
+    "medium": "water-based pigment printed by baren from hand-carved cherry blocks onto damp kozo washi: a sumi keyblock, flat colour blocks, bokashi wipes"
+  },
+  {
+    "id": "wren",
+    "name": "Ink & line-wash",
+    "module": "wrenDraw",
+    "medium": "wet washes first that flood past the line and settle along each shape's bottom edge, backruns, then a flexible nib thick on the press and hair-thin on the lift"
+  }
+]

@@ -94,3 +94,6 @@ Use direct `minimal-story.js` and `character-story.js` ports for original five-p
 
 ## Advanced Animation Lab
 For new creature, continuous-camera, temporal effects, physics, microscopic, morphing, stop-motion, atmospheric and architecture projects, consult the corresponding `films/aal-*` and `motion/aal-*` modules. Use the actual skill references and source records. Preserve each new film as a review candidate until the user approves actual output. For live footage obtain rights-cleared original assets; build-time pinned CC0 acquisition in AAL02 is explicit and hash checked, not a new video-generation service.
+
+## Anidoodle original art engine
+Use vendor/anidoodle (pinned original skill, 32 styles, music and SFX) for hand-drawn art and animated drawing processes. The new ReelCraft host maps frames and PCM, does not alter original drawing algorithms. Read browser-skills/anidoodle/SKILL.md and the original style references. Review actual output, not only build.
