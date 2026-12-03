@@ -22,3 +22,6 @@ Use native-video.ts for explicitly selected URL-based media with timestamp decod
 
 ## Anidoodle integration
 For code-drawn films and illustration, read vendor/anidoodle/skills/anidoodle/SKILL.md and its selected original style/workflow/music references at the pinned revision in vendor/anidoodle-pin.json. Use the original Gfx and medium kits or original Film renderFrame. ReelCraft's adapter provides detached surfaces, native frame mapping and original synthesized PCM. No optional sound pack without approval. Use separate original compositions, never reuse the example music as a new film score. Preserve prior projects. No extra Actions; no browser backend or AI imagery.
+
+## Library organisation (1.0)
+The studio has Overview, Productions, Animation Lab and Style Library. Keep new narrative films in their series, and label new technical demonstrations with a Lab/Studies/Showcase series. `studio/library-model.ts` provides presentation-only collections for historic projects. Never change approved film source to alter library placement. Thumbnails are actual on-device rendered frames, one visible card at a time; no generation in the background while a player is open. Retain the source-of-truth and browser export contract. New style entries belong under library/styles/; keep technical notes in film files, not on the main player surface.
