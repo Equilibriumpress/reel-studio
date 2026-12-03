@@ -1,0 +1,1 @@
+Pinned original Anidoodle 0.10.1, commit 4ae27d2c281fcfd01bce87ab13dc5ad4df81a795. New three-beat story with the original Anidoodle Bit character and drawing function, original illustrated garden props. No psychological or health claim. Silent study, no unnecessary soundtrack. No new renderer or external AI. Build and actual visual/audio/export checks separate.

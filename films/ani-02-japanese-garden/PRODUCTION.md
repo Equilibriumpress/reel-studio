@@ -1,0 +1,1 @@
+Pinned original Anidoodle 0.10.1, commit 4ae27d2c281fcfd01bce87ab13dc5ad4df81a795. Original garden and bridge composition using original washi, carved paths, pigment fills, bokashi and grain. Illustrative garden, not a reconstruction of a named site. Silent study, no unnecessary soundtrack. No new renderer or external AI. Build and actual visual/audio/export checks separate.

@@ -1,0 +1,22 @@
+{
+  "id": "anidoodle-integration",
+  "version": "1.0.0",
+  "status": "candidate",
+  "sourceCommit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "referenceProjects": [
+    "ani-01-morning-tuscany",
+    "ani-02-japanese-garden",
+    "ani-03-mechanical-butterfly",
+    "ani-04-little-happiness",
+    "ani-05-golden-age-travel",
+    "ani-06-how-memory-works",
+    "ani-07-art-of-bicycle",
+    "ani-08-curious-cat",
+    "ani-09-walk-amsterdam",
+    "ani-10-art-of-sound",
+    "ani-11-illustrated-vinyl",
+    "ani-12-style-gallery"
+  ],
+  "styles": 32,
+  "approval": "pending"
+}

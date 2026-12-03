@@ -1,0 +1,17 @@
+{
+  "id": "anidoodle-08",
+  "name": "Rubber hose",
+  "version": 1,
+  "bg": "#efe9db",
+  "ink": "#293b3a",
+  "accent": "#9b573d",
+  "description": "New original cat design, using upstream rubber-hose geometry, part ordering, cel fills, separate ink pass and film print. No existing copyrighted cartoon character.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+  "history": [],
+  "status": "draft",
+  "duration": 12,
+  "sourceCommit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795"
+}

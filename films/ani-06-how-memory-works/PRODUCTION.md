@@ -1,0 +1,1 @@
+Pinned original Anidoodle 0.10.1, commit 4ae27d2c281fcfd01bce87ab13dc5ad4df81a795. Schematic explainer in original rough-pencil and textured chalkboard art. No diagnosis or literal brain model. Silent study, no unnecessary soundtrack. No new renderer or external AI. Build and actual visual/audio/export checks separate.

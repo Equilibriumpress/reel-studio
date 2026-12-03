@@ -1,0 +1,51 @@
+{
+  "id": "ani-02-japanese-garden",
+  "renderer": "custom",
+  "series": "Anidoodle Integration Lab",
+  "revision": "1.0",
+  "thumbnailTime": 3,
+  "title": "The Japanese Garden",
+  "brief": "Original garden and bridge composition using original washi, carved paths, pigment fills, bokashi and grain. Illustrative garden, not a reconstruction of a named site.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-02",
+    "name": "Ukiyo-e colour woodblock",
+    "version": 1,
+    "bg": "#efe9db",
+    "ink": "#293b3a",
+    "accent": "#9b573d",
+    "description": "Original garden and bridge composition using original washi, carved paths, pigment fills, bokashi and grain. Illustrative garden, not a reconstruction of a named site.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "The garden",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s2",
+      "title": "A wooden bridge",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s3",
+      "title": "Ripples",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original garden and bridge composition using original washi, carved paths, pigment fills, bokashi and grain. Illustrative garden, not a reconstruction of a named site.",
+  "keywords": "the japanese garden, anidoodle, code-drawn animation",
+  "approved": false
+}

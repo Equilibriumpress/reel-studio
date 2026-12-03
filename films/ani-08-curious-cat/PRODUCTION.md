@@ -1,0 +1,1 @@
+Pinned original Anidoodle 0.10.1, commit 4ae27d2c281fcfd01bce87ab13dc5ad4df81a795. New original cat design, using upstream rubber-hose geometry, part ordering, cel fills, separate ink pass and film print. No existing copyrighted cartoon character. Silent study, no unnecessary soundtrack. No new renderer or external AI. Build and actual visual/audio/export checks separate.

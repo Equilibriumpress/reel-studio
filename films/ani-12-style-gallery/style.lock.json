@@ -1,0 +1,17 @@
+{
+  "id": "anidoodle-12",
+  "name": "All 32 original styles",
+  "version": 1,
+  "bg": "#efe9db",
+  "ink": "#293b3a",
+  "accent": "#9b573d",
+  "description": "All 32 original Anidoodle drawing films presented with source-native aspect ratios. Each style receives four seconds; drawing progress is compressed to this duration. No restyling or replacement algorithms.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+  "history": [],
+  "status": "draft",
+  "duration": 128,
+  "sourceCommit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795"
+}

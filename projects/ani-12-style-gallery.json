@@ -1,0 +1,225 @@
+{
+  "id": "ani-12-style-gallery",
+  "renderer": "custom",
+  "series": "Anidoodle Integration Lab",
+  "revision": "1.0",
+  "thumbnailTime": 3,
+  "title": "Anidoodle Style Gallery",
+  "brief": "All 32 original Anidoodle drawing films presented with source-native aspect ratios. Each style receives four seconds; drawing progress is compressed to this duration. No restyling or replacement algorithms.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-12",
+    "name": "All 32 original styles",
+    "version": 1,
+    "bg": "#efe9db",
+    "ink": "#293b3a",
+    "accent": "#9b573d",
+    "description": "All 32 original Anidoodle drawing films presented with source-native aspect ratios. Each style receives four seconds; drawing progress is compressed to this duration. No restyling or replacement algorithms.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "balloon",
+      "title": "Crayon",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "blueprint",
+      "title": "Cyanotype blueprint",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "brokenColour",
+      "title": "Broken colour",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "charcoalErasure",
+      "title": "Charcoal, erased and redrawn",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "colouredPencil",
+      "title": "Coloured pencil",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "dreamGlaze",
+      "title": "Dream glaze",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "embroidery",
+      "title": "Hand embroidery",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "flatVector",
+      "title": "Flat vector",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "folkTale",
+      "title": "Folk-tale storybook",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "fox",
+      "title": "Cut-paper collage",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "halftone",
+      "title": "Newsprint halftone",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "isometric",
+      "title": "Isometric cutaway",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "koi",
+      "title": "Marker comic",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "lighthouse",
+      "title": "Risograph",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "lowPoly",
+      "title": "Low-poly",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "mellan",
+      "title": "Single-line engraving",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "midCentury",
+      "title": "Mid-century gouache",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "moonPhases",
+      "title": "Chalkboard",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "paintedOil",
+      "title": "Oil on canvas",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "paperCraft",
+      "title": "Toy-theatre paper collage",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "pixelArt",
+      "title": "Pixel art",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "pocketWatch",
+      "title": "Ballpoint sketch",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "ranunculus",
+      "title": "Pencil & watercolour",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "rubberHose",
+      "title": "Rubber hose",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "scrapbook",
+      "title": "Archival scrapbook",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "scratchboard",
+      "title": "Scratchboard",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "stipple",
+      "title": "Pen-and-ink stipple",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "storybook",
+      "title": "Storybook pencil + watercolour",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "sumiE",
+      "title": "Sumi-e ink painting",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "toyBrick",
+      "title": "Toy brick",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "woodcut",
+      "title": "Ukiyo-e colour woodblock",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "wren",
+      "title": "Ink & line-wash",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "All 32 original Anidoodle drawing films presented with source-native aspect ratios. Each style receives four seconds; drawing progress is compressed to this duration. No restyling or replacement algorithms.",
+  "keywords": "anidoodle style gallery, anidoodle, code-drawn animation",
+  "approved": false
+}

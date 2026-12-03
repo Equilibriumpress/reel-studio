@@ -1,0 +1,1 @@
+Pinned original Anidoodle 0.10.1, commit 4ae27d2c281fcfd01bce87ab13dc5ad4df81a795. Full unmodified upstream Mechanical Lepidoptera worked film, native 60s timing and original score, framed without cropping in 9:16. Original upstream film and its score. No new renderer or external AI. Build and actual visual/audio/export checks separate.

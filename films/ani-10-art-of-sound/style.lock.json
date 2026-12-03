@@ -1,0 +1,17 @@
+{
+  "id": "anidoodle-10",
+  "name": "Music Cinema",
+  "version": 1,
+  "bg": "#efe9db",
+  "ink": "#293b3a",
+  "accent": "#9b573d",
+  "description": "New original six-bar score, composed with Anidoodle's own composer, synthesized instruments and original SFX. Animated illustration of musical concepts; not a measured waveform.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+  "history": [],
+  "status": "draft",
+  "duration": 15,
+  "sourceCommit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795"
+}

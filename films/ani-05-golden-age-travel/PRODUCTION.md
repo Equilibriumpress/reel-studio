@@ -1,0 +1,1 @@
+Pinned original Anidoodle 0.10.1, commit 4ae27d2c281fcfd01bce87ab13dc5ad4df81a795. Original travel-poster-inspired art using the original Gfx, gouache medium and streak reveal; illustrative period-inspired designs rather than historical advertisements. Silent study, no unnecessary soundtrack. No new renderer or external AI. Build and actual visual/audio/export checks separate.

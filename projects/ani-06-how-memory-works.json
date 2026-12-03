@@ -1,0 +1,51 @@
+{
+  "id": "ani-06-how-memory-works",
+  "renderer": "custom",
+  "series": "Anidoodle Integration Lab",
+  "revision": "1.0",
+  "thumbnailTime": 3,
+  "title": "How Memory Works",
+  "brief": "Schematic explainer in original rough-pencil and textured chalkboard art. No diagnosis or literal brain model.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-06",
+    "name": "Chalkboard",
+    "version": 1,
+    "bg": "#efe9db",
+    "ink": "#293b3a",
+    "accent": "#9b573d",
+    "description": "Schematic explainer in original rough-pencil and textured chalkboard art. No diagnosis or literal brain model.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Encode · store · recall",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s2",
+      "title": "A cue brings information back",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s3",
+      "title": "Remembering is reconstructive",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Schematic explainer in original rough-pencil and textured chalkboard art. No diagnosis or literal brain model.",
+  "keywords": "how memory works, anidoodle, code-drawn animation",
+  "approved": false
+}

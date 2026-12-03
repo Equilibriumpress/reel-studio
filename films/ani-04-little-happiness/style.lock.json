@@ -1,0 +1,17 @@
+{
+  "id": "anidoodle-04",
+  "name": "Storybook pencil + watercolour",
+  "version": 1,
+  "bg": "#efe9db",
+  "ink": "#293b3a",
+  "accent": "#9b573d",
+  "description": "New three-beat story with the original Anidoodle Bit character and drawing function, original illustrated garden props. No psychological or health claim.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+  "history": [],
+  "status": "draft",
+  "duration": 12,
+  "sourceCommit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795"
+}

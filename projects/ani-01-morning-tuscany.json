@@ -1,0 +1,51 @@
+{
+  "id": "ani-01-morning-tuscany",
+  "renderer": "custom",
+  "series": "Anidoodle Integration Lab",
+  "revision": "1.0",
+  "thumbnailTime": 3,
+  "title": "A Morning in Tuscany",
+  "brief": "Original Tuscan-inspired illustrated countryside, using Anidoodle wet-edge displacement, layered washes, graphite outlines and paper grain. No photograph or claim of a specific location.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-01",
+    "name": "Pencil & watercolour",
+    "version": 1,
+    "bg": "#efe9db",
+    "ink": "#293b3a",
+    "accent": "#9b573d",
+    "description": "Original Tuscan-inspired illustrated countryside, using Anidoodle wet-edge displacement, layered washes, graphite outlines and paper grain. No photograph or claim of a specific location.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Morning light",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s2",
+      "title": "The farmhouse",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "s3",
+      "title": "Cypress hills",
+      "caption": "",
+      "seconds": 4
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Original Tuscan-inspired illustrated countryside, using Anidoodle wet-edge displacement, layered washes, graphite outlines and paper grain. No photograph or claim of a specific location.",
+  "keywords": "a morning in tuscany, anidoodle, code-drawn animation",
+  "approved": false
+}

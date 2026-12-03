@@ -1,0 +1,17 @@
+{
+  "id": "anidoodle-11",
+  "name": "Archival scrapbook",
+  "version": 1,
+  "bg": "#efe9db",
+  "ink": "#293b3a",
+  "accent": "#9b573d",
+  "description": "Original scrapbook with real torn-paper algorithm, fibres, typed lettering and record illustrations; historically sourced dates, no invented archival photos or authentic recordings.",
+  "grain": 0,
+  "safeTop": 220,
+  "safeBottom": 450,
+  "rules": "Original Anidoodle runtime, preserve source-native composition and aspect ratio; no AI; approval after actual playback.",
+  "history": [],
+  "status": "draft",
+  "duration": 12,
+  "sourceCommit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795"
+}
