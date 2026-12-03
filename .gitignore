@@ -2,5 +2,3 @@
 __pycache__/
 *.pyc
 .in_use/
-
-.anidoodle-generated/
