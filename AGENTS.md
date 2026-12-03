@@ -25,3 +25,6 @@ For code-drawn films and illustration, read vendor/anidoodle/skills/anidoodle/SK
 
 ## Library organisation (1.0)
 The studio has Overview, Productions, Animation Lab and Style Library. Keep new narrative films in their series, and label new technical demonstrations with a Lab/Studies/Showcase series. `studio/library-model.ts` provides presentation-only collections for historic projects. Never change approved film source to alter library placement. Thumbnails are actual on-device rendered frames, one visible card at a time; no generation in the background while a player is open. Retain the source-of-truth and browser export contract. New style entries belong under library/styles/; keep technical notes in film files, not on the main player surface.
+
+## Anidoodle Cinema Masters
+Read the upstream SKILL, craft-bar, storytelling, chosen workflow and medium. For a new 9:16 film use motion/anidoodle-native.ts and native Film meta, not a square poster. Keep one authored story arc, cue table, character module, real reference sources and one style contract. Use original world/camera/morph/character and drawing-process modules where appropriate. Actual reference/QA evidence, not a claim inferred from a green build. See library/anidoodle/MASTERS.md. Do not mark films approved until reviewed by the user. No optional sound pack or voice without approval.

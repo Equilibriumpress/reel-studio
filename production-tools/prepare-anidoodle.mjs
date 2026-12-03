@@ -1,5 +1,6 @@
 // Materialize the exact Git submodule, then stage the original engine and original worked example.
 import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
 import {cp,mkdir,rm,readFile,writeFile} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {join} from 'node:path';
@@ -20,3 +21,12 @@ for(const n of ['LICENSE','NOTICE'])await cp(join(vendor,n),join(root,'public/li
 await cp(join(skill,'engine/vendor/three/LICENSE'),join(root,'public/licenses/anidoodle/three-MIT.txt'));
 for(const n of ['Poppins-OFL.txt','InstrumentSans-OFL.txt','Lora-OFL.txt','PROVENANCE.md'])await cp(join(skill,'engine/assets/fonts',n),join(root,'public/licenses/anidoodle',n));
 console.log('Anidoodle: verified pinned commit '+pin+'; 32 style entries; original engine and example staged; optional sample pack not fetched');
+
+// Fixed local font and original artwork; manifest derives from the verified upstream pin and versioned source.
+const assets={};
+async function record(rel,source,license){const data=await readFile(join(root,'public',rel));assets[rel]={sha256:createHash('sha256').update(data).digest('hex'),bytes:data.length,source,license}}
+await mkdir(join(root,'public/media/acm'),{recursive:true});
+await cp(join(skill,'engine/assets/fonts/Lora-Bold.ttf'),join(root,'public/media/acm/Lora-Bold.ttf'));
+await record('media/acm/Lora-Bold.ttf','Anidoodle pinned engine/assets/fonts/Lora-Bold.ttf','OFL-1.1');
+await record('media/acm/letter-seal.svg','ReelCraft original vector illustration','Original ReelCraft artwork');
+await writeFile(join(root,'public/licenses/anidoodle/assets.json'),JSON.stringify(assets,null,2));
