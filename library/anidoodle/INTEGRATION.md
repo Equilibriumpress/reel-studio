@@ -4,7 +4,7 @@ Original Anidoodle repository pinned as Git submodule; engine, 32 styles, charac
 
 - ANI-01 · A Morning in Tuscany · 12 seconds · Pencil & watercolour
 - ANI-02 · The Japanese Garden · 12 seconds · Ukiyo-e colour woodblock
-- ANI-03 · The Mechanical Butterfly · 60 seconds · Mechanical illustration
+- ANI-03 · The Mechanical Butterfly · 47 seconds · Mechanical illustration
 - ANI-04 · A Little Story About Happiness · 12 seconds · Storybook pencil + watercolour
 - ANI-05 · The Golden Age of Travel · 12 seconds · Mid-century gouache
 - ANI-06 · How Memory Works · 12 seconds · Chalkboard

@@ -5,7 +5,7 @@
   "revision": "1.0",
   "thumbnailTime": 14,
   "title": "The Mechanical Butterfly",
-  "brief": "Full unmodified upstream Mechanical Lepidoptera worked film, native 60s timing and original score, framed without cropping in 9:16.",
+  "brief": "Full unmodified upstream Mechanical Lepidoptera worked film, native 47s timing and original score, framed without cropping in 9:16.",
   "rights": "rights-cleared",
   "style": {
     "id": "anidoodle-03",
@@ -14,7 +14,7 @@
     "bg": "#efe9db",
     "ink": "#293b3a",
     "accent": "#9b573d",
-    "description": "Full unmodified upstream Mechanical Lepidoptera worked film, native 60s timing and original score, framed without cropping in 9:16.",
+    "description": "Full unmodified upstream Mechanical Lepidoptera worked film, native 47s timing and original score, framed without cropping in 9:16.",
     "grain": 0,
     "safeTop": 220,
     "safeBottom": 450,
@@ -32,14 +32,14 @@
       "id": "alive",
       "title": "Coming to life",
       "caption": "",
-      "seconds": 42
+      "seconds": 29
     }
   ],
   "assets": [],
   "voiceGain": 1,
   "musicGain": 0.18,
   "feedback": [],
-  "description": "Full unmodified upstream Mechanical Lepidoptera worked film, native 60s timing and original score, framed without cropping in 9:16.",
+  "description": "Full unmodified upstream Mechanical Lepidoptera worked film, native 47s timing and original score, framed without cropping in 9:16.",
   "keywords": "the mechanical butterfly, anidoodle, code-drawn animation",
   "approved": false
 }
