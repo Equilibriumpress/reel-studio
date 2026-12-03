@@ -1,0 +1,51 @@
+{
+  "id": "acm-08-illustrated-world",
+  "renderer": "custom",
+  "series": "Anidoodle Cinema Masters",
+  "revision": "1.0",
+  "thumbnailTime": 17,
+  "title": "The Illustrated World",
+  "brief": "A continuous world camera moving through original coastal, mountain and canal-inspired artwork. Fictional artistic geography, no actual itinerary.",
+  "description": "A continuous world camera moving through original coastal, mountain and canal-inspired artwork. Fictional artistic geography, no actual itinerary.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-cinema-masters",
+    "name": "Travel watercolour",
+    "version": 1,
+    "bg": "#f0e5d3",
+    "ink": "#394d47",
+    "accent": "#a97353",
+    "description": "A continuous world camera moving through original coastal, mountain and canal-inspired artwork. Fictional artistic geography, no actual itinerary.",
+    "grain": 0,
+    "safeTop": 270,
+    "safeBottom": 480,
+    "rules": "Native 9:16, original Anidoodle runtime, original compositions, restrained captions. Review candidate.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Coast",
+      "seconds": 20,
+      "caption": "From the terraced coast…"
+    },
+    {
+      "id": "s2",
+      "title": "Mountains",
+      "seconds": 20,
+      "caption": "…through the mountains…"
+    },
+    {
+      "id": "s3",
+      "title": "City",
+      "seconds": 20,
+      "caption": "…to a city of canals."
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "keywords": "the illustrated world, Anidoodle, illustrated cinema",
+  "approved": false
+}

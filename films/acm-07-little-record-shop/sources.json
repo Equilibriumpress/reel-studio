@@ -1,0 +1,13 @@
+{
+  "engine": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "license": "Apache-2.0, original LICENSE and NOTICE retained",
+  "references": [
+    "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/skills/anidoodle/references/workflows/character-consistency.md",
+    "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/skills/anidoodle/references/music/compose.md",
+    "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/skills/anidoodle/references/music/sound-design.md"
+  ],
+  "artwork": "Original upstream Mira character with new authored environment",
+  "assets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

@@ -1,0 +1,14 @@
+{
+  "engine": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "license": "Apache-2.0, original LICENSE and NOTICE retained",
+  "references": [
+    "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/skills/anidoodle/references/workflows/explainer.md",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6724896/",
+    "https://pubmed.ncbi.nlm.nih.gov/31054931/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10618102/"
+  ],
+  "artwork": "New original code-drawn art",
+  "assets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "anidoodle-cinema-masters",
+  "name": "Illustrated paper story",
+  "version": 1,
+  "bg": "#f0e5d3",
+  "ink": "#394d47",
+  "accent": "#a97353",
+  "description": "A recurring silhouette becomes a sheet, envelope, moving paper shape and delivered letter. Original morph module, checked endpoints, original seal SVG and pinned OFL typeface.",
+  "grain": 0,
+  "safeTop": 270,
+  "safeBottom": 480,
+  "rules": "Native 9:16, original Anidoodle runtime, original compositions, restrained captions. Review candidate.",
+  "history": [],
+  "status": "draft",
+  "duration": 45,
+  "sourceCommit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795"
+}

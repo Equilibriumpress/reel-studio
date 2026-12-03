@@ -1,0 +1,13 @@
+{
+  "engine": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "license": "Apache-2.0, original LICENSE and NOTICE retained",
+  "references": [
+    "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/skills/anidoodle/references/workflows/machines.md",
+    "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/skills/anidoodle/references/camera.md",
+    "https://www.seikowatches.com/instructions/html/SEIKO_4R35_4R36_4R37_4R38_4R39_4R71_4R72_EN/BONDSYvkzxenzp.html"
+  ],
+  "artwork": "New original code-drawn art",
+  "assets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

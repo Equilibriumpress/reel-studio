@@ -1,0 +1,51 @@
+{
+  "id": "acm-05-journey-letter",
+  "renderer": "custom",
+  "series": "Anidoodle Cinema Masters",
+  "revision": "1.0",
+  "thumbnailTime": 13,
+  "title": "The Journey of a Letter",
+  "brief": "A recurring silhouette becomes a sheet, envelope, moving paper shape and delivered letter. Original morph module, checked endpoints, original seal SVG and pinned OFL typeface.",
+  "description": "A recurring silhouette becomes a sheet, envelope, moving paper shape and delivered letter. Original morph module, checked endpoints, original seal SVG and pinned OFL typeface.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-cinema-masters",
+    "name": "Illustrated paper story",
+    "version": 1,
+    "bg": "#f0e5d3",
+    "ink": "#394d47",
+    "accent": "#a97353",
+    "description": "A recurring silhouette becomes a sheet, envelope, moving paper shape and delivered letter. Original morph module, checked endpoints, original seal SVG and pinned OFL typeface.",
+    "grain": 0,
+    "safeTop": 270,
+    "safeBottom": 480,
+    "rules": "Native 9:16, original Anidoodle runtime, original compositions, restrained captions. Review candidate.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Write",
+      "seconds": 15,
+      "caption": "A letter begins with a single mark."
+    },
+    {
+      "id": "s2",
+      "title": "Travel",
+      "seconds": 15,
+      "caption": "The folded message crosses a landscape."
+    },
+    {
+      "id": "s3",
+      "title": "Arrive",
+      "seconds": 15,
+      "caption": "A small message arrives."
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "keywords": "the journey of a letter, Anidoodle, illustrated cinema",
+  "approved": false
+}

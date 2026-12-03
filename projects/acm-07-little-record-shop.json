@@ -1,0 +1,57 @@
+{
+  "id": "acm-07-little-record-shop",
+  "renderer": "custom",
+  "series": "Anidoodle Cinema Masters",
+  "revision": "1.0",
+  "thumbnailTime": 17,
+  "title": "The Little Record Shop",
+  "brief": "Original character rig, record shop and illustrated record, a new 30-bar original composition with Anidoodle music and frame-cued sound effects.",
+  "description": "Original character rig, record shop and illustrated record, a new 30-bar original composition with Anidoodle music and frame-cued sound effects.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-cinema-masters",
+    "name": "Storybook watercolour and music",
+    "version": 1,
+    "bg": "#f0e5d3",
+    "ink": "#394d47",
+    "accent": "#a97353",
+    "description": "Original character rig, record shop and illustrated record, a new 30-bar original composition with Anidoodle music and frame-cued sound effects.",
+    "grain": 0,
+    "safeTop": 270,
+    "safeBottom": 480,
+    "rules": "Native 9:16, original Anidoodle runtime, original compositions, restrained captions. Review candidate.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Arrival",
+      "seconds": 16,
+      "caption": "Mira finds a little record shop."
+    },
+    {
+      "id": "s2",
+      "title": "Choice",
+      "seconds": 14,
+      "caption": "She chooses a record."
+    },
+    {
+      "id": "s3",
+      "title": "Listen",
+      "seconds": 16,
+      "caption": "A melody fills the room."
+    },
+    {
+      "id": "s4",
+      "title": "Gift",
+      "seconds": 14,
+      "caption": "A small record. A shared moment."
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "keywords": "the little record shop, Anidoodle, illustrated cinema",
+  "approved": false
+}

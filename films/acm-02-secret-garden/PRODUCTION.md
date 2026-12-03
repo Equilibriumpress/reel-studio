@@ -1,0 +1,1 @@
+Anidoodle original pinned 0.10.1. New story and original drawings, native portrait host. A continuous illustrated garden camera journey with a persistent path, plants, pond ripples and a butterfly. The original quality gate and actual MP4 acceptance are separate from structural validation. No AI imagery, no optional recordings. No additional soundtrack commissioned.

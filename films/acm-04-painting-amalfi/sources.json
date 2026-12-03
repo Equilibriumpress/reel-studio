@@ -1,0 +1,12 @@
+{
+  "engine": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "license": "Apache-2.0, original LICENSE and NOTICE retained",
+  "references": [
+    "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/skills/anidoodle/references/workflows/drawing-process.md",
+    "https://whc.unesco.org/en/list/830/"
+  ],
+  "artwork": "New original code-drawn art",
+  "assets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

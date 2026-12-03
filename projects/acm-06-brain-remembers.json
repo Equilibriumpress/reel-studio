@@ -1,0 +1,57 @@
+{
+  "id": "acm-06-brain-remembers",
+  "renderer": "custom",
+  "series": "Anidoodle Cinema Masters",
+  "revision": "1.0",
+  "thumbnailTime": 17,
+  "title": "How Your Brain Remembers",
+  "brief": "An illustrated orange cue, changing cortical network and schematic internal structures. Not an anatomical map, neurological simulation or medical advice.",
+  "description": "An illustrated orange cue, changing cortical network and schematic internal structures. Not an anatomical map, neurological simulation or medical advice.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-cinema-masters",
+    "name": "Scientific watercolour",
+    "version": 1,
+    "bg": "#f0e5d3",
+    "ink": "#394d47",
+    "accent": "#a97353",
+    "description": "An illustrated orange cue, changing cortical network and schematic internal structures. Not an anatomical map, neurological simulation or medical advice.",
+    "grain": 0,
+    "safeTop": 270,
+    "safeBottom": 480,
+    "rules": "Native 9:16, original Anidoodle runtime, original compositions, restrained captions. Review candidate.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Experience",
+      "seconds": 15,
+      "caption": "Experience activates distributed networks."
+    },
+    {
+      "id": "s2",
+      "title": "Encode",
+      "seconds": 15,
+      "caption": "The hippocampus helps bind new memories."
+    },
+    {
+      "id": "s3",
+      "title": "Consolidate",
+      "seconds": 15,
+      "caption": "Memory traces change over time."
+    },
+    {
+      "id": "s4",
+      "title": "Retrieve",
+      "seconds": 15,
+      "caption": "A cue can help bring a memory back."
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "keywords": "how your brain remembers, Anidoodle, illustrated cinema",
+  "approved": false
+}

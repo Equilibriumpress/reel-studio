@@ -1,0 +1,18 @@
+{
+  "id": "anidoodle-cinema-masters",
+  "name": "Anidoodle Cinema Masters",
+  "version": "1.0.0",
+  "status": "candidate",
+  "referenceProjects": [
+    "acm-01-rainy-amsterdam",
+    "acm-02-secret-garden",
+    "acm-03-mechanical-watch",
+    "acm-04-painting-amalfi",
+    "acm-05-journey-letter",
+    "acm-06-brain-remembers",
+    "acm-07-little-record-shop",
+    "acm-08-illustrated-world"
+  ],
+  "approval": "pending",
+  "notes": "Eight native portrait illustrated films; each uses original Anidoodle drawing and animation functions. Visual approval pending."
+}

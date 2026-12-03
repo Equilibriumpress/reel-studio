@@ -1,0 +1,17 @@
+{
+  "id": "anidoodle-cinema-masters",
+  "name": "Storybook watercolour",
+  "version": 1,
+  "bg": "#f0e5d3",
+  "ink": "#394d47",
+  "accent": "#a97353",
+  "description": "Mira's original articulated rig and storybook rendering, a new canal-house environment, rain, paper boat and evolving camera. Original fictional story.",
+  "grain": 0,
+  "safeTop": 270,
+  "safeBottom": 480,
+  "rules": "Native 9:16, original Anidoodle runtime, original compositions, restrained captions. Review candidate.",
+  "history": [],
+  "status": "draft",
+  "duration": 60,
+  "sourceCommit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795"
+}

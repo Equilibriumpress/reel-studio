@@ -1,0 +1,57 @@
+{
+  "id": "acm-03-mechanical-watch",
+  "renderer": "custom",
+  "series": "Anidoodle Cinema Masters",
+  "revision": "1.0",
+  "thumbnailTime": 17,
+  "title": "Inside a Mechanical Watch",
+  "brief": "A schematic gear train with tooth-count-based ratios, spring and oscillating balance, original drafting medium and time remapping. Not a calibrated watch or CAD reconstruction.",
+  "description": "A schematic gear train with tooth-count-based ratios, spring and oscillating balance, original drafting medium and time remapping. Not a calibrated watch or CAD reconstruction.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "anidoodle-cinema-masters",
+    "name": "Cyanotype blueprint",
+    "version": 1,
+    "bg": "#f0e5d3",
+    "ink": "#394d47",
+    "accent": "#a97353",
+    "description": "A schematic gear train with tooth-count-based ratios, spring and oscillating balance, original drafting medium and time remapping. Not a calibrated watch or CAD reconstruction.",
+    "grain": 0,
+    "safeTop": 270,
+    "safeBottom": 480,
+    "rules": "Native 9:16, original Anidoodle runtime, original compositions, restrained captions. Review candidate.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Winding",
+      "seconds": 15,
+      "caption": "The wound mainspring stores energy."
+    },
+    {
+      "id": "s2",
+      "title": "Gears",
+      "seconds": 15,
+      "caption": "Meshing gears transmit the rotation."
+    },
+    {
+      "id": "s3",
+      "title": "Escapement",
+      "seconds": 15,
+      "caption": "The escapement releases energy in steps."
+    },
+    {
+      "id": "s4",
+      "title": "Time",
+      "seconds": 15,
+      "caption": "The balance regulates the rate."
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "keywords": "inside a mechanical watch, Anidoodle, illustrated cinema",
+  "approved": false
+}
