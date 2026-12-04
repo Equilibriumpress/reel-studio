@@ -1,6 +1,6 @@
 # English voice-over draft
 
-**0–5s:** Sound could be captured long before vinyl. In 1877, Edison recorded and replayed sound on a tinfoil cylinder.
+**0–5s:** In 1877, Edison recorded sound on a tinfoil cylinder.
 
 **5–12s:** Berliner patented his gramophone in 1887. The flat disc helped make recorded music a mass medium.
 
