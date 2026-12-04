@@ -229,7 +229,7 @@
       "name": "Original Style Studies",
       "section": "lab",
       "description": "Original style studies, including older revisions.",
-      "reference": "editorial-002",
+      "reference": "reelcraft-editorial-002",
       "techniques": [
         "Canvas"
       ],
@@ -618,52 +618,52 @@
     "typography-in-motion-001": {
       "group": "motion"
     },
-    "breakdown-001": {
+    "reelcraft-breakdown-001": {
       "group": "legacy"
     },
-    "breakdown-002": {
+    "reelcraft-breakdown-002": {
       "group": "legacy"
     },
-    "cartography-001": {
+    "reelcraft-cartography-001": {
       "group": "legacy"
     },
-    "cartography-002": {
+    "reelcraft-cartography-002": {
       "group": "legacy"
     },
-    "character-001": {
+    "reelcraft-character-001": {
       "group": "legacy"
     },
-    "character-002": {
+    "reelcraft-character-002": {
       "group": "legacy"
     },
-    "cozy-001": {
+    "reelcraft-cozy-001": {
       "group": "legacy"
     },
-    "cozy-002": {
+    "reelcraft-cozy-002": {
       "group": "legacy"
     },
-    "diorama-001": {
+    "reelcraft-diorama-001": {
       "group": "legacy"
     },
-    "diorama-002": {
+    "reelcraft-diorama-002": {
       "group": "legacy"
     },
-    "documentary-001": {
+    "reelcraft-documentary-001": {
       "group": "legacy"
     },
-    "documentary-002": {
+    "reelcraft-documentary-002": {
       "group": "legacy"
     },
-    "editorial-001": {
+    "reelcraft-editorial-001": {
       "group": "legacy"
     },
-    "editorial-002": {
+    "reelcraft-editorial-002": {
       "group": "legacy"
     },
-    "ui-001": {
+    "reelcraft-ui-001": {
       "group": "legacy"
     },
-    "ui-002": {
+    "reelcraft-ui-002": {
       "group": "legacy"
     }
   }
