@@ -1,0 +1,2 @@
+# Printed Journeys · Ukiyo-e
+One location per episode, recognisable landmark, original carved geometry. Washi, separate woodblock impressions with the original baren mask, grain, kento and bokashi. Avoid recolouring a single city plate; draw a new subject and composition. Fixed frame. 60s; most time devoted to printing, final short living passage and clean still. No AI images, no backend. Silent unless score approved. See the first episode's MOTION.md and sources.json.

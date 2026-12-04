@@ -1,0 +1,39 @@
+{
+  "id": "printed-journeys",
+  "version": 1,
+  "status": "review",
+  "referenceProject": "printed-journeys-001-amsterdam-in-the-rain",
+  "medium": "Ukiyo-e colour woodblock inspired digital print",
+  "mark": "Knife-cut stepped ridges; separately transferred flat pigments; cloth-wiped bokashi",
+  "paper": "Native Anidoodle kozo washi",
+  "order": "Keyblock, light to dark colour pulls, bokashi, rain and series seal, restrained living print, clean hold",
+  "layout": "1080x1920, fixed portrait, margin title, red PJ seal, no large text or zoom",
+  "sourcePin": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "palette": [
+    "#efe6d1",
+    "#252724",
+    "#c8c9bc",
+    "#a87560",
+    "#92afb5",
+    "#40586d",
+    "#2c5069",
+    "#a03c32"
+  ],
+  "sound": "Silent until original sound approved",
+  "name": "Printed Journeys · Ukiyo-e",
+  "description": "Carved keyblock, separate pigment blocks, bare kozo paper, grain and cloth-wiped bokashi. No fade-on art.",
+  "style": {
+    "id": "printed-journeys",
+    "name": "Printed Journeys · Ukiyo-e",
+    "version": 1,
+    "bg": "#efe6d1",
+    "ink": "#1f1b18",
+    "accent": "#a83c31",
+    "description": "Carved keyblock, separate pigment blocks, bare kozo paper, grain and cloth-wiped bokashi. No fade-on art.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 330,
+    "rules": "Original city-specific geometry; print order and pigment texture; fixed print, quiet final animation, small margin labels; no AI imagery.",
+    "history": []
+  }
+}

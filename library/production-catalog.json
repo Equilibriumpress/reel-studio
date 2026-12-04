@@ -236,6 +236,34 @@
       "kind": "collection"
     },
     {
+      "id": "printed-journeys",
+      "name": "Printed Journeys",
+      "section": "productions",
+      "description": "Recognisable cities printed in an original Japanese colour-woodblock-inspired hand; each film follows the successive printing pulls and finishes with a living print.",
+      "reference": "printed-journeys-001-amsterdam-in-the-rain",
+      "kind": "series",
+      "techniques": [
+        "Anidoodle",
+        "Ukiyo-e colour woodblock",
+        "Baren rub",
+        "Bokashi",
+        "Living print"
+      ],
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "Bare kozo paper; carved sumi keyblock; separate light-to-dark pigment blocks transferred by baren rubbing; bokashi sky and water; restrained living print; final still. Keep the same print throughout, no large camera moves.",
+        "typography": "Small English series and location labels on bare paper, no large overlay. Red PJ series seal, not a Japanese artist signature. Native 9:16. Artwork should remain recognizable without captions.",
+        "audio": "Silent by default; original music or sound only after approval.",
+        "thumbnail": "Final clean print, rendered directly from film source at 59.5 seconds. First film frame intentionally bare paper.",
+        "publication": "Describe the city and the traditional print process. Ask which city to print next. Distinguish an original digital illustration from an antique physical print.",
+        "rights": "Original code-drawn art, no AI images, reference only photography and historical prints, no embedded reference pixels; browser MP4."
+      },
+      "profileNote": "Series format proposed and executed for episode 001; visual approval pending."
+    },
+    {
       "id": "dutch-tile-lab",
       "name": "Dutch Tile · Custom Style Lab",
       "section": "lab",

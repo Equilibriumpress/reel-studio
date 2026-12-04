@@ -1,0 +1,28 @@
+{
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Prinsengracht_canal_and_Westerkerk_tower_seen_from_a_Reestraat_bridge,_Amsterdam,_Netherlands_julesvernex2.jpg",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "usage": "location/landmark reference only, no pixel embedded or tracing"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Prinsengracht_westerkerk_amsterdam.jpg",
+      "usage": "Prinsengracht and tower reference only, no image embedded"
+    },
+    {
+      "url": "https://www.clevelandart.org/art/1985.318",
+      "author": "Utagawa Hiroshige",
+      "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake (1857)",
+      "license": "Cleveland Museum of Art open access",
+      "usage": "rain, hard cut line and historic print atmosphere reference; different original composition"
+    },
+    {
+      "url": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/skills/anidoodle/engine/src/canvas-core/woodcutKit.ts",
+      "license": "Apache-2.0",
+      "usage": "original imported engine functions"
+    }
+  ],
+  "embeddedAssets": [],
+  "art": "original code geometry, illustrative composite not exact surveyed view"
+}
