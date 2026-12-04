@@ -1,0 +1,49 @@
+{
+  "id": "dt-lab-01-canal-houses",
+  "renderer": "custom",
+  "series": "Dutch Tile · Custom Style Lab",
+  "revision": "1.0",
+  "thumbnailTime": 35,
+  "title": "Dutch Tile · Canal Houses",
+  "brief": "An original Amsterdam-inspired composition of stepped and bell gables, sash windows, canal water and a small arched bridge.",
+  "description": "An original Amsterdam-inspired composition of stepped and bell gables, sash windows, canal water and a small arched bridge.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "dutch-tile",
+    "name": "Dutch Tile",
+    "version": 1,
+    "bg": "#f2ebda",
+    "ink": "#153665",
+    "accent": "#6588af",
+    "description": "Original custom Anidoodle-compatible medium: cobalt brush paths, pigment washes, ivory glaze and corner ornaments. Stable full-tile composition.",
+    "grain": 0,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Full tile visible from frame one; real brush path reveal; no zoom; silent.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "painting",
+      "title": "Painting the tile",
+      "caption": "",
+      "seconds": 36
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0,
+  "feedback": [],
+  "keywords": "Delftware, Dutch tile, cobalt, ceramic, original drawing",
+  "approved": false,
+  "library": {
+    "group": "dutch-tile-lab",
+    "section": "lab",
+    "status": "review",
+    "techniques": [
+      "Anidoodle",
+      "Dutch Tile 1.0",
+      "Progressive brush paths"
+    ]
+  }
+}

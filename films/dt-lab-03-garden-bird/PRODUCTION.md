@@ -1,0 +1,3 @@
+# Production — review draft
+An original botanical composition of a perched songbird, curling leaves and small flowers.
+Original procedural geometry, no images or audio. Highest-risk shot: final still must read as the named subject and convincing ceramic rather than simple line art. Style recipe and reusable engine in library/styles/dutch-tile and motion/custom-styles/dutch-tile. Applied native Film contract and Anidoodle adapt-a-style recipe. Reference image comparison, final still review, normal-speed playback, deterministic browser sample, Safari and MP4 export are not verified. Do not label approved.

@@ -262,6 +262,19 @@
         "rights": "Original code-drawn art, no AI images, reference only photography and historical prints, no embedded reference pixels; browser MP4."
       },
       "profileNote": "Series format proposed and executed for episode 001; visual approval pending."
+    },
+    {
+      "id": "dutch-tile-lab",
+      "name": "Dutch Tile · Custom Style Lab",
+      "section": "lab",
+      "description": "Three native portrait proofs for the custom ceramic medium. Original mark-by-mark drawing films.",
+      "kind": "collection",
+      "reference": "dt-lab-01-canal-houses",
+      "techniques": [
+        "Anidoodle",
+        "Dutch Tile 1.0",
+        "Progressive brush paths"
+      ]
     }
   ],
   "projects": {

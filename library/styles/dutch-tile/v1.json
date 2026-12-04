@@ -1,0 +1,156 @@
+{
+  "id": "dutch-tile",
+  "name": "Dutch Tile",
+  "version": "1.0.0",
+  "status": "draft",
+  "client": "ReelCraft",
+  "brand": "Delftware-inspired ceramic painting",
+  "use_for": [
+    "original ceramic illustrations",
+    "slow drawing-process films"
+  ],
+  "not_for": [
+    "photoreal ceramic simulation",
+    "tracing reference tiles"
+  ],
+  "references": [],
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "length_s": [
+      36,
+      36
+    ],
+    "structure": [
+      "blank tile",
+      "contours",
+      "pigment and detail",
+      "ornaments",
+      "finished hold"
+    ]
+  },
+  "script_voice": {
+    "voice": "none",
+    "speed": null,
+    "tone": "clear",
+    "hook_rule": "specific subject",
+    "cta": null,
+    "rules": [
+      "No assumed voice"
+    ]
+  },
+  "footage": {
+    "rights": "copyright_free",
+    "rights_default": "copyright_free",
+    "sources": [
+      "original code",
+      "licensed public assets"
+    ],
+    "min_height": 1080,
+    "rules": [
+      "Document redistribution rights"
+    ]
+  },
+  "edit": {
+    "cut_rule": "One continuous shot",
+    "median_shot_s": 36,
+    "max_shot_s": 36,
+    "transitions": {
+      "default": "none",
+      "vocabulary": [],
+      "budget": 0
+    },
+    "rules": [
+      "No zoom or opacity-only reveal"
+    ]
+  },
+  "captions": {
+    "mode": "none",
+    "rules": [
+      "No text on the ceramic"
+    ]
+  },
+  "typography": {
+    "display_face": "none",
+    "accent_face": "none",
+    "rules": [
+      "No baked-in text"
+    ],
+    "placement": {
+      "safeTop": 150,
+      "safeBottom": 330
+    }
+  },
+  "ui_motion": {
+    "rules": [
+      "No UI overlays"
+    ]
+  },
+  "video_effects": {
+    "vocabulary": [],
+    "budget": 0,
+    "rules": [
+      "No simulated camera zoom or reveal mask"
+    ]
+  },
+  "vfx_glitch": {
+    "default": "none",
+    "types": [],
+    "budget": 0
+  },
+  "color": {
+    "look": "cobalt on ivory glazed ceramic",
+    "grain": 0,
+    "vignette": false,
+    "rules": [
+      "Blue pigment only; physical mark variation; subtle glaze"
+    ]
+  },
+  "sound": {
+    "music": {
+      "rule": "silent unless user explicitly approves original score"
+    },
+    "sfx": {
+      "events_per_min": 0
+    },
+    "rules": [
+      "No audio assets or sample packs"
+    ]
+  },
+  "end_card": {
+    "rule": "Hold finished tile for three seconds"
+  },
+  "kit": [
+    "motion/custom-styles/dutch-tile/engine.ts",
+    "motion/custom-styles/dutch-tile/materials.ts",
+    "motion/custom-styles/dutch-tile/brushes.ts",
+    "motion/custom-styles/dutch-tile/subjects.ts",
+    "motion/custom-styles/dutch-tile/film.ts"
+  ],
+  "examples": [
+    "dt-lab-01-canal-houses",
+    "dt-lab-02-sailing-ship",
+    "dt-lab-03-garden-bird"
+  ],
+  "approved": [],
+  "rejected": [],
+  "description": "Original custom Anidoodle-compatible medium: cobalt brush paths, pigment washes, ivory glaze and corner ornaments. Stable full-tile composition.",
+  "referenceProjects": [
+    "dt-lab-01-canal-houses",
+    "dt-lab-02-sailing-ship",
+    "dt-lab-03-garden-bird"
+  ],
+  "style": {
+    "bg": "#f0e9d8",
+    "ink": "#163d72",
+    "accent": "#587fa9"
+  },
+  "provenance": {
+    "method": "Original procedural art; Anidoodle adapt-a-style and drawing-process method; no reference pixels embedded",
+    "upstream": "alexgreensh/anidoodle@4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+    "referenceComparison": "pending",
+    "previousReelCraftTileSource": "not present in inspected catalog"
+  }
+}
