@@ -7,8 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "prebuild": "node production-tools/prepare-aal-media.mjs && node production-tools/prepare-anidoodle.mjs && node production-tools/check-anidoodle.mjs && node production-tools/check-acm.mjs",
-    "predev": "node production-tools/prepare-anidoodle.mjs"
+    "prebuild": "node production-tools/check-production-catalog.mjs && node production-tools/prepare-aal-media.mjs && node production-tools/prepare-anidoodle.mjs && node production-tools/check-anidoodle.mjs && node production-tools/check-acm.mjs",
+    "predev": "node production-tools/prepare-anidoodle.mjs",
+    "check:catalog": "node production-tools/check-production-catalog.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",

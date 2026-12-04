@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "groups": [
     {
       "id": "record-history",
@@ -17,13 +17,14 @@
         "format": "1080x1920",
         "fps": 30,
         "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
+        "story": "Follow an invention or recording format through historical milestones and a mechanical explanation. The existing films range from 20 to 60 seconds.",
+        "typography": "Paper diorama or mixed-media documentary, period-appropriate illustrations, readable dates.",
+        "audio": "Original synthesis, no copyrighted recording embedded.",
+        "thumbnail": "Recognisable recording format or mechanism.",
+        "publication": "Explain the historical subject, avoid implying that original illustrations are archive photographs.",
         "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      },
+      "profileNote": "Editorial guidance for this collection, not a locked series format."
     },
     {
       "id": "cinema-stories",
@@ -34,17 +35,17 @@
       "techniques": [
         "Canvas"
       ],
-      "kind": "collection",
+      "kind": "standalone",
       "profile": {
-        "duration": 60,
+        "duration": 20,
         "format": "1080x1920",
         "fps": 30,
         "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
+        "story": "Self-contained fictional short; use subject-driven camera movement and readable holds.",
+        "typography": "Illustrated night cinema for The Last Train, not a universal preset.",
+        "audio": "Original instrumental soundtrack.",
+        "thumbnail": "A central subject in its environment.",
+        "publication": "Describe the fictional story.",
         "rights": "No AI images; no mandatory backend; browser MP4."
       }
     },
@@ -57,17 +58,17 @@
       "techniques": [
         "Cartography"
       ],
-      "kind": "collection",
+      "kind": "standalone",
       "profile": {
-        "duration": 60,
+        "duration": 26,
         "format": "1080x1920",
         "fps": 30,
         "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
+        "story": "Four full-bleed illustrated landscapes, multiple depth planes and directional light.",
+        "typography": "Quiet location titles; full-bleed landscape.",
+        "audio": "Instrumental, no spoken narration in the reference.",
+        "thumbnail": "Recognisable landscape silhouette.",
+        "publication": "Distinguish interpretive landscapes from real footage.",
         "rights": "No AI images; no mandatory backend; browser MP4."
       }
     },
@@ -82,17 +83,18 @@
       ],
       "kind": "series",
       "profile": {
-        "duration": 60,
+        "duration": 12,
         "format": "1080x1920",
         "fps": 30,
         "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
+        "story": "Reveal the complete object, separate its components in a readable order, then resolve the assembly. One mechanism per film.",
+        "typography": "Premium 3D Product Cinema; restrained technical labels, original reference safe zones.",
+        "audio": "Silent by default, purposeful original sound only when requested.",
+        "thumbnail": "Recognisable object with separated components.",
+        "publication": "Explain the object in simple terms. Illustrative geometry, not a commercial service manual.",
         "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      },
+      "profileNote": "Initial series profile derived from existing reference productions; not user-approved."
     },
     {
       "id": "science-explainers",
@@ -105,17 +107,18 @@
       ],
       "kind": "collection",
       "profile": {
-        "duration": 60,
+        "duration": 20,
         "format": "1080x1920",
         "fps": 30,
         "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
+        "story": "One clear question per standalone film; show a mechanism or thought experiment and its limitations.",
+        "typography": "Choose the visual explanation style per topic.",
+        "audio": "Original sound where useful.",
+        "thumbnail": "Central question or physical subject.",
+        "publication": "Avoid presenting illustrative models as predictions.",
         "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      },
+      "profileNote": "Editorial guidance for this collection, not a locked series format."
     },
     {
       "id": "app-films",
@@ -128,17 +131,18 @@
       ],
       "kind": "collection",
       "profile": {
-        "duration": 60,
+        "duration": 20,
         "format": "1080x1920",
         "fps": 30,
         "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
+        "story": "One app workflow per storyboard; verify feature claims against actual app views.",
+        "typography": "Source-based interface composition; actual screens require verification.",
+        "audio": "Original or cleared audio.",
+        "thumbnail": "Show the app's purpose.",
+        "publication": "Label storyboard material as illustrative, obtain review before release.",
         "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      },
+      "profileNote": "Editorial guidance for this collection, not a locked series format."
     },
     {
       "id": "anidoodle-masters",
@@ -155,13 +159,14 @@
         "format": "1080x1920",
         "fps": 30,
         "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
+        "story": "One authored 45–60 second story or visual explanation with an opening, development and resolution. Choose the original drawing medium and workflow for the subject.",
+        "typography": "Native 9:16, medium-specific artwork, restrained captions. Preserve character design and safe zones.",
+        "audio": "Original composed score or intentionally silent. Use original Anidoodle frame-cued sound where relevant.",
+        "thumbnail": "A finished illustrated composition showing the central subject.",
+        "publication": "Describe the story and drawing technique, distinguish fictional or schematic images from documentary footage.",
         "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      },
+      "profileNote": "Initial series profile derived from existing reference productions; not user-approved."
     },
     {
       "id": "anidoodle",
@@ -172,19 +177,7 @@
       "techniques": [
         "Anidoodle"
       ],
-      "kind": "series",
-      "profile": {
-        "duration": 60,
-        "format": "1080x1920",
-        "fps": 30,
-        "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
-        "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      "kind": "collection"
     },
     {
       "id": "advanced",
@@ -196,19 +189,7 @@
         "Canvas",
         "Three.js"
       ],
-      "kind": "series",
-      "profile": {
-        "duration": 60,
-        "format": "1080x1920",
-        "fps": 30,
-        "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
-        "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      "kind": "collection"
     },
     {
       "id": "real-app",
@@ -219,19 +200,7 @@
       "techniques": [
         "UI motion"
       ],
-      "kind": "series",
-      "profile": {
-        "duration": 60,
-        "format": "1080x1920",
-        "fps": 30,
-        "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
-        "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      "kind": "collection"
     },
     {
       "id": "cartography",
@@ -242,19 +211,7 @@
       "techniques": [
         "Cartography"
       ],
-      "kind": "series",
-      "profile": {
-        "duration": 60,
-        "format": "1080x1920",
-        "fps": 30,
-        "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
-        "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      "kind": "collection"
     },
     {
       "id": "motion",
@@ -265,19 +222,7 @@
       "techniques": [
         "Canvas"
       ],
-      "kind": "series",
-      "profile": {
-        "duration": 60,
-        "format": "1080x1920",
-        "fps": 30,
-        "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
-        "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      "kind": "collection"
     },
     {
       "id": "legacy",
@@ -288,98 +233,212 @@
       "techniques": [
         "Canvas"
       ],
-      "kind": "series",
-      "profile": {
-        "duration": 60,
-        "format": "1080x1920",
-        "fps": 30,
-        "language": "en",
-        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
-        "typography": "Inherit reference style lock; preserve safe areas.",
-        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
-        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
-        "publication": "Include description, hook and relevant metadata.",
-        "rights": "No AI images; no mandatory backend; browser MP4."
-      }
+      "kind": "collection"
     }
   ],
   "projects": {
     "history-of-vinyl-001": {
       "group": "record-history",
-      "episode": 1
+      "episode": 1,
+      "publication": {
+        "hook": "How did the record take shape?",
+        "tiktok": "How did the record take shape?\n\nFour illustrated miniature scenes trace the gramophone, the LP and the 45 rpm single. Which format did you grow up with?",
+        "instagram": "Four illustrated miniature scenes trace the gramophone, the LP and the 45 rpm single. Which format did you grow up with?\n\nHow did the record take shape?",
+        "status": "draft"
+      }
     },
     "history-of-vinyl-002": {
       "group": "record-history",
       "episode": 1,
-      "revisionOf": "history-of-vinyl-001"
+      "revisionOf": "history-of-vinyl-001",
+      "publication": {
+        "hook": "From a cylinder to the vinyl revival.",
+        "tiktok": "From a cylinder to the vinyl revival.\n\nFollow the history of recorded sound through nine miniature scenes, from early discs and shellac to the album era and the modern turntable. What was your first record?",
+        "instagram": "Follow the history of recorded sound through nine miniature scenes, from early discs and shellac to the album era and the modern turntable. What was your first record?\n\nFrom a cylinder to the vinyl revival.",
+        "status": "draft"
+      }
     },
     "compact-disc-story-001": {
       "group": "record-history",
-      "episode": 2
+      "episode": 2,
+      "publication": {
+        "hook": "How did the compact disc change listening?",
+        "tiktok": "How did the compact disc change listening?\n\nAn illustrated short about the origins of the CD, its 1982 launch in Japan and how optical reading works. Do you still collect CDs?",
+        "instagram": "An illustrated short about the origins of the CD, its 1982 launch in Japan and how optical reading works. Do you still collect CDs?\n\nHow did the compact disc change listening?",
+        "status": "draft"
+      }
     },
     "the-last-train-001": {
-      "group": "cinema-stories"
+      "group": "cinema-stories",
+      "publication": {
+        "hook": "The last train home.",
+        "tiktok": "The last train home.\n\nA quiet fictional night journey in four illustrated scenes, from waiting to arrival. Original artwork and instrumental sound.",
+        "instagram": "A quiet fictional night journey in four illustrated scenes, from waiting to arrival. Original artwork and instrumental sound.\n\nThe last train home.",
+        "status": "draft"
+      }
     },
     "highlands-001": {
-      "group": "highlands"
+      "group": "highlands",
+      "publication": {
+        "hook": "Into the Scottish Highlands.",
+        "tiktok": "Into the Scottish Highlands.\n\nAn illustrated journey from Glencoe to Skye. Four original landscapes, inspired by the Highlands rather than filmed on location. Which landscape would you visit?",
+        "instagram": "An illustrated journey from Glencoe to Skye. Four original landscapes, inspired by the Highlands rather than filmed on location. Which landscape would you visit?\n\nInto the Scottish Highlands.",
+        "status": "draft"
+      }
     },
     "inside-mechanical-keyboard-001": {
       "group": "inside-things",
-      "episode": 1
+      "episode": 1,
+      "publication": {
+        "hook": "What sits beneath the keys?",
+        "tiktok": "What sits beneath the keys?\n\nA short 3D exploded view of a mechanical keyboard. Illustrative geometry shows the assembly rather than a specific commercial product.",
+        "instagram": "A short 3D exploded view of a mechanical keyboard. Illustrative geometry shows the assembly rather than a specific commercial product.\n\nWhat sits beneath the keys?",
+        "status": "draft"
+      }
     },
     "inside-smartphone-001": {
       "group": "inside-things",
-      "episode": 2
+      "episode": 2,
+      "publication": {
+        "hook": "What is inside a smartphone?",
+        "tiktok": "What is inside a smartphone?\n\nA short illustrated 3D assembly reveals the components beneath the screen. A schematic study, not a repair guide.",
+        "instagram": "A short illustrated 3D assembly reveals the components beneath the screen. A schematic study, not a repair guide.\n\nWhat is inside a smartphone?",
+        "status": "draft"
+      }
     },
     "idea-goes-viral-001": {
-      "group": "science-explainers"
+      "group": "science-explainers",
+      "publication": {
+        "hook": "How does one idea spread?",
+        "tiktok": "How does one idea spread?\n\nWatch an illustrative branching network grow as each person reaches three others. This is a simple model, not a forecast of online reach.",
+        "instagram": "Watch an illustrative branching network grow as each person reaches three others. This is a simple model, not a forecast of online reach.\n\nHow does one idea spread?",
+        "status": "draft"
+      }
     },
     "what-if-earth-rings-001": {
-      "group": "science-explainers"
+      "group": "science-explainers",
+      "publication": {
+        "hook": "What if Earth had rings?",
+        "tiktok": "What if Earth had rings?\n\nAn original 3D thought experiment explores a hypothetical ringed Earth from orbit and the ground. What would the sky look like?",
+        "instagram": "An original 3D thought experiment explores a hypothetical ringed Earth from orbit and the ground. What would the sky look like?\n\nWhat if Earth had rings?",
+        "status": "draft"
+      }
     },
     "why-we-procrastinate-001": {
-      "group": "science-explainers"
+      "group": "science-explainers",
+      "publication": {
+        "hook": "Why does putting things off feel good at first?",
+        "tiktok": "Why does putting things off feel good at first?\n\nAn office cartoon illustrates the short-term relief of postponing a task and the pressure of a deadline. One possible explanation, not a universal rule.",
+        "instagram": "An office cartoon illustrates the short-term relief of postponing a task and the pressure of a deadline. One possible explanation, not a universal rule.\n\nWhy does putting things off feel good at first?",
+        "status": "draft"
+      }
     },
     "epub-promo-001": {
-      "group": "app-films"
+      "group": "app-films",
+      "publication": {
+        "hook": "A look at EPUB Studio.",
+        "tiktok": "A look at EPUB Studio.\n\nAn illustrative interface storyboard based on the app's Swift views. A preview of the concept, pending review against real screenshots.",
+        "instagram": "An illustrative interface storyboard based on the app's Swift views. A preview of the concept, pending review against real screenshots.\n\nA look at EPUB Studio.",
+        "status": "draft"
+      }
     },
     "waymarked-promo-001": {
-      "group": "app-films"
+      "group": "app-films",
+      "publication": {
+        "hook": "A closer look at route exploration.",
+        "tiktok": "A closer look at route exploration.\n\nAn illustrative Waymarked Trail Explorer interface storyboard based on the app source. Not an actual recorded route or screenshot.",
+        "instagram": "An illustrative Waymarked Trail Explorer interface storyboard based on the app source. Not an actual recorded route or screenshot.\n\nA closer look at route exploration.",
+        "status": "draft"
+      }
     },
     "windowseat-promo-001": {
-      "group": "app-films"
+      "group": "app-films",
+      "publication": {
+        "hook": "A different view from the window seat.",
+        "tiktok": "A different view from the window seat.\n\nAn illustrated app interface storyboard based on the Swift views. A review candidate, not recorded app footage.",
+        "instagram": "An illustrated app interface storyboard based on the Swift views. A review candidate, not recorded app footage.\n\nA different view from the window seat.",
+        "status": "draft"
+      }
     },
     "acm-01-rainy-amsterdam": {
       "group": "anidoodle-masters",
-      "episode": 1
+      "episode": 1,
+      "publication": {
+        "hook": "A little paper boat in Amsterdam.",
+        "tiktok": "A little paper boat in Amsterdam.\n\nMira notices a paper boat on a rainy walk. An original fictional story drawn in a storybook watercolour style.",
+        "instagram": "Mira notices a paper boat on a rainy walk. An original fictional story drawn in a storybook watercolour style.\n\nA little paper boat in Amsterdam.",
+        "status": "draft"
+      }
     },
     "acm-02-secret-garden": {
       "group": "anidoodle-masters",
-      "episode": 2
+      "episode": 2,
+      "publication": {
+        "hook": "A quiet walk into a secret garden.",
+        "tiktok": "A quiet walk into a secret garden.\n\nFollow an illustrated path past plants, a pond and a butterfly in a continuous botanical watercolour journey.",
+        "instagram": "Follow an illustrated path past plants, a pond and a butterfly in a continuous botanical watercolour journey.\n\nA quiet walk into a secret garden.",
+        "status": "draft"
+      }
     },
     "acm-03-mechanical-watch": {
       "group": "anidoodle-masters",
-      "episode": 3
+      "episode": 3,
+      "publication": {
+        "hook": "What keeps a mechanical watch moving?",
+        "tiktok": "What keeps a mechanical watch moving?\n\nA cyanotype-inspired drawing explores a gear train, spring and oscillating balance. A schematic illustration, not a calibrated watch.",
+        "instagram": "A cyanotype-inspired drawing explores a gear train, spring and oscillating balance. A schematic illustration, not a calibrated watch.\n\nWhat keeps a mechanical watch moving?",
+        "status": "draft"
+      }
     },
     "acm-04-painting-amalfi": {
       "group": "anidoodle-masters",
-      "episode": 4
+      "episode": 4,
+      "publication": {
+        "hook": "Watch the Amalfi Coast take shape.",
+        "tiktok": "Watch the Amalfi Coast take shape.\n\nAn original pencil and watercolour illustration develops through ordered strokes and washes. Which coastline should we paint next?",
+        "instagram": "An original pencil and watercolour illustration develops through ordered strokes and washes. Which coastline should we paint next?\n\nWatch the Amalfi Coast take shape.",
+        "status": "draft"
+      }
     },
     "acm-05-journey-letter": {
       "group": "anidoodle-masters",
-      "episode": 5
+      "episode": 5,
+      "publication": {
+        "hook": "Follow a letter on its journey.",
+        "tiktok": "Follow a letter on its journey.\n\nA sheet becomes an envelope and finally a delivered letter in an original illustrated morphing story.",
+        "instagram": "A sheet becomes an envelope and finally a delivered letter in an original illustrated morphing story.\n\nFollow a letter on its journey.",
+        "status": "draft"
+      }
     },
     "acm-06-brain-remembers": {
       "group": "anidoodle-masters",
-      "episode": 6
+      "episode": 6,
+      "publication": {
+        "hook": "How might a memory take shape?",
+        "tiktok": "How might a memory take shape?\n\nA scientific watercolour illustration uses an orange cue and changing network to explore memory. A schematic visual explanation, not an anatomical map.",
+        "instagram": "A scientific watercolour illustration uses an orange cue and changing network to explore memory. A schematic visual explanation, not an anatomical map.\n\nHow might a memory take shape?",
+        "status": "draft"
+      }
     },
     "acm-07-little-record-shop": {
       "group": "anidoodle-masters",
-      "episode": 7
+      "episode": 7,
+      "publication": {
+        "hook": "A moment in a little record shop.",
+        "tiktok": "A moment in a little record shop.\n\nAn original illustrated story with a character, a record and music composed in code. What record would you look for?",
+        "instagram": "An original illustrated story with a character, a record and music composed in code. What record would you look for?\n\nA moment in a little record shop.",
+        "status": "draft"
+      }
     },
     "acm-08-illustrated-world": {
       "group": "anidoodle-masters",
-      "episode": 8
+      "episode": 8,
+      "publication": {
+        "hook": "A journey through an illustrated world.",
+        "tiktok": "A journey through an illustrated world.\n\nOne continuous camera explores fictional coastal, mountain and canal-inspired artwork. Which landscape would you like to see next?",
+        "instagram": "One continuous camera explores fictional coastal, mountain and canal-inspired artwork. Which landscape would you like to see next?\n\nA journey through an illustrated world.",
+        "status": "draft"
+      }
     },
     "ani-01-morning-tuscany": {
       "group": "anidoodle",
