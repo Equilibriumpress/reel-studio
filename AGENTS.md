@@ -28,3 +28,6 @@ The studio has Overview, Productions, Animation Lab and Style Library. Keep new 
 
 ## Anidoodle Cinema Masters
 Read the upstream SKILL, craft-bar, storytelling, chosen workflow and medium. For a new 9:16 film use motion/anidoodle-native.ts and native Film meta, not a square poster. Keep one authored story arc, cue table, character module, real reference sources and one style contract. Use original world/camera/morph/character and drawing-process modules where appropriate. Actual reference/QA evidence, not a claim inferred from a green build. See library/anidoodle/MASTERS.md. Do not mark films approved until reviewed by the user. No optional sound pack or voice without approval.
+
+## Production workspace 3.0
+The explicit registry `library/production-catalog.json` maps all legacy project IDs to a series or collection; new films declare `project.library` with group, section, episode (when applicable), techniques and status. Register new shared series profiles in the catalog. A revised film carries revisionOf and retains the same episode. The local workspace stores briefs, templates and review labels only; export a brief with its profile and use ChatGPT to author the real film, then commit. Never store credentials in the browser or claim a local label publishes a film. Existing user-approved masters remain unchanged. No extra Actions.

@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "record-history",
+      "name": "Recorded Sound",
+      "section": "productions",
+      "description": "History and technology of recorded music.",
+      "reference": "history-of-vinyl-002",
+      "techniques": [
+        "Three.js",
+        "Anidoodle"
+      ],
+      "kind": "collection",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "cinema-stories",
+      "name": "Cinema Stories",
+      "section": "productions",
+      "description": "Standalone narrative films.",
+      "reference": "the-last-train-001",
+      "techniques": [
+        "Canvas"
+      ],
+      "kind": "collection",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "highlands",
+      "name": "Highlands",
+      "section": "productions",
+      "description": "Travel cinema.",
+      "reference": "highlands-001",
+      "techniques": [
+        "Cartography"
+      ],
+      "kind": "collection",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "inside-things",
+      "name": "Inside Things",
+      "section": "productions",
+      "description": "Object and mechanism explainers.",
+      "reference": "inside-mechanical-keyboard-001",
+      "techniques": [
+        "Three.js"
+      ],
+      "kind": "series",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "science-explainers",
+      "name": "Science & Human Mind",
+      "section": "productions",
+      "description": "Science and behaviour explainers.",
+      "reference": "why-we-procrastinate-001",
+      "techniques": [
+        "Canvas"
+      ],
+      "kind": "collection",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "app-films",
+      "name": "App Films",
+      "section": "productions",
+      "description": "Individual app promotional films.",
+      "reference": "waymarked-promo-001",
+      "techniques": [
+        "UI motion"
+      ],
+      "kind": "collection",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "anidoodle-masters",
+      "name": "Anidoodle Cinema Masters",
+      "section": "productions",
+      "description": "Original illustrated films using the native Anidoodle engine.",
+      "reference": "acm-01-rainy-amsterdam",
+      "techniques": [
+        "Anidoodle"
+      ],
+      "kind": "series",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "anidoodle",
+      "name": "Anidoodle Integration Lab",
+      "section": "lab",
+      "description": "Original engine demonstrations and style gallery.",
+      "reference": "ani-12-style-gallery",
+      "techniques": [
+        "Anidoodle"
+      ],
+      "kind": "series",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "advanced",
+      "name": "Advanced Animation Library",
+      "section": "lab",
+      "description": "Technical motion studies.",
+      "reference": "aal-01-whale",
+      "techniques": [
+        "Canvas",
+        "Three.js"
+      ],
+      "kind": "series",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "real-app",
+      "name": "Real App Motion",
+      "section": "lab",
+      "description": "Real interface and motion studies.",
+      "reference": "real-app-showcase-001",
+      "techniques": [
+        "UI motion"
+      ],
+      "kind": "series",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "cartography",
+      "name": "Cartography & Travel Lab",
+      "section": "lab",
+      "description": "Map and route techniques.",
+      "reference": "map-route-001",
+      "techniques": [
+        "Cartography"
+      ],
+      "kind": "series",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "motion",
+      "name": "Motion Design Lab",
+      "section": "lab",
+      "description": "Compositing, typography and native engine experiments.",
+      "reference": "native-editorial-001",
+      "techniques": [
+        "Canvas"
+      ],
+      "kind": "series",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    },
+    {
+      "id": "legacy",
+      "name": "Original Style Studies",
+      "section": "lab",
+      "description": "Original style studies, including older revisions.",
+      "reference": "editorial-002",
+      "techniques": [
+        "Canvas"
+      ],
+      "kind": "series",
+      "profile": {
+        "duration": 60,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One clear story with a readable opening, purposeful motion and a closing beat.",
+        "typography": "Inherit reference style lock; preserve safe areas.",
+        "audio": "Original or rights-cleared audio; never reuse sample score as a new composition.",
+        "thumbnail": "Readable first frame and a separately exportable thumbnail.",
+        "publication": "Include description, hook and relevant metadata.",
+        "rights": "No AI images; no mandatory backend; browser MP4."
+      }
+    }
+  ],
+  "projects": {
+    "history-of-vinyl-001": {
+      "group": "record-history",
+      "episode": 1
+    },
+    "history-of-vinyl-002": {
+      "group": "record-history",
+      "episode": 1,
+      "revisionOf": "history-of-vinyl-001"
+    },
+    "compact-disc-story-001": {
+      "group": "record-history",
+      "episode": 2
+    },
+    "the-last-train-001": {
+      "group": "cinema-stories"
+    },
+    "highlands-001": {
+      "group": "highlands"
+    },
+    "inside-mechanical-keyboard-001": {
+      "group": "inside-things",
+      "episode": 1
+    },
+    "inside-smartphone-001": {
+      "group": "inside-things",
+      "episode": 2
+    },
+    "idea-goes-viral-001": {
+      "group": "science-explainers"
+    },
+    "what-if-earth-rings-001": {
+      "group": "science-explainers"
+    },
+    "why-we-procrastinate-001": {
+      "group": "science-explainers"
+    },
+    "epub-promo-001": {
+      "group": "app-films"
+    },
+    "waymarked-promo-001": {
+      "group": "app-films"
+    },
+    "windowseat-promo-001": {
+      "group": "app-films"
+    },
+    "acm-01-rainy-amsterdam": {
+      "group": "anidoodle-masters",
+      "episode": 1
+    },
+    "acm-02-secret-garden": {
+      "group": "anidoodle-masters",
+      "episode": 2
+    },
+    "acm-03-mechanical-watch": {
+      "group": "anidoodle-masters",
+      "episode": 3
+    },
+    "acm-04-painting-amalfi": {
+      "group": "anidoodle-masters",
+      "episode": 4
+    },
+    "acm-05-journey-letter": {
+      "group": "anidoodle-masters",
+      "episode": 5
+    },
+    "acm-06-brain-remembers": {
+      "group": "anidoodle-masters",
+      "episode": 6
+    },
+    "acm-07-little-record-shop": {
+      "group": "anidoodle-masters",
+      "episode": 7
+    },
+    "acm-08-illustrated-world": {
+      "group": "anidoodle-masters",
+      "episode": 8
+    },
+    "ani-01-morning-tuscany": {
+      "group": "anidoodle",
+      "episode": 1
+    },
+    "ani-02-japanese-garden": {
+      "group": "anidoodle",
+      "episode": 2
+    },
+    "ani-03-mechanical-butterfly": {
+      "group": "anidoodle",
+      "episode": 3
+    },
+    "ani-04-little-happiness": {
+      "group": "anidoodle",
+      "episode": 4
+    },
+    "ani-05-golden-age-travel": {
+      "group": "anidoodle",
+      "episode": 5
+    },
+    "ani-06-how-memory-works": {
+      "group": "anidoodle",
+      "episode": 6
+    },
+    "ani-07-art-of-bicycle": {
+      "group": "anidoodle",
+      "episode": 7
+    },
+    "ani-08-curious-cat": {
+      "group": "anidoodle",
+      "episode": 8
+    },
+    "ani-09-walk-amsterdam": {
+      "group": "anidoodle",
+      "episode": 9
+    },
+    "ani-10-art-of-sound": {
+      "group": "anidoodle",
+      "episode": 10
+    },
+    "ani-11-illustrated-vinyl": {
+      "group": "anidoodle",
+      "episode": 11
+    },
+    "ani-12-style-gallery": {
+      "group": "anidoodle",
+      "episode": 12
+    },
+    "aal-01-whale": {
+      "group": "advanced",
+      "episode": 1
+    },
+    "aal-02-beyond-frame": {
+      "group": "advanced",
+      "episode": 2
+    },
+    "aal-03-journey-time": {
+      "group": "advanced",
+      "episode": 3
+    },
+    "aal-04-echoes-motion": {
+      "group": "advanced",
+      "episode": 4
+    },
+    "aal-05-ocean-currents": {
+      "group": "advanced",
+      "episode": 5
+    },
+    "aal-06-art-of-fabric": {
+      "group": "advanced",
+      "episode": 6
+    },
+    "aal-07-domino-effect": {
+      "group": "advanced",
+      "episode": 7
+    },
+    "aal-08-human-cell": {
+      "group": "advanced",
+      "episode": 8
+    },
+    "aal-09-metamorphosis": {
+      "group": "advanced",
+      "episode": 9
+    },
+    "aal-10-little-things": {
+      "group": "advanced",
+      "episode": 10
+    },
+    "aal-11-morning-highlands": {
+      "group": "advanced",
+      "episode": 11
+    },
+    "aal-12-amsterdam-centuries": {
+      "group": "advanced",
+      "episode": 12
+    },
+    "real-app-grammar-002": {
+      "group": "real-app"
+    },
+    "real-app-lab-001": {
+      "group": "real-app"
+    },
+    "real-app-lab-002": {
+      "group": "real-app"
+    },
+    "real-app-lab-003": {
+      "group": "real-app"
+    },
+    "real-app-lab-004": {
+      "group": "real-app"
+    },
+    "real-app-showcase-001": {
+      "group": "real-app"
+    },
+    "map-flight-001": {
+      "group": "cartography"
+    },
+    "map-route-001": {
+      "group": "cartography"
+    },
+    "cinematic-color-001": {
+      "group": "motion"
+    },
+    "cinematic-effects-001": {
+      "group": "motion"
+    },
+    "crystal-guard-001": {
+      "group": "motion"
+    },
+    "media-sequence-001": {
+      "group": "motion"
+    },
+    "native-editorial-001": {
+      "group": "motion"
+    },
+    "native-interface-001": {
+      "group": "motion"
+    },
+    "native-media-001": {
+      "group": "motion"
+    },
+    "native-object-001": {
+      "group": "motion"
+    },
+    "native-reconstruction-001": {
+      "group": "motion"
+    },
+    "typography-in-motion-001": {
+      "group": "motion"
+    },
+    "breakdown-001": {
+      "group": "legacy"
+    },
+    "breakdown-002": {
+      "group": "legacy"
+    },
+    "cartography-001": {
+      "group": "legacy"
+    },
+    "cartography-002": {
+      "group": "legacy"
+    },
+    "character-001": {
+      "group": "legacy"
+    },
+    "character-002": {
+      "group": "legacy"
+    },
+    "cozy-001": {
+      "group": "legacy"
+    },
+    "cozy-002": {
+      "group": "legacy"
+    },
+    "diorama-001": {
+      "group": "legacy"
+    },
+    "diorama-002": {
+      "group": "legacy"
+    },
+    "documentary-001": {
+      "group": "legacy"
+    },
+    "documentary-002": {
+      "group": "legacy"
+    },
+    "editorial-001": {
+      "group": "legacy"
+    },
+    "editorial-002": {
+      "group": "legacy"
+    },
+    "ui-001": {
+      "group": "legacy"
+    },
+    "ui-002": {
+      "group": "legacy"
+    }
+  }
+}
