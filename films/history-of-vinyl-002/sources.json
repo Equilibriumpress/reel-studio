@@ -1,0 +1,25 @@
+{
+  "historical": [
+    {
+      "url": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+      "supports": "Edison phonograph, Berliner patent, LP and 45, compact disc chronology"
+    },
+    {
+      "url": "https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/",
+      "supports": "Disc development and cylinder context"
+    },
+    {
+      "url": "https://www.si.edu/object/nmah_852763",
+      "supports": "Shellac and vinyl context; retained from original project"
+    },
+    {
+      "url": "https://www.riaa.com/reports/2025-year-end-music-industry-revenue-report-riaa/",
+      "supports": "Recent US vinyl resurgence; see RIAA 2025 press release"
+    }
+  ],
+  "artwork": "All new original miniature models, procedural textures and original Anidoodle illustrations. No actual archive image, album cover or footage included. Printed sleeve designs are fictional editorial props.",
+  "audio": "Original Anidoodle composition and SFX via pinned upstream engine. No commercial recording; narration script only.",
+  "externalRuntimeAssets": [],
+  "aiGenerated": false,
+  "status": "review-draft"
+}

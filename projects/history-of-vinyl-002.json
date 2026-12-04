@@ -1,0 +1,87 @@
+{
+  "id": "history-of-vinyl-002",
+  "renderer": "custom",
+  "series": "Paper Diorama Documentary",
+  "revision": "2.0",
+  "thumbnailTime": 36,
+  "title": "The History of Vinyl · Cinema Edition 2.0",
+  "brief": "60-second nine-beat documentary: original Three.js miniature sets, actual Anidoodle morph and technical drawing, original synthesized score. English narration script supplied separately.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "history-cinema",
+    "name": "History Cinema · Paper Diorama",
+    "version": 1,
+    "bg": "#292720",
+    "ink": "#f4e8cf",
+    "accent": "#c78c52",
+    "description": "Native portrait miniature documentary with period sets, mechanical close-ups, original Anidoodle technical illustration and original score.",
+    "grain": 0,
+    "safeTop": 240,
+    "safeBottom": 480,
+    "rules": "Keep subjects between title and captions, one idea per shot. Original illustrative objects, no fake archive, no AI images.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "origin",
+      "title": "Before vinyl",
+      "caption": "In 1877, Edison recorded sound on a cylinder.",
+      "seconds": 5
+    },
+    {
+      "id": "disc",
+      "title": "The flat disc",
+      "caption": "Berliner developed the disc gramophone.",
+      "seconds": 7
+    },
+    {
+      "id": "shellac",
+      "title": "The shellac era",
+      "caption": "78 rpm discs brought recorded music into homes.",
+      "seconds": 7
+    },
+    {
+      "id": "lp",
+      "title": "The long-playing record",
+      "caption": "Columbia introduced the 33⅓ rpm LP in 1948.",
+      "seconds": 7
+    },
+    {
+      "id": "single",
+      "title": "The 45 rpm single",
+      "caption": "RCA introduced its 45 rpm single in 1949.",
+      "seconds": 7
+    },
+    {
+      "id": "albums",
+      "title": "The album era",
+      "caption": "Albums became objects of music and visual culture.",
+      "seconds": 7
+    },
+    {
+      "id": "digital",
+      "title": "The digital age",
+      "caption": "Compact discs changed how people bought music.",
+      "seconds": 6
+    },
+    {
+      "id": "grooves",
+      "title": "Sound in a groove",
+      "caption": "The stylus follows a modulated groove.",
+      "seconds": 8
+    },
+    {
+      "id": "revival",
+      "title": "The record lives on",
+      "caption": "Vinyl returned as a listening and collecting ritual.",
+      "seconds": 6
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "From early recorded sound to the vinyl revival. Nine illustrated scenes explore the disc, shellac, LP, single, album culture, compact disc and the groove.",
+  "keywords": "history of vinyl, record player, phonograph, gramophone, shellac, LP, 45 rpm, record collecting, how vinyl works",
+  "approved": false
+}

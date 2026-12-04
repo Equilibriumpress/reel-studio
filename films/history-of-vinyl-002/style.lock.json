@@ -1,0 +1,30 @@
+{
+  "id": "history-cinema",
+  "name": "History Cinema · Paper Diorama",
+  "version": 1,
+  "bg": "#292720",
+  "ink": "#f4e8cf",
+  "accent": "#c78c52",
+  "description": "Native portrait miniature documentary with period sets, mechanical close-ups, original Anidoodle technical illustration and original score.",
+  "grain": 0,
+  "safeTop": 240,
+  "safeBottom": 480,
+  "rules": "Keep subjects between title and captions, one idea per shot. Original illustrative objects, no fake archive, no AI images.",
+  "history": [],
+  "status": "draft",
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "length_s": [
+      60,
+      60
+    ]
+  },
+  "sound": {
+    "music": "original Anidoodle composition",
+    "sfx": "frame-cued original engine",
+    "voice": "script only"
+  }
+}
