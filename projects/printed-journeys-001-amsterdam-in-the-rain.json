@@ -1,0 +1,81 @@
+{
+  "id": "printed-journeys-001-amsterdam-in-the-rain",
+  "renderer": "custom",
+  "series": "Printed Journeys",
+  "revision": "1.0",
+  "thumbnailTime": 59.5,
+  "title": "Amsterdam in the Rain",
+  "brief": "A native portrait original digital woodblock-inspired print of Prinsengracht and the Westertoren. Progressive baren transfers; fixed viewpoint, moving rain, ripples and passing umbrella at the end; clean finished print.",
+  "rights": "rights-cleared",
+  "library": {
+    "group": "printed-journeys",
+    "section": "productions",
+    "episode": 1,
+    "techniques": [
+      "Anidoodle",
+      "Ukiyo-e colour woodblock",
+      "Drawing process",
+      "Bokashi"
+    ],
+    "status": "review",
+    "publication": {
+      "hook": "Amsterdam, printed one colour at a time.",
+      "tiktok": "Amsterdam, printed one colour at a time.\n\nA blank sheet of washi becomes a rainy view of the Prinsengracht and the Westertoren. First the carved black keyblock, then individual colour blocks, subtle wood grain and bokashi gradations. The final print comes quietly to life in the rain.\n\nThis is an original code-drawn illustration inspired by traditional Japanese colour woodblock printing. No archival footage or AI-generated images.\n\nWhich city should we print next?",
+      "instagram": "Printed Journeys 001 · Amsterdam in the Rain\n\nFrom bare washi to a living print. Carved sumi lines, successive pigment impressions, wood grain and a soft bokashi sky recreate the atmosphere of a rainy Amsterdam canal in an original digital woodblock-inspired illustration.\n\nWhich city should be the next print?",
+      "status": "draft"
+    }
+  },
+  "style": {
+    "id": "printed-journeys",
+    "name": "Printed Journeys · Ukiyo-e",
+    "version": 1,
+    "bg": "#efe6d1",
+    "ink": "#1f1b18",
+    "accent": "#a83c31",
+    "description": "Carved keyblock, separate pigment blocks, bare kozo paper, grain and cloth-wiped bokashi. No fade-on art.",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 330,
+    "rules": "Original city-specific geometry; print order and pigment texture; fixed print, quiet final animation, small margin labels; no AI imagery.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "paper",
+      "title": "The Blank Sheet",
+      "caption": "",
+      "seconds": 4
+    },
+    {
+      "id": "key",
+      "title": "The Keyblock",
+      "caption": "",
+      "seconds": 12
+    },
+    {
+      "id": "colours",
+      "title": "Colour Blocks",
+      "caption": "",
+      "seconds": 18
+    },
+    {
+      "id": "bokashi",
+      "title": "Bokashi",
+      "caption": "",
+      "seconds": 13
+    },
+    {
+      "id": "living",
+      "title": "The Living Print",
+      "caption": "",
+      "seconds": 13
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0,
+  "feedback": [],
+  "description": "A rainy Amsterdam canal, inspired by Prinsengracht and the Westertoren, forms through separate simulated woodblock impressions on washi. The final original print briefly comes to life in moving rain and water.",
+  "keywords": "Printed Journeys, Amsterdam, Prinsengracht, Westertoren, ukiyo-e, woodblock printing, bokashi, washi, Anidoodle, illustrated travel",
+  "approved": false
+}

@@ -1,0 +1,5 @@
+# Production and evidence
+Original 9:16 Anidoodle film using pinned native adapter. Read upstream SKILL, woodcut, woodcutKit, drawing-process, adapt-a-style and craft-bar. Browser runtime contract and GitHub series protocol apply.
+Original kit calls: carved, washi, grain, rubPath, rubMask, bokashi, fillAll. Three working full-size layers, plus upstream paper and grain; the accumulated completed sheet is reused, reset on backward seek. No new dependency or test Action.
+The architecture is an illustrative composite based on real landmark references, not a measured reconstruction. No photo is embedded. No sound was requested/approved, so this film is silent. The standard Thumbnail PNG button exports the finished print at 59.5s. Opening frame is bare paper by design (choose a later cover frame on social platforms).
+Status: authored and registered; visual review, actual pixel equality, print coverage, playback, device performance and MP4 checks pending. Do not mark approved before user review.
