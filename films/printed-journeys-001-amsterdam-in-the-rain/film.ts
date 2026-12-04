@@ -43,15 +43,15 @@ shape(rect(tx-53,488,106,92),'ochre',2.5)
 shape(rect(tx-65,472,130,16),'light',2.1)
 shape(rect(tx-45,390,90,82),'slate',2.4)
 shape(rect(tx-56,374,112,16),'light',2.1)
-shape(rect(tx-35,307,70,68),'slate',2.3)
-shape([[tx-40,309],[tx-34,295],[tx-19,284],[tx,281],[tx+19,284],[tx+34,295],[tx+40,309]],'deep',2.4)
-shape([[tx-18,287],[tx-22,276],[tx-14,265],[tx-4,274],[tx,259],[tx+7,274],[tx+17,265],[tx+23,278],[tx+18,287]],'gold',2.2)
-line([[tx,260],[tx,246]],2.2);line([[tx-7,252],[tx+7,252]],1.6)
-for(const [y,h,ww] of [[612,350,112],[494,79,106],[396,70,90],[313,57,70]]){
+shape(rect(tx-35,328,70,47),'slate',2.3)
+shape([[tx-40,328],[tx-34,315],[tx-19,308],[tx,304],[tx+19,308],[tx+34,315],[tx+40,328]],'deep',2.4)
+shape([[tx-19,306],[tx-24,292],[tx-15,282],[tx-5,292],[tx,279],[tx+7,292],[tx+16,282],[tx+24,292],[tx+19,306]],'gold',2.2)
+line([[tx,280],[tx,275]],2.2);line([[tx-5,277],[tx+5,277]],1.6)
+for(const [y,h,ww] of [[612,350,112],[494,79,106],[396,70,90],[332,39,70]]){
  for(const dx of [-ww/2+8,ww/2-8]){shape(rect(tx+dx-4,y,8,h),'light',1.2)}
 }
 for(const dx of [-25,25]){shape([[tx+dx-12,450],[tx+dx-12,414],[tx+dx,402],[tx+dx+12,414],[tx+dx+12,450]],'deep',1.6);line([[tx+dx,408],[tx+dx,448]],1.1)}
-shape([[tx-15,367],[tx-15,330],[tx,318],[tx+15,330],[tx+15,367]],'deep',1.6)
+shape([[tx-15,369],[tx-15,344],[tx,334],[tx+15,344],[tx+15,369]],'deep',1.6)
 shape(ellipse(tx,533,27,27),'deep',2.2)
 for(let j=0;j<12;j++){const a=j*Math.PI/6;line([[tx+20*Math.sin(a),533-20*Math.cos(a)],[tx+24*Math.sin(a),533-24*Math.cos(a)]],1.3)}
 line([[tx,533],[tx-7,519]],1.9);line([[tx,533],[tx+15,537]],1.7)
