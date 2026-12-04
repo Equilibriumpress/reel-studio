@@ -1,5 +1,5 @@
 import type {Project} from './model'
-export type Shelf='overview'|'productions'|'lab'|'styles'|'archive'
+export type Shelf='overview'|'productions'|'lab'|'styles'|'archive'|'anidoodle'
 export type Collection={id:string,name:string,section:'productions'|'lab',description:string}
 const groups:Collection[]=[
 {id:'stories',name:'Documentary & Stories',section:'productions',description:'Original stories, illustrated history and editorial documentaries.'},

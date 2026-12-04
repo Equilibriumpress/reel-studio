@@ -1,0 +1,25 @@
+// Native source dimensions, source frame clock and unchanged original Anidoodle runtime.
+import {renderFrame,validate,type Film} from '../.anidoodle-generated/engine/src/canvas-core/film'
+import type {Env,Layer} from '../.anidoodle-generated/engine/src/canvas-core/core'
+import {Muxer,ArrayBufferTarget} from 'mp4-muxer'
+export type {Film}
+export function createArtRenderer(film:Film,scale:number){
+ const errors=validate(film);if(errors.length)throw Error(errors.join('; '));if(Object.keys(film.assets.images).length||Object.keys(film.assets.fonts||{}).length)throw Error('This source requires an asset-aware host. No assets are substituted.')
+ const {W,H}=film.meta;if(scale<=0||W*H*scale*scale>18000000||Math.max(W,H)*scale>8192)throw Error('Resolution exceeds the safe browser canvas limit.')
+ function canvas(w:number,h:number):Layer{const node=document.createElement('canvas');node.width=Math.max(1,Math.round(w));node.height=Math.max(1,Math.round(h));const ctx=node.getContext('2d',{willReadFrequently:film.meta.raster==='cpu'});if(!ctx)throw Error('Canvas unavailable');return {canvas:node,ctx}}
+ const root=canvas(W*scale,H*scale),env:Env={W,H,scale,cache:new Map(),canvas,root:true,webgl:(w,h)=>{const a=document.createElement('canvas');a.width=w;a.height=h;return a}}
+ const node=root.canvas as HTMLCanvasElement
+ return {canvas:node,draw(n:number){const i=Math.min(film.meta.durationFrames-1,Math.max(0,Math.floor(n)));if(renderFrame(film,root.ctx,i,env)===null)throw Error('No source frame '+i);return node},release(){env.cache.clear();node.width=node.height=1}}
+}
+export const png=(c:HTMLCanvasElement)=>new Promise<Blob>((ok,no)=>c.toBlob(b=>b?ok(b):no(Error('PNG encoding failed')),'image/png'))
+export async function nativeFilmMp4(film:Film,progress:(x:number)=>void,signal:AbortSignal){
+ const {W,H,fps,durationFrames:N}=film.meta;if(!('VideoEncoder'in globalThis))throw Error('WebCodecs H.264 unavailable on this device')
+ if(W%2||H%2)throw Error('Source has odd dimensions; native H.264 export requires even dimensions.')
+ const config={codec:'avc1.42002a',width:W,height:H,bitrate:8000000,framerate:fps,avc:{format:'avc' as const}};if(!(await VideoEncoder.isConfigSupported(config)).supported)throw Error('Native H.264 format unavailable on this device.')
+ const AC=(globalThis as any).AudioEncoder,AD=(globalThis as any).AudioData,acfg={codec:'mp4a.40.2',sampleRate:48000,numberOfChannels:2,bitrate:160000}
+ if(film.audio&&(!AC||!AD||!(await AC.isConfigSupported(acfg)).supported))throw Error('Source audio needs AAC support. Audio will not be dropped.')
+ const art=createArtRenderer(film,1),target=new ArrayBufferTarget(),mux=new Muxer({target,video:{codec:'avc',width:W,height:H},...(film.audio?{audio:{codec:'aac',sampleRate:48000,numberOfChannels:2}}:{}),fastStart:'in-memory'})
+ let fault:any,ae:any;const enc=new VideoEncoder({output:(c,m)=>mux.addVideoChunk(c,m),error:e=>fault=e});const check=()=>{if(signal.aborted)throw Error('Export cancelled');if(fault)throw fault};const yieldUI=()=>new Promise(r=>setTimeout(r,0))
+ try{enc.configure(config);for(let i=0;i<N;i++){check();while(enc.encodeQueueSize>8){check();await yieldUI()}const c=art.draw(i),f=new VideoFrame(c,{timestamp:Math.round(i*1e6/fps),duration:Math.round((i+1)*1e6/fps)-Math.round(i*1e6/fps)});try{enc.encode(f,{keyFrame:i%(fps*2)===0})}finally{f.close()}if(i%4===0){progress(.9*i/N);await yieldUI()}}await enc.flush();check();if(film.audio){const [L,R]=film.audio(48000),n=Math.min(L.length,R.length,Math.round(N/fps*48000));if(n<1||L.length!==R.length||!L.every(Number.isFinite)||!R.every(Number.isFinite))throw Error('Invalid original audio');ae=new AC({output:(c:any,m:any)=>mux.addAudioChunk(c,m),error:(e:any)=>fault=e});ae.configure(acfg);for(let i=0;i<n;i+=1024){check();while(ae.encodeQueueSize>12){check();await yieldUI()}const k=Math.min(1024,n-i),samples=new Float32Array(k*2);samples.set(L.subarray(i,i+k));samples.set(R.subarray(i,i+k),k);const d=new AD({format:'f32-planar',sampleRate:48000,numberOfFrames:k,numberOfChannels:2,timestamp:Math.round(i*1e6/48000),data:samples});try{ae.encode(d)}finally{d.close()}}await ae.flush();check()}mux.finalize();progress(1);return new Blob([target.buffer],{type:'video/mp4'})}finally{art.release();if(enc.state!=='closed')enc.close();if(ae&&ae.state!=='closed')ae.close()}
+}
+export function wav(L:Float32Array,R:Float32Array,sr:number){if(L.length!==R.length||!L.length||!L.every(Number.isFinite)||!R.every(Number.isFinite))throw Error('Invalid stereo PCM');const b=new ArrayBuffer(44+L.length*4),v=new DataView(b);const s=(i:number,t:string)=>{for(let k=0;k<t.length;k++)v.setUint8(i+k,t.charCodeAt(k))};s(0,'RIFF');v.setUint32(4,b.byteLength-8,true);s(8,'WAVE');s(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,2,true);v.setUint32(24,sr,true);v.setUint32(28,sr*4,true);v.setUint16(32,4,true);v.setUint16(34,16,true);s(36,'data');v.setUint32(40,L.length*4,true);for(let i=0;i<L.length;i++){v.setInt16(44+i*4,Math.round(Math.max(-1,Math.min(1,L[i]))*32767),true);v.setInt16(46+i*4,Math.round(Math.max(-1,Math.min(1,R[i]))*32767),true)}return new Blob([b],{type:'audio/wav'})}
