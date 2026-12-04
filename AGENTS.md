@@ -34,3 +34,6 @@ ChatGPT creates series, production profiles, episodes, templates, revisions and 
 
 ## Production library 3.2
 Distinguish narrative series (kind series, stable numbered episodes), standalone films (kind standalone), and thematic collections (kind collection). The registry cover reference is a real film thumbnail; do not generate fake poster imagery. Write a series-specific profile from actual references. `project.library.publication` may contain hook, tiktok, instagram and status draft/approved; only explicit approval changes status. Revisions form a linear revisionOf chain, retain episode and group, and are collapsed beneath the latest active version. Before commit run `npm run check:catalog` if accessible; the same fast metadata gate runs within the existing publication build. Do not introduce a separate Action. New groups and projects must be committed together. Keep the studio read-only.
+
+## Custom Anidoodle-compatible styles
+Dutch Tile 1.0.0 is a separate custom medium, not an upstream style. Read browser-skills/dutch-tile/SKILL.md and library/styles/dutch-tile/STYLE.md before authoring a tile. Reuse the native host and custom mark engine. Keep the 32 upstream entries and all existing films intact. New custom styles use separate versioned profiles and example collections; no new viewer editor or Actions.

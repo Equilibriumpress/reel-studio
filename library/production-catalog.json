@@ -234,6 +234,19 @@
         "Canvas"
       ],
       "kind": "collection"
+    },
+    {
+      "id": "dutch-tile-lab",
+      "name": "Dutch Tile · Custom Style Lab",
+      "section": "lab",
+      "description": "Three native portrait proofs for the custom ceramic medium. Original mark-by-mark drawing films.",
+      "kind": "collection",
+      "reference": "dt-lab-01-canal-houses",
+      "techniques": [
+        "Anidoodle",
+        "Dutch Tile 1.0",
+        "Progressive brush paths"
+      ]
     }
   ],
   "projects": {

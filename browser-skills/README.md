@@ -28,3 +28,6 @@ Read the upstream skill and its browser adapter for each relevant department. Ch
 - [music-director](music-director/SKILL.md) · [original](../skills/music-director/SKILL.md)
 - [sound-design](sound-design/SKILL.md) · [original](../skills/sound-design/SKILL.md)
 - [qa-delivery](qa-delivery/SKILL.md) · [original](../skills/qa-delivery/SKILL.md)
+
+## Custom Anidoodle-compatible media
+- [Dutch Tile 1.0](dutch-tile/SKILL.md) · [medium recipe](../library/styles/dutch-tile/STYLE.md)
