@@ -1,0 +1,22 @@
+{
+  "artwork": "Original programmatic illustration; no embedded reference pixels or AI imagery",
+  "assets": [],
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Domtoren_vanaf_de_Stadhuisbrug.JPG",
+      "use": "Architecture reference only: lantern, square stages, clock, pinnacles and short roof"
+    },
+    {
+      "url": "https://erfgoed.utrecht.nl/verhalen/domtoren",
+      "use": "Municipal heritage and height"
+    },
+    {
+      "url": "https://erfgoed.utrecht.nl/verhalen/bouw-van-de-domtoren",
+      "use": "Construction history"
+    },
+    {
+      "url": "https://www.cntraveler.com/activities/utrecht/domtoren",
+      "use": "Frontal photograph, massing and Gothic openings; reference only"
+    }
+  ]
+}

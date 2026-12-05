@@ -1,0 +1,56 @@
+{
+  "id": "dutch-tile-dom-tower-utrecht",
+  "renderer": "custom",
+  "series": "Dutch Tile Stories",
+  "revision": "1.0",
+  "thumbnailTime": 44.5,
+  "title": "The Dom Tower of Utrecht",
+  "brief": "A historically informed Delftware-inspired portrait of Utrecht’s Dom Tower, with the two square stages, octagonal lantern, Gothic tracery, clock and low surrounding townscape.",
+  "description": "Watch Utrecht’s medieval Dom Tower take shape, one cobalt brushstroke at a time. An original Delftware-inspired illustration of the city's 112-metre landmark.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "dutch-tile",
+    "name": "Dutch Tile",
+    "version": 1,
+    "bg": "#f2ebda",
+    "ink": "#153665",
+    "accent": "#6588af",
+    "description": "Original custom Anidoodle-compatible medium: cobalt brush paths, pigment washes, ivory glaze and corner ornaments. Stable full-tile composition.",
+    "grain": 0,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Full tile visible from frame one; real brush path reveal; no zoom; silent.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "painting",
+      "title": "Painting the Dom Tower",
+      "caption": "",
+      "seconds": 45
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0,
+  "feedback": [],
+  "keywords": "Utrecht, Domtoren, Dom Tower, Dutch Tile Stories, Delftware, cobalt painting",
+  "approved": false,
+  "library": {
+    "group": "dutch-tile-stories",
+    "section": "productions",
+    "episode": 1,
+    "status": "review",
+    "techniques": [
+      "Anidoodle",
+      "Dutch Tile 1.0",
+      "Progressive brush paths"
+    ],
+    "publication": {
+      "status": "draft",
+      "hook": "Utrecht’s Dom Tower, painted in Delft blue.",
+      "tiktok": "From ivory ceramic to cobalt blue: the medieval Dom Tower of Utrecht takes shape one brushstroke at a time. Built between 1321 and 1382, this Gothic landmark rises 112.32 metres above the city. Look for its two square stages, open octagonal lantern and clock. This is an original digital painting inspired by Dutch ceramic traditions. Which Dutch landmark should become the next tile?",
+      "instagram": "The Dom Tower of Utrecht, painted in cobalt blue. An original Dutch Tile Stories illustration, inspired by traditional Delftware."
+    }
+  }
+}

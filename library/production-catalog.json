@@ -275,6 +275,32 @@
         "Dutch Tile 1.0",
         "Progressive brush paths"
       ]
+    },
+    {
+      "id": "dutch-tile-stories",
+      "name": "Dutch Tile Stories",
+      "section": "productions",
+      "kind": "series",
+      "description": "Recognisable Dutch landmarks and everyday heritage, painted slowly in cobalt on ivory ceramic.",
+      "reference": "dutch-tile-dom-tower-utrecht",
+      "techniques": [
+        "Anidoodle",
+        "Dutch Tile 1.0",
+        "Progressive brush paths"
+      ],
+      "profile": {
+        "duration": 45,
+        "format": "1080x1920",
+        "fps": 30,
+        "language": "en",
+        "story": "One landmark per tile, from bare ceramic through contour, pigment washes, detail and corner ornaments to a finished hold. No scene cuts.",
+        "typography": "No titles or text on the ceramic. Stable complete square tile.",
+        "audio": "Silent unless original sound is explicitly approved.",
+        "thumbnail": "Finished ceramic illustration.",
+        "publication": "Name the real place and historical feature. Identify the work as an original digital Delftware-inspired illustration.",
+        "rights": "Original code-drawn art, no AI images, reference photos not embedded, browser MP4."
+      },
+      "profileNote": "Initial series profile for review."
     }
   ],
   "projects": {
