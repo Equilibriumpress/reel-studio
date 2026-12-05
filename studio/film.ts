@@ -2,7 +2,8 @@ import type {Project,Scene} from './model'
 import {at} from './model'
 export type FilmFrame={ctx:CanvasRenderingContext2D,project:Project,scene:Scene,index:number,time:number,local:number,width:number,height:number}
 export type FrameRequest={project:Project,scene:Scene,index:number,time:number,local:number,mode:'preview'|'export'|'thumbnail',signal?:AbortSignal,previewScale?:number,strictPreview?:boolean}
-export type FilmModule={beforeFrame?:(request:FrameRequest)=>Promise<void>,release?:()=>void,draw:(frame:FilmFrame)=>void,prepare?:(project:Project)=>Promise<void>,audio?:(context:OfflineAudioContext,project:Project)=>void}
+export type NativePreview={canvas:HTMLCanvasElement,draw:(frame:number)=>HTMLCanvasElement,release:()=>void}
+export type FilmModule={createPreview?:(target:HTMLCanvasElement,scale:number)=>NativePreview,beforeFrame?:(request:FrameRequest)=>Promise<void>,release?:()=>void,draw:(frame:FilmFrame)=>void,prepare?:(project:Project)=>Promise<void>,audio?:(context:OfflineAudioContext,project:Project)=>void}
 const loaders=import.meta.glob<FilmModule>('../films/*/film.ts')
 const modules=new Map<string,FilmModule>(),loading=new Map<string,Promise<FilmModule>>(),prepared=new Set<string>()
 const key=(p:Project)=>'../films/'+p.id+'/film.ts'

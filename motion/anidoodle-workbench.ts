@@ -2,15 +2,16 @@
 import {renderFrame,validate,type Film} from '../.anidoodle-generated/engine/src/canvas-core/film'
 import type {Env,Layer} from '../.anidoodle-generated/engine/src/canvas-core/core'
 import {Muxer,ArrayBufferTarget} from 'mp4-muxer'
+import {markInteractive} from './production-preview-mode'
 import {disposeAnidoodleCache} from './anidoodle-cache'
 export type {Film}
-export function createArtRenderer(film:Film,scale:number,target?:HTMLCanvasElement){
+export function createArtRenderer(film:Film,scale:number,target?:HTMLCanvasElement,options?:{interactive?:boolean,warm?:(e:Env,n:number)=>void}){
  const errors=validate(film);if(errors.length)throw Error(errors.join('; '));if(Object.keys(film.assets.images).length||Object.keys(film.assets.fonts||{}).length)throw Error('This source requires an asset-aware host. No assets are substituted.')
  const {W,H}=film.meta;if(scale<=0||W*H*scale*scale>18000000||Math.max(W,H)*scale>8192)throw Error('Resolution exceeds the safe browser canvas limit.')
  function canvas(w:number,h:number):Layer{const node=document.createElement('canvas');node.width=Math.max(1,Math.round(w));node.height=Math.max(1,Math.round(h));const ctx=node.getContext('2d',{willReadFrequently:film.meta.raster==='cpu'});if(!ctx)throw Error('Canvas unavailable');return {canvas:node,ctx}}
  const root=target?(()=>{target.width=Math.max(1,Math.round(W*scale));target.height=Math.max(1,Math.round(H*scale));const ctx=target.getContext('2d',{willReadFrequently:film.meta.raster==='cpu'});if(!ctx)throw Error('Canvas unavailable');return {canvas:target,ctx}})():canvas(W*scale,H*scale),env:Env={W,H,scale,cache:new Map(),canvas,root:true,webgl:(w,h)=>{const a=document.createElement('canvas');a.width=w;a.height=h;return a}}
- const node=root.canvas as HTMLCanvasElement;let last=-1
- return {canvas:node,draw(n:number){const i=Math.min(film.meta.durationFrames-1,Math.max(0,Math.floor(n)));if(last!==i){if(renderFrame(film,root.ctx,i,env)===null)throw Error('No source frame '+i);last=i}return node},release(){disposeAnidoodleCache(env);last=-1;node.width=node.height=1}}
+ const node=root.canvas as HTMLCanvasElement;let last=-1;if(options?.interactive)markInteractive(env)
+ return {canvas:node,draw(n:number){const i=Math.min(film.meta.durationFrames-1,Math.max(0,Math.floor(n)));if(last!==i){options?.warm?.(env,i);if(renderFrame(film,root.ctx,i,env)===null)throw Error('No source frame '+i);last=i}return node},release(){disposeAnidoodleCache(env);last=-1;node.width=node.height=1}}
 }
 export const png=(c:HTMLCanvasElement)=>new Promise<Blob>((ok,no)=>c.toBlob(b=>b?ok(b):no(Error('PNG encoding failed')),'image/png'))
 export async function nativeFilmMp4(film:Film,progress:(x:number)=>void,signal:AbortSignal){

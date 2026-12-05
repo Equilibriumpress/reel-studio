@@ -3,9 +3,10 @@
 // a baren onto damp kozo, kento registration, plank grain, cloth-wiped bokashi. NOT risograph,
 // watercolor or a digitally faded drawing. Source photographs inform landmarks only.
 // All geometry is authored here; no reference pixels, no AI, no network during rendering.
-import {rng,type P,type Ctx,type Env,type Layer} from '../../.anidoodle-generated/engine/src/canvas-core/core'
+import {isInteractive} from '../../motion/production-preview-mode'
+import {rng,fractal,type P,type Ctx,type Env,type Layer} from '../../.anidoodle-generated/engine/src/canvas-core/core'
 import type {Film} from '../../.anidoodle-generated/engine/src/canvas-core/film'
-import {carved,fillAll,grain,washi,rubPath,rubMask,bokashi,clamp,path} from '../../.anidoodle-generated/engine/src/canvas-core/woodcutKit'
+import {carved,fillAll,grain,washi,rubPath,rubMask,even,bokashi,clamp,path} from '../../.anidoodle-generated/engine/src/canvas-core/woodcutKit'
 import {nativeAnidoodle} from '../../motion/anidoodle-native'
 
 const W=1080,H=1920, X=58,Y=272,R=1022,B=1585
@@ -183,12 +184,15 @@ function warmPrint(e:Env,f:number){if(e.scale>.5)return;const s=storage(e);let n
 function transfer(c:Ctx,l:Layer,b:Block){reset(c);c.globalCompositeOperation='multiply';c.globalAlpha=b.alpha;c.drawImage(l.canvas,0,0);reset(c)}
 function kento(c:Ctx,e:Env){c.save();c.setTransform(e.scale,0,0,e.scale,0,0);for(const [a,dx,dy] of [['#fff8e4',-1,-1],['#a9997c',1,1]] as [string,number,number][]){c.strokeStyle=a;c.lineWidth=1.4;c.beginPath();c.moveTo(R-32+dx,B+22+dy);c.lineTo(R+dx,B+22+dy);c.lineTo(R+dx,B+6+dy);c.moveTo(X+120+dx,B+22+dy);c.lineTo(X+184+dx,B+22+dy);c.stroke()}c.restore()}
 const rubPaths=blocks.map(b=>rubPath(b.bounds,240))
+// Same baren trajectory and seeded pad edge, sampled once at preview resolution.
+const previewPads=blocks.map((b,i)=>even(rubPaths[i],12).map(([x,y])=>[x,y,120*(.9+.2*fractal(b.seed*7,x,y,.05,.05,1))] as const))
+function quickMask(c:Ctx,i:number,u:number){if(u<=0)return;const pads=previewPads[i],n=Math.max(1,Math.round((pads.length-1)*clamp(u)));c.fillStyle='#000';c.beginPath();for(let j=0;j<=n&&j<pads.length;j++){const [x,y,r]=pads[j];c.moveTo(x+r,y);c.arc(x,y,r,0,Math.PI*2)}c.fill()}
 function sheetAt(c:Ctx,e:Env,f:number){const s=storage(e);let n=0;while(n<blocks.length&&f>=blocks[n].end)n++;
  if(n<s.n){clear(s.sheet);s.sheet.ctx.drawImage(washi(e).canvas,0,0);s.n=0;s.active=-1}
  while(s.n<n){makeBlock(s,e,s.n);transfer(s.sheet.ctx,s.block,blocks[s.n]);if(s.n===0)kento(s.sheet.ctx,e);s.n++}
  reset(c);c.drawImage(s.sheet.canvas,0,0);const b=blocks[n];if(!b||f<b.start)return;
  makeBlock(s,e,n);clear(s.mask);const m=s.mask.ctx,k=e.scale;m.setTransform(k,0,0,k,0,0);
- rubMask(m,rubPaths[n],clamp((f-b.start)/(b.end-b.start)),240,b.seed*7);
+ const u=clamp((f-b.start)/(b.end-b.start));if(isInteractive(e))quickMask(m,n,u);else rubMask(m,rubPaths[n],u,240,b.seed*7);
  reset(m);m.globalCompositeOperation='source-in';m.drawImage(s.block.canvas,0,0);reset(m);transfer(c,s.mask,b)
 }
 function labels(c:Ctx,e:Env,f:number){if(f<15)return;c.save();c.setTransform(e.scale,0,0,e.scale,0,0);c.fillStyle=SUMI;c.textAlign='center';c.font='500 22px Georgia, serif';c.fillText('P R I N T E D   J O U R N E Y S   /   0 0 1',540,188);c.font='46px Georgia, serif';c.fillText('Amsterdam in the Rain',540,242);if(f>=1395){c.fillStyle='#645e50';c.font='21px Georgia, serif';c.fillText('P R I N S E N G R A C H T   ·   A M S T E R D A M',540,1655)}c.restore()}
@@ -202,4 +206,4 @@ function alive(c:Ctx,e:Env,f:number){if(f<1410||f>=1755)return;const t=f-1410,en
 function drawPrint(c:Ctx,f:number,e:Env){sheetAt(c,e,f);labels(c,e,f);alive(c,e,f)}
 const film:Film={meta:{title:'Printed Journeys 001 · Amsterdam in the Rain',W,H,fps:30,bpm:120,durationFrames:1800,raster:'cpu',kind:'drawing',poster:1785,holds:[[0,15,'bare paper'],[15,30,'first pull preparation'],[1395,1410,'finished print before living passage'],[1755,1800,'finished still']],quiet:[[0,1800,'silent print']]},assets:{images:{}},shots:[{id:'one-print',start:0,end:1800,draw:drawPrint}]}
 const host=nativeAnidoodle(film,warmPrint)
-export const prepare=host.prepare,beforeFrame=host.beforeFrame,draw=host.draw,release=host.release
+export const prepare=host.prepare,beforeFrame=host.beforeFrame,draw=host.draw,release=host.release,createPreview=host.createPreview
