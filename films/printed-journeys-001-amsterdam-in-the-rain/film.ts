@@ -180,12 +180,13 @@ function storage(e:Env):Cache{const k='pj001:work';let s=e.cache.get(k) as Cache
 function makeBlock(s:Cache,e:Env,i:number){if(s.active===i)return;const b=blocks[i],c=s.block.ctx,k=e.scale;clear(s.block);c.setTransform(k,0,0,k,b.reg[0]*k,b.reg[1]*k);b.paint(c);grain(c,e,b.grain,[b.seed*97%512,b.seed*211%512],((b.seed%3)-1)*.004);reset(c);s.active=i}
 function transfer(c:Ctx,l:Layer,b:Block){reset(c);c.globalCompositeOperation='multiply';c.globalAlpha=b.alpha;c.drawImage(l.canvas,0,0);reset(c)}
 function kento(c:Ctx,e:Env){c.save();c.setTransform(e.scale,0,0,e.scale,0,0);for(const [a,dx,dy] of [['#fff8e4',-1,-1],['#a9997c',1,1]] as [string,number,number][]){c.strokeStyle=a;c.lineWidth=1.4;c.beginPath();c.moveTo(R-32+dx,B+22+dy);c.lineTo(R+dx,B+22+dy);c.lineTo(R+dx,B+6+dy);c.moveTo(X+120+dx,B+22+dy);c.lineTo(X+184+dx,B+22+dy);c.stroke()}c.restore()}
+const rubPaths=blocks.map(b=>rubPath(b.bounds,240))
 function sheetAt(c:Ctx,e:Env,f:number){const s=storage(e);let n=0;while(n<blocks.length&&f>=blocks[n].end)n++;
  if(n<s.n){clear(s.sheet);s.sheet.ctx.drawImage(washi(e).canvas,0,0);s.n=0;s.active=-1}
  while(s.n<n){makeBlock(s,e,s.n);transfer(s.sheet.ctx,s.block,blocks[s.n]);if(s.n===0)kento(s.sheet.ctx,e);s.n++}
  reset(c);c.drawImage(s.sheet.canvas,0,0);const b=blocks[n];if(!b||f<b.start)return;
  makeBlock(s,e,n);clear(s.mask);const m=s.mask.ctx,k=e.scale;m.setTransform(k,0,0,k,0,0);
- rubMask(m,rubPath(b.bounds,240),clamp((f-b.start)/(b.end-b.start)),240,b.seed*7);
+ rubMask(m,rubPaths[n],clamp((f-b.start)/(b.end-b.start)),240,b.seed*7);
  reset(m);m.globalCompositeOperation='source-in';m.drawImage(s.block.canvas,0,0);reset(m);transfer(c,s.mask,b)
 }
 function labels(c:Ctx,e:Env,f:number){if(f<15)return;c.save();c.setTransform(e.scale,0,0,e.scale,0,0);c.fillStyle=SUMI;c.textAlign='center';c.font='500 22px Georgia, serif';c.fillText('P R I N T E D   J O U R N E Y S   /   0 0 1',540,188);c.font='46px Georgia, serif';c.fillText('Amsterdam in the Rain',540,242);if(f>=1395){c.fillStyle='#645e50';c.font='21px Georgia, serif';c.fillText('P R I N S E N G R A C H T   ·   A M S T E R D A M',540,1655)}c.restore()}

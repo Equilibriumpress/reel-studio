@@ -1,6 +1,6 @@
 // Bounded sequential preview buffer. No wall-clock frame skipping. Audio is paused on underrun.
 import {PreviewSession,disposeFrame,type PreviewFrame} from './preview-session'
-export type PlaybackStats={backend:string,width:number,renderMs:number,fps:number,buffer:number,underruns:number}
+export type PlaybackStats={backend:string,width:number,renderMs:number,fps:number,buffer:number,underruns:number,skipped?:number}
 export class BufferedPlayback{
  private queue:PreviewFrame[]=[]
  private generation=0
