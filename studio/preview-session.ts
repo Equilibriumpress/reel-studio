@@ -4,7 +4,7 @@ import {releaseFilm,enqueueFilm} from './film'
 export type Quality='auto'|'performance'|'balanced'|'high'
 export type PreviewFrame={index:number,image:ImageBitmap|HTMLCanvasElement,ms:number}
 export function disposeFrame(f:PreviewFrame){if('close' in f.image)f.image.close();else f.image.width=f.image.height=1}
-const workerEligible=(p:Project)=>p.renderer==='custom'&&/^(acm-|printed-journeys-|dt-lab-)/.test(p.id)
+const workerEligible=(p:Project)=>p.renderer==='custom'&&/^(acm-|ani-|printed-journeys-|dt-lab-)/.test(p.id)
 export function previewSize(q:Quality,p:Project){return q==='high'?720:q==='balanced'?540:q==='performance'?360:workerEligible(p)||/^(ani-|aal-|history-of-|map-)/.test(p.id)?360:540}
 const yieldUI=()=>new Promise<void>(r=>setTimeout(r,0))
 export class PreviewSession{

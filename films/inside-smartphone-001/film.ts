@@ -1,8 +1,8 @@
-import type {FilmFrame} from '../../studio/film'
+import type {FilmFrame,FrameRequest} from '../../studio/film'
 import {createPremiumBreakdown} from '../../motion/premium-breakdown.js'
 import spec from '../../skills/animator/modes/breakdown/examples/smartphone.json'
 let engine:ReturnType<typeof createPremiumBreakdown>|undefined
 export async function prepare(){engine??=createPremiumBreakdown({...spec,title:"Inside a Smartphone",subtitle:"An illustrated teardown",duration:12,apartAt:3,apartDuration:1.9,spinSpeed:.035})}
-export async function beforeFrame(){if(!engine)await prepare()}
+export async function beforeFrame(r:FrameRequest){if(!engine)await prepare();engine!.resize(r.mode==='export'?1:r.mode==='thumbnail'?.25:r.previewScale??.5)}
 export function draw({ctx,time}:FilmFrame){if(!engine)throw Error('Breakdown renderer not prepared');engine.draw(ctx,time)}
 export function release(){engine?.dispose();engine=undefined}

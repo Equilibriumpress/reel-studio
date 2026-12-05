@@ -1,4 +1,4 @@
-import type {FilmFrame} from '../../studio/film'
+import type {FilmFrame,FrameRequest} from '../../studio/film'
 import {createPlanetary} from '../../motion/planetary'
 import {surface,seeded,smooth,clamp,label,rect} from '../../motion/core'
 import land from './land.json'
@@ -6,8 +6,8 @@ let planet:ReturnType<typeof createPlanetary>|undefined
 let starfield:HTMLCanvasElement|undefined,coast:HTMLCanvasElement|undefined
 export async function prepare(){planet??=createPlanetary(land)}
 // Mark as lazy media so catalogue thumbnails do not allocate another WebGL context.
-export async function beforeFrame(){if(!planet)await prepare()}
-export function release(){planet?.dispose();planet=undefined}
+export async function beforeFrame(r:FrameRequest){if(!planet)await prepare();planet!.resize(r.mode==='export'?1:r.mode==='thumbnail'?.25:r.previewScale??.5)}
+export function release(){planet?.dispose();planet=undefined;if(starfield)starfield.width=starfield.height=1;if(coast)coast.width=coast.height=1;starfield=coast=undefined}
 function stars(){return surface(1080,1920,c=>{const g=c.createRadialGradient(640,970,10,640,970,1100);g.addColorStop(0,'#14283d');g.addColorStop(.55,'#080f20');g.addColorStop(1,'#02040b');c.fillStyle=g;c.fillRect(0,0,1080,1920);for(let i=0;i<850;i++){const x=seeded(i+7)*1080,y=seeded(i+1881)*1920,r=.4+Math.pow(seeded(i+245),5)*2;c.fillStyle='rgba(225,237,255,'+(.14+seeded(i+91)*.55)+')';c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill()}})}
 function sky(c:CanvasRenderingContext2D){const g=c.createLinearGradient(0,0,0,1420);g.addColorStop(0,'#142d53');g.addColorStop(.5,'#617e9d');g.addColorStop(.86,'#e2af83');g.addColorStop(1,'#e8c39b');c.fillStyle=g;c.fillRect(0,0,1080,1920);const glow=c.createRadialGradient(120,1160,0,120,1160,430);glow.addColorStop(0,'#ffe5b280');glow.addColorStop(1,'#ffb77800');c.fillStyle=glow;c.fillRect(0,600,1080,1000)}
 function coastline(){return surface(1080,1920,c=>{const sea=c.createLinearGradient(0,1190,0,1920);sea.addColorStop(0,'#718692');sea.addColorStop(.4,'#405e6e');sea.addColorStop(1,'#192e42');c.fillStyle=sea;c.fillRect(0,1195,1080,725);for(let i=0;i<410;i++){const y=1200+seeded(i+22)*710,x=seeded(i+80)*1080,w=4+seeded(i+91)*90*(y-1150)/770;c.strokeStyle=i%3?'#dce4db24':'#131e3a32';c.lineWidth=.8+seeded(i+2)*2;c.beginPath();c.moveTo(x,y);c.lineTo(x+w,y);c.stroke()}for(let j=0;j<3;j++){c.beginPath();c.moveTo(0,1920);for(let i=0;i<=80;i++){const x=i*13.5;const y=1270+j*180+Math.sin(i*.14+j)*70+Math.sin(i*.39)*17+seeded(i+j*90)*14;c.lineTo(x,y)}c.lineTo(1080,1920);c.closePath();c.fillStyle=['#354b52','#21373e','#12262e'][j];c.fill()}})}
