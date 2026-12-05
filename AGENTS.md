@@ -37,3 +37,6 @@ Distinguish narrative series (kind series, stable numbered episodes), standalone
 
 ## Custom Anidoodle-compatible styles
 Dutch Tile 1.0.0 is a separate custom medium, not an upstream style. Read browser-skills/dutch-tile/SKILL.md and library/styles/dutch-tile/STYLE.md before authoring a tile. Reuse the native host and custom mark engine. Keep the 32 upstream entries and all existing films intact. New custom styles use separate versioned profiles and example collections; no new viewer editor or Actions.
+
+## Playback engine 4.0
+Preview and export are separate. Preview uses a bounded sequential frame queue, measured render time, explicit buffering with audio paused on underrun, and a dedicated OffscreenCanvas worker for compatible native Anidoodle films. DOM-dependent renderers fall back to cooperative main-thread rendering. Preserve authored frame timing and the 1080x1920/30fps MP4 contract. Keep per-frame work bounded, cache static art, avoid full-resolution GPU rendering during preview, free render resources. No extra Actions. Device measurements and actual MP4 checks are required before claiming performance improvement.
