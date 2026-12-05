@@ -173,11 +173,13 @@ add('seal',33,1355,1395,.96,[.5,.4],.08,c=>{
  },{x0:842,y0:1486,x1:929,y1:1570})
 
 const make=(e:Env)=>e.canvas(Math.round(W*e.scale),Math.round(H*e.scale))
-type Cache={sheet:Layer,block:Layer,mask:Layer,n:number,active:number}
+type Cache={sheet:Layer,block:Layer,mask:Layer,n:number,active:number,spare?:Layer,warmed?:number}
 function reset(c:Ctx){c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over'}
 function clear(l:Layer){reset(l.ctx);l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height)}
 function storage(e:Env):Cache{const k='pj001:work';let s=e.cache.get(k) as Cache|undefined;if(!s){s={sheet:make(e),block:make(e),mask:make(e),n:0,active:-1};s.sheet.ctx.drawImage(washi(e).canvas,0,0);e.cache.set(k,s)}return s}
-function makeBlock(s:Cache,e:Env,i:number){if(s.active===i)return;const b=blocks[i],c=s.block.ctx,k=e.scale;clear(s.block);c.setTransform(k,0,0,k,b.reg[0]*k,b.reg[1]*k);b.paint(c);grain(c,e,b.grain,[b.seed*97%512,b.seed*211%512],((b.seed%3)-1)*.004);reset(c);s.active=i}
+function paintBlock(layer:Layer,e:Env,i:number){const b=blocks[i],c=layer.ctx,k=e.scale;clear(layer);c.setTransform(k,0,0,k,b.reg[0]*k,b.reg[1]*k);b.paint(c);grain(c,e,b.grain,[b.seed*97%512,b.seed*211%512],((b.seed%3)-1)*.004);reset(c)}
+function makeBlock(s:Cache,e:Env,i:number){if(s.active===i)return;if(s.spare&&s.warmed===i){const old=s.block;s.block=s.spare;s.spare=old;s.warmed=undefined}else paintBlock(s.block,e,i);s.active=i}
+function warmPrint(e:Env,f:number){if(e.scale>.5)return;const s=storage(e);let n=0;while(n<blocks.length&&f>=blocks[n].end)n++;const b=blocks[n];if(!b)return;const next=f<b.start?n:(s.active===n&&f>=b.start+Math.max(1,(b.end-b.start)*.6)?n+1:-1);if(next<0||next>=blocks.length||s.active===next||s.warmed===next)return;s.spare??=make(e);paintBlock(s.spare,e,next);s.warmed=next}
 function transfer(c:Ctx,l:Layer,b:Block){reset(c);c.globalCompositeOperation='multiply';c.globalAlpha=b.alpha;c.drawImage(l.canvas,0,0);reset(c)}
 function kento(c:Ctx,e:Env){c.save();c.setTransform(e.scale,0,0,e.scale,0,0);for(const [a,dx,dy] of [['#fff8e4',-1,-1],['#a9997c',1,1]] as [string,number,number][]){c.strokeStyle=a;c.lineWidth=1.4;c.beginPath();c.moveTo(R-32+dx,B+22+dy);c.lineTo(R+dx,B+22+dy);c.lineTo(R+dx,B+6+dy);c.moveTo(X+120+dx,B+22+dy);c.lineTo(X+184+dx,B+22+dy);c.stroke()}c.restore()}
 const rubPaths=blocks.map(b=>rubPath(b.bounds,240))
@@ -199,5 +201,5 @@ function alive(c:Ctx,e:Env,f:number){if(f<1410||f>=1755)return;const t=f-1410,en
  });c.restore()}
 function drawPrint(c:Ctx,f:number,e:Env){sheetAt(c,e,f);labels(c,e,f);alive(c,e,f)}
 const film:Film={meta:{title:'Printed Journeys 001 · Amsterdam in the Rain',W,H,fps:30,bpm:120,durationFrames:1800,raster:'cpu',kind:'drawing',poster:1785,holds:[[0,15,'bare paper'],[15,30,'first pull preparation'],[1395,1410,'finished print before living passage'],[1755,1800,'finished still']],quiet:[[0,1800,'silent print']]},assets:{images:{}},shots:[{id:'one-print',start:0,end:1800,draw:drawPrint}]}
-const host=nativeAnidoodle(film)
+const host=nativeAnidoodle(film,warmPrint)
 export const prepare=host.prepare,beforeFrame=host.beforeFrame,draw=host.draw,release=host.release
