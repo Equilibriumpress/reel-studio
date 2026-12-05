@@ -30,4 +30,4 @@ Read the upstream skill and its browser adapter for each relevant department. Ch
 - [qa-delivery](qa-delivery/SKILL.md) · [original](../skills/qa-delivery/SKILL.md)
 
 ## Custom Anidoodle-compatible media
-- [Dutch Tile 1.0](dutch-tile/SKILL.md) · [medium recipe](../library/styles/dutch-tile/STYLE.md)
+- [Dutch Tile 1.1](dutch-tile/SKILL.md) · [medium recipe](../library/styles/dutch-tile/STYLE-1.1.md) · [legacy 1.0 skill](dutch-tile/SKILL-1.0.md)

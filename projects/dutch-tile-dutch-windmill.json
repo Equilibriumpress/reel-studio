@@ -1,0 +1,58 @@
+{
+  "id": "dutch-tile-dutch-windmill",
+  "renderer": "custom",
+  "series": "Dutch Tile Stories",
+  "revision": "1.0",
+  "thumbnailTime": 44.5,
+  "title": "The Dutch Windmill",
+  "brief": "Original traditional Dutch tower mill in a polder landscape, with four lattice sails, cobalt washes and oxhead-inspired corners. A Dutch Tile 1.1 proof.",
+  "description": "A traditional Dutch windmill takes shape in cobalt blue, from its masonry tower and lattice sails to the surrounding polder. Original digital Delftware-inspired illustration, not a depiction of a named mill.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "dutch-tile-1-1",
+    "name": "Dutch Tile",
+    "version": 1.1,
+    "bg": "#f2ebda",
+    "ink": "#153665",
+    "accent": "#6588af",
+    "description": "Generic subject factory, pressure-controlled brush geometry, clipped polygon washes, dry bristles, hatch groups, ceramic variants, three ornament families and deterministic adaptive timing. New work only.",
+    "grain": 0,
+    "safeTop": 150,
+    "safeBottom": 330,
+    "rules": "Full tile visible from frame one; real brush path reveal; no zoom; silent.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "painting",
+      "title": "Painting the windmill",
+      "caption": "",
+      "seconds": 45
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0,
+  "feedback": [],
+  "keywords": "Dutch windmill, polder, Delftware, Dutch Tile Stories, cobalt",
+  "approved": false,
+  "library": {
+    "group": "dutch-tile-stories",
+    "section": "productions",
+    "episode": 5,
+    "status": "review",
+    "techniques": [
+      "Anidoodle",
+      "Dutch Tile 1.1",
+      "Polygon washes",
+      "Dry brush",
+      "Progressive brush paths"
+    ],
+    "publication": {
+      "status": "draft",
+      "hook": "A Dutch windmill, painted one stroke at a time.",
+      "tiktok": "A blank ceramic tile becomes a traditional Dutch windmill. Look for its four lattice sails, tapered tower and the small details of the polder landscape. The cobalt brushwork builds slowly, from contours and washes to the final corner ornaments. An original digital illustration inspired by Delftware. Which Dutch subject should become the next tile?",
+      "instagram": "A traditional Dutch windmill in cobalt blue. An original Dutch Tile Stories painting."
+    }
+  }
+}

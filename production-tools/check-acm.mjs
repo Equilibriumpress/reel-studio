@@ -11,6 +11,7 @@ import {tmpdir} from 'node:os';
 const root=fileURLToPath(new URL('../',import.meta.url)),dir=join(root,'.anidoodle-generated'),report={scope:'Original validate, original caption rules and sampled native-host frames; not full motion gate or MP4 delivery',source:null,browser:null};
 const src=`
 import {masters,acmEvidence,miraRainPose,shopMix} from '../motion/acm-films';
+import {sourceQA as tileSourceQA} from '../production-tools/dutch-tile-qa';
 import {validate} from './engine/src/canvas-core/film';
 import {readingTime} from './engine/tools/textrules.mjs';
 import {mira} from './engine/src/canvas-core/characters/mira';
@@ -18,12 +19,14 @@ const films=masters.map(f=>({title:f.meta.title,width:f.meta.W,height:f.meta.H,f
 if(films.some(f=>f.errors.length||f.width!==1080||f.height!==1920||f.reading.status!=='PASS'))throw Error(JSON.stringify(films));
 let validPoses=0;const poseIssues=[];for(let f=0;f<1800;f+=15){try{mira.pose(miraRainPose(f));validPoses++}catch(e){poseIssues.push({frame:f,error:String(e)})}}
 let music;try{const m=shopMix(48000);music={frames:m.L.length,finite:m.L.every(Number.isFinite)&&m.R.every(Number.isFinite),lufs:m.lufs,dbtp:m.dbtp,ok:m.ok,cues:m.audibility.map(x=>({kind:x.kind,ok:x.ok,marginDb:x.marginDb})),harsh:m.harshness.map(x=>({kind:x.kind,ok:x.ok}))}}catch(e){music={error:String(e)}}
-export const result={films,validPoses,poseIssues,evidence:acmEvidence,music};
+export const result={films,validPoses,poseIssues,evidence:acmEvidence,music,dutchTile:tileSourceQA()};
 `;
 await writeFile(join(dir,'acm-check-source.ts'),src);await build({entryPoints:[join(dir,'acm-check-source.ts')],outfile:join(dir,'acm-check-source.mjs'),bundle:true,platform:'node',format:'esm',target:'node22',logLevel:'warning'});
 report.source=(await import(pathToFileURL(join(dir,'acm-check-source.mjs')).href)).result;console.log('ACM_SOURCE '+JSON.stringify(report.source));
 const entry=`
 import {masters} from '../motion/acm-films';
+import {browserQA as tileBrowserQA} from '../production-tools/dutch-tile-qa';
+(globalThis as any).runDutchTile=tileBrowserQA;
 import {nativeAnidoodle} from '../motion/anidoodle-native';
 import {createArtRenderer} from '../motion/anidoodle-workbench';
 import {film as printFilm,createPreview as printPreview} from '../films/printed-journeys-001-amsterdam-in-the-rain/film';
@@ -59,6 +62,6 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1
 child=spawn(chrome,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});const sleep=ms=>new Promise(r=>setTimeout(r,ms));let port;for(let i=0;i<100;i++){try{port=(await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0];break}catch{await sleep(100)}}if(!port)throw Error('Chrome did not start');const pages=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();const page=pages.find(p=>p.type==='page');socket=new WebSocket(page.webSocketDebuggerUrl);await new Promise((ok,no)=>{socket.onopen=ok;socket.onerror=no});let id=0;const calls=new Map();socket.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&calls.has(m.id)){const {ok,no,timer}=calls.get(m.id);calls.delete(m.id);clearTimeout(timer);m.error?no(Error(JSON.stringify(m.error))):ok(m.result)}};
 const call=(method,params={},timeout=15000)=>new Promise((ok,no)=>{const n=++id,timer=setTimeout(()=>{calls.delete(n);no(Error('CDP timeout '+method))},timeout);calls.set(n,{ok,no,timer});socket.send(JSON.stringify({id:n,method,params}))});
 await call('Page.navigate',{url});let loaded=false;for(let i=0;i<100;i++){try{const v=await call('Runtime.evaluate',{expression:'typeof globalThis.runACM === "function"',returnByValue:true});if(v.result?.value){loaded=true;break}}catch{}await sleep(100)}if(!loaded)throw Error('Browser bundle failed to initialise');
-const result=await call('Runtime.evaluate',{expression:'globalThis.runACM()',awaitPromise:true,returnByValue:true},180000);if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));report.browser={status:'sampled',chrome:execFileSync(chrome,['--version'],{encoding:'utf8'}).trim(),width:270,height:480,films:result.result.value};const perf=await call('Runtime.evaluate',{expression:'globalThis.runProductionPreview()',awaitPromise:true,returnByValue:true},180000);if(perf.exceptionDetails)throw Error(JSON.stringify(perf.exceptionDetails));report.browser.productionPreview={width:360,height:640,scope:'Sampled same-source frames with readback, not continuous playback or iPad',films:perf.result.value};console.log('PRODUCTION_PREVIEW '+JSON.stringify(report.browser.productionPreview));
+const result=await call('Runtime.evaluate',{expression:'globalThis.runACM()',awaitPromise:true,returnByValue:true},180000);if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));report.browser={status:'sampled',chrome:execFileSync(chrome,['--version'],{encoding:'utf8'}).trim(),width:270,height:480,films:result.result.value};const perf=await call('Runtime.evaluate',{expression:'globalThis.runProductionPreview()',awaitPromise:true,returnByValue:true},180000);if(perf.exceptionDetails)throw Error(JSON.stringify(perf.exceptionDetails));report.browser.productionPreview={width:360,height:640,scope:'Sampled same-source frames with readback, not continuous playback or iPad',films:perf.result.value};console.log('PRODUCTION_PREVIEW '+JSON.stringify(report.browser.productionPreview));const tile=await call('Runtime.evaluate',{expression:'globalThis.runDutchTile()',returnByValue:true},180000);if(tile.exceptionDetails)throw Error(JSON.stringify(tile.exceptionDetails));report.browser.dutchTile=tile.result.value;console.log('DUTCH_TILE '+JSON.stringify(report.browser.dutchTile));
 }catch(e){report.browser={status:'failed',error:String(e)}}finally{socket?.close();child?.kill('SIGTERM');if(server)await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true}).catch(()=>{})}}
 console.log('ACM_BROWSER '+JSON.stringify(report.browser));await mkdir(join(root,'public/licenses/anidoodle'),{recursive:true});await writeFile(join(root,'public/licenses/anidoodle/acm-validation.json'),JSON.stringify(report,null,2));

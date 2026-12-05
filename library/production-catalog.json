@@ -273,7 +273,8 @@
       "techniques": [
         "Anidoodle",
         "Dutch Tile 1.0",
-        "Progressive brush paths"
+        "Progressive brush paths",
+        "Dutch Tile 1.1"
       ],
       "profile": {
         "duration": 45,
@@ -287,7 +288,7 @@
         "publication": "Name the real place and historical feature where applicable; distinguish original motifs and interpretive townscapes from documentary views. Identify the work as an original digital Delftware-inspired illustration.",
         "rights": "Original code-drawn art, no AI images, reference photos not embedded, browser MP4."
       },
-      "profileNote": "45 seconds for new landmark episodes by default; the three original 36-second style proofs are included unchanged as episodes 2–4. Style and films remain review drafts."
+      "profileNote": "45 seconds for new episodes. Dutch Tile 1.1 is the default for new work; four existing 1.0 films remain unchanged. Version 1.1 proof is episode 5; review drafts."
     }
   ],
   "projects": {

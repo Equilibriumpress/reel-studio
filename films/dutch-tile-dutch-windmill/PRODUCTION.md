@@ -1,0 +1,2 @@
+# Review draft
+First independent 1.1 proof: original generic windmill, not a particular monument. Test recognition of tower, cap, common hub and four lattice sails; confirm painterly appearance and no brush spill. Source geometry, new factory and existing native host. Reference photo comparison, artistic review, full playback and MP4/iPad acceptance remain pending. No AI or external image assets. No score requested.
