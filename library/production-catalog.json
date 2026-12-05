@@ -264,24 +264,11 @@
       "profileNote": "Series format proposed and executed for episode 001; visual approval pending."
     },
     {
-      "id": "dutch-tile-lab",
-      "name": "Dutch Tile · Custom Style Lab",
-      "section": "lab",
-      "description": "Three native portrait proofs for the custom ceramic medium. Original mark-by-mark drawing films.",
-      "kind": "collection",
-      "reference": "dt-lab-01-canal-houses",
-      "techniques": [
-        "Anidoodle",
-        "Dutch Tile 1.0",
-        "Progressive brush paths"
-      ]
-    },
-    {
       "id": "dutch-tile-stories",
       "name": "Dutch Tile Stories",
       "section": "productions",
       "kind": "series",
-      "description": "Recognisable Dutch landmarks and everyday heritage, painted slowly in cobalt on ivory ceramic.",
+      "description": "Recognisable Dutch landmarks, everyday heritage, maritime and botanical motifs, painted slowly in cobalt on ivory ceramic.",
       "reference": "dutch-tile-dom-tower-utrecht",
       "techniques": [
         "Anidoodle",
@@ -293,14 +280,14 @@
         "format": "1080x1920",
         "fps": 30,
         "language": "en",
-        "story": "One landmark per tile, from bare ceramic through contour, pigment washes, detail and corner ornaments to a finished hold. No scene cuts.",
+        "story": "One focal landmark or traditional motif per tile, from bare ceramic through contour, pigment washes, detail and corner ornaments to a finished hold. No scene cuts.",
         "typography": "No titles or text on the ceramic. Stable complete square tile.",
         "audio": "Silent unless original sound is explicitly approved.",
         "thumbnail": "Finished ceramic illustration.",
-        "publication": "Name the real place and historical feature. Identify the work as an original digital Delftware-inspired illustration.",
+        "publication": "Name the real place and historical feature where applicable; distinguish original motifs and interpretive townscapes from documentary views. Identify the work as an original digital Delftware-inspired illustration.",
         "rights": "Original code-drawn art, no AI images, reference photos not embedded, browser MP4."
       },
-      "profileNote": "Initial series profile for review."
+      "profileNote": "45 seconds for new landmark episodes by default; the three original 36-second style proofs are included unchanged as episodes 2–4. Style and films remain review drafts."
     }
   ],
   "projects": {

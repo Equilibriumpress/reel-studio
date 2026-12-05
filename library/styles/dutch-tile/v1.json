@@ -132,12 +132,14 @@
   "examples": [
     "dt-lab-01-canal-houses",
     "dt-lab-02-sailing-ship",
-    "dt-lab-03-garden-bird"
+    "dt-lab-03-garden-bird",
+    "dutch-tile-dom-tower-utrecht"
   ],
   "approved": [],
   "rejected": [],
   "description": "Original custom Anidoodle-compatible medium: cobalt brush paths, pigment washes, ivory glaze and corner ornaments. Stable full-tile composition.",
   "referenceProjects": [
+    "dutch-tile-dom-tower-utrecht",
     "dt-lab-01-canal-houses",
     "dt-lab-02-sailing-ship",
     "dt-lab-03-garden-bird"

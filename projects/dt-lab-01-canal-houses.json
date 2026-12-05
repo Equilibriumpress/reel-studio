@@ -1,7 +1,7 @@
 {
   "id": "dt-lab-01-canal-houses",
   "renderer": "custom",
-  "series": "Dutch Tile · Custom Style Lab",
+  "series": "Dutch Tile Stories",
   "revision": "1.0",
   "thumbnailTime": 35,
   "title": "Dutch Tile · Canal Houses",
@@ -37,13 +37,14 @@
   "keywords": "Delftware, Dutch tile, cobalt, ceramic, original drawing",
   "approved": false,
   "library": {
-    "group": "dutch-tile-lab",
-    "section": "lab",
+    "group": "dutch-tile-stories",
+    "section": "productions",
     "status": "review",
     "techniques": [
       "Anidoodle",
       "Dutch Tile 1.0",
       "Progressive brush paths"
-    ]
+    ],
+    "episode": 2
   }
 }
