@@ -1,0 +1,4 @@
+// Interactive map preview waits for a painted frame, not for all tile requests to finish.
+// Export/encoded preview still uses each renderer's original strict idle gate.
+type RenderMap={on:(name:any,fn:any)=>unknown,off:(name:any,fn:any)=>unknown,triggerRepaint:()=>unknown}
+export function nextMapPaint(map:RenderMap,signal?:AbortSignal){return new Promise<void>((ok,no)=>{let done=false;const finish=(error?:unknown)=>{if(done)return;done=true;clearTimeout(timer);map.off('render',paint);signal?.removeEventListener('abort',abort);error?no(error):ok()};const paint=()=>finish(),abort=()=>finish(new DOMException('Cancelled','AbortError'));const timer=setTimeout(()=>finish(),250);map.on('render',paint);signal?.addEventListener('abort',abort,{once:true});if(signal?.aborted)abort();else map.triggerRepaint()})}

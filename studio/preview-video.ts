@@ -4,7 +4,7 @@ import {PreviewSession,disposeFrame,type Quality} from './preview-session'
 import {duration,type Project} from './model'
 export async function makePreview(p:Project,audio:AudioBuffer|null,quality:Quality,signal:AbortSignal,progress:(v:number)=>void){
  if(typeof VideoEncoder==='undefined')throw Error('This browser does not support encoded previews; use the live player.')
- const session=new PreviewSession(p,quality,false),{width,height}=session
+ const session=new PreviewSession(p,quality,false,true),{width,height}=session
  const cfg={codec:'avc1.42002a',width,height,bitrate:width<=360?1000000:width<=540?1800000:2600000,framerate:30,avc:{format:'avc' as const}}
  if(!(await VideoEncoder.isConfigSupported(cfg)).supported)throw Error('Preview H.264 unavailable.')
  const AC=(globalThis as any).AudioEncoder,AD=(globalThis as any).AudioData,acfg={codec:'mp4a.40.2',sampleRate:48000,numberOfChannels:2,bitrate:128000}

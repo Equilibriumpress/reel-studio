@@ -1,5 +1,5 @@
 // OpenMotion-inspired direct canvas preview. One RAF, one in-flight draw, no bitmap copies.
-import type {Project} from './model'
+import {at,type Project} from './model'
 import {preload,renderAsync} from './render'
 import {enqueueFilm,releaseFilm} from './film'
 import {previewSize,type Quality} from './preview-session'
@@ -25,6 +25,9 @@ export class DirectPlayback implements Player{
  private reportAt=0
  private uiAt=0
  private skipped=0
+ private timings:number[]=[]
+ private worst=0
+ private worstScene=''
  private interval=1000/30
  constructor(private project:Project,private canvas:HTMLCanvasElement,private count:number,private audio:AudioBuffer|null,private quality:Quality,private safe:boolean,private onTime:(t:number)=>void,private onState:(s:State)=>void,private onStats:(s:PlaybackStats)=>void,private onError:(e:unknown)=>void){this.width=previewSize(quality,project)}
  prepare(){const job=preload(this.project);this.tail=job;return job}
@@ -32,12 +35,12 @@ export class DirectPlayback implements Player{
  private startAudio(t:number){this.stopAudio();if(this.audio&&this.context&&t<this.audio.duration){const n=this.context.createBufferSource();n.buffer=this.audio;n.connect(this.context.destination);n.start(0,t);this.node=n}}
  private resize(){const h=this.width*16/9;if(this.canvas.width!==this.width||this.canvas.height!==h){this.canvas.width=this.width;this.canvas.height=h;this.lastFrame=-1}}
  private paint(n:number,g:number,force=false):Promise<boolean>{
-  const job=this.tail.catch(()=>{}).then(async()=>{if(this.closed||g!==this.generation)return false;n=Math.max(0,Math.min(this.count-1,n));this.resize();if(!force&&this.lastFrame===n)return true;const ac=new AbortController();this.abort=ac;const start=performance.now();try{await renderAsync(this.canvas,this.project,n/30,this.safe,'preview',ac.signal,this.width/1080);if(this.closed||g!==this.generation)return false;const ms=performance.now()-start;this.cost=this.samples?this.cost*.88+ms*.12:ms;this.samples++;if(this.playing&&this.lastFrame>=0&&n>this.lastFrame+1)this.skipped+=n-this.lastFrame-1;this.lastFrame=n;this.shown=n/30;this.painted++;return true}finally{if(this.abort===ac)this.abort=undefined}});this.tail=job;return job
+  const job=this.tail.catch(()=>{}).then(async()=>{if(this.closed||g!==this.generation)return false;n=Math.max(0,Math.min(this.count-1,n));this.resize();if(!force&&this.lastFrame===n)return true;const ac=new AbortController();this.abort=ac;const start=performance.now();try{await renderAsync(this.canvas,this.project,n/30,this.safe,'preview',ac.signal,this.width/1080);if(this.closed||g!==this.generation)return false;const ms=performance.now()-start;this.cost=this.samples?this.cost*.88+ms*.12:ms;this.samples++;this.timings.push(ms);if(this.timings.length>120)this.timings.shift();if(ms>this.worst){this.worst=ms;this.worstScene=at(this.project,n/30).scene.title}if(this.playing&&this.lastFrame>=0&&n>this.lastFrame+1)this.skipped+=n-this.lastFrame-1;this.lastFrame=n;this.shown=n/30;this.painted++;return true}finally{if(this.abort===ac)this.abort=undefined}});this.tail=job;return job
  }
- private report(now:number,force=false){if(!force&&now-this.reportAt<750)return;const fps=this.reportAt?Math.round(this.painted*1000/Math.max(1,now-this.reportAt)):0;this.onStats({backend:'Direct canvas',width:this.width,renderMs:Math.round(this.cost),fps,buffer:0,underruns:0,skipped:this.skipped});this.reportAt=now;this.painted=0}
+ private report(now:number,force=false){if(!force&&now-this.reportAt<750)return;const fps=this.reportAt?Math.round(this.painted*1000/Math.max(1,now-this.reportAt)):0;this.onStats({backend:'Direct canvas',width:this.width,renderMs:Math.round(this.cost),fps,buffer:0,underruns:0,skipped:this.skipped,p95:Math.round([...this.timings].sort((a,b)=>a-b)[Math.max(0,Math.ceil(this.timings.length*.95)-1)]||0),worstMs:Math.round(this.worst),worstScene:this.worstScene});this.reportAt=now;this.painted=0}
  async seek(t:number){this.pause();const g=++this.generation;const n=Math.max(0,Math.min(this.count-1,Math.floor(t*30+1e-6)));this.onTime(n/30);try{const ok=await this.paint(n,g);if(!ok)return false;this.onTime(this.shown);this.report(performance.now(),true);return true}catch(e){if(g===this.generation&&!this.closed)this.fail(e);return false}}
  private fail(e:unknown){this.pause();this.lastFrame=-1;this.canvas.width=this.canvas.width;this.onError(e)}
- async play(t:number){if(this.closed||this.playing)return;const g=++this.generation;this.abort?.abort();this.playing=true;this.skipped=0;this.painted=0;this.reportAt=performance.now();this.uiAt=0;this.interval=1000/30;this.onState('playing');let cursor=Math.max(0,Math.min(this.count-1,Math.floor(t*30+1e-6)))/30,last=performance.now(),anchor=0,offset=cursor,lastPaint=0,low=false;
+ async play(t:number){if(this.closed||this.playing)return;const g=++this.generation;this.abort?.abort();this.playing=true;this.skipped=0;this.painted=0;this.timings=[];this.worst=0;this.worstScene='';this.reportAt=performance.now();this.uiAt=0;this.interval=1000/30;this.onState('playing');let cursor=Math.max(0,Math.min(this.count-1,Math.floor(t*30+1e-6)))/30,last=performance.now(),anchor=0,offset=cursor,lastPaint=0,low=false;
   try{if(this.audio){this.context??=new AudioContext();await this.context.resume();if(g!==this.generation||!this.playing)return;this.startAudio(cursor);anchor=this.context.currentTime}last=performance.now();
   const tick=async(now:number)=>{if(!this.playing||g!==this.generation)return;if(now-lastPaint<this.interval-1){this.raf=requestAnimationFrame(tick);return}
    const dt=Math.max(0,Math.min(.25,(now-last)/1000));last=now;lastPaint=now;
