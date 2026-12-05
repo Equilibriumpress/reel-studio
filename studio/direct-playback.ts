@@ -1,7 +1,7 @@
 // OpenMotion-inspired direct canvas preview. One RAF, one in-flight draw, no bitmap copies.
 import {at,type Project} from './model'
 import {preload,renderAsync} from './render'
-import {enqueueFilm,releaseFilm,filmFor,loadFilm,type NativePreview} from './film'
+import {enqueueFilm,releaseFilm,filmFor,loadFilm,prepareFilm,type NativePreview} from './film'
 import {previewSize,type Quality} from './preview-session'
 import type {PlaybackStats} from './buffered-playback'
 export interface Player {seek(t:number):Promise<boolean>;play(t:number):Promise<void>;pause():void;close():Promise<void>}
@@ -32,7 +32,7 @@ export class DirectPlayback implements Player{
  private worstScene=''
  private interval=1000/30
  constructor(private project:Project,private canvas:HTMLCanvasElement,private count:number,private audio:AudioBuffer|null,private quality:Quality,private safe:boolean,private onTime:(t:number)=>void,private onState:(s:State)=>void,private onStats:(s:PlaybackStats)=>void,private onError:(e:unknown)=>void){this.width=previewSize(quality,project)}
- prepare(){const job=(async()=>{await loadFilm(this.project);if(!filmFor(this.project)?.createPreview)await preload(this.project)})();this.tail=job;return job}
+ prepare(){const job=(async()=>{await loadFilm(this.project);if(filmFor(this.project)?.createPreview)await enqueueFilm(this.project,()=>prepareFilm(this.project));else await preload(this.project)})();this.tail=job;return job}
  private stopAudio(){try{this.node?.stop()}catch{}this.node=undefined}
  private startAudio(t:number){this.stopAudio();if(this.audio&&this.context&&t<this.audio.duration){const n=this.context.createBufferSource();n.buffer=this.audio;n.connect(this.context.destination);n.start(0,t);this.node=n}}
  private resize(){const factory=filmFor(this.project)?.createPreview;if(factory){if(!this.native||this.nativeWidth!==this.width){this.native?.release();this.native=factory(this.canvas,this.width/1080);this.nativeWidth=this.width;this.lastFrame=-1}return}const h=this.width*16/9;if(this.canvas.width!==this.width||this.canvas.height!==h){this.canvas.width=this.width;this.canvas.height=h;this.lastFrame=-1}}
