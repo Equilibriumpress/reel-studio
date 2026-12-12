@@ -292,10 +292,16 @@
     },
     {
       "id": "cinema-bridge-lab",
-      "title": "Cinema Technique Bridge",
       "section": "lab",
       "kind": "collection",
-      "reference": "cinema-bridge-neural-signals"
+      "reference": "cinema-bridge-neural-signals",
+      "name": "Cinema Technique Bridge",
+      "description": "Portable Cinema primitives adapted to the native ReelCraft portrait renderer.",
+      "techniques": [
+        "Scientific Cinema",
+        "Swiss Motion",
+        "Editorial Transitions"
+      ]
     }
   ],
   "projects": {
