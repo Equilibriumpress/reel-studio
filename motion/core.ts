@@ -1,9 +1,10 @@
+import {ss as cinemaSmoothStep} from './cinema-bridge/motion-core.js'
 export type C=CanvasRenderingContext2D
 export type Point=[number,number]
 export const clamp=(n:number)=>Math.max(0,Math.min(1,n))
 export const lerp=(a:number,b:number,t:number)=>a+(b-a)*t
 export const out=(t:number)=>1-Math.pow(1-clamp(t),3)
-export const smooth=(t:number)=>{t=clamp(t);return t*t*(3-2*t)}
+export const smooth=(t:number)=>cinemaSmoothStep(t)
 export const ramp=(t:number,start:number,d:number)=>clamp((t-start)/Math.max(.0001,d))
 export const seeded=(s:number)=>{const a=Math.sin(s*127.1+311.7)*43758.5453;return a-Math.floor(a)}
 export function surface(w:number,h:number,draw?:(c:C)=>void){const v=document.createElement('canvas');v.width=w;v.height=h;draw?.(v.getContext('2d')!);return v}

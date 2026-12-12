@@ -289,6 +289,13 @@
         "rights": "Original code-drawn art, no AI images, reference photos not embedded, browser MP4."
       },
       "profileNote": "45 seconds for new episodes. Dutch Tile 1.1 is the default for new work; four existing 1.0 films remain unchanged. Version 1.1 proof is episode 5; review drafts."
+    },
+    {
+      "id": "cinema-bridge-lab",
+      "title": "Cinema Technique Bridge",
+      "section": "lab",
+      "kind": "collection",
+      "reference": "cinema-bridge-neural-signals"
     }
   ],
   "projects": {
@@ -692,6 +699,9 @@
     },
     "reelcraft-ui-002": {
       "group": "legacy"
+    },
+    "cinema-bridge-neural-signals": {
+      "group": "cinema-bridge-lab"
     }
   }
 }

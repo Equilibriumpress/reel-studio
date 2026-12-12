@@ -40,3 +40,6 @@ Actual frames and export remain separate acceptance checks.
 
 ## Anidoodle
 Original pinned upstream Git submodule, unchanged source. prepare-anidoodle.mjs stages the engine and mechanical example in .anidoodle-generated; anidoodle-adapter.ts hosts the original frame runtime, anidoodle-gallery.ts maps all 32 original drawing films, and anidoodle-score.ts composes an original score with original DSP/SFX. Original portrait-safe inset keeps the original art aspect ratio. No replacement drawing engine.
+
+## Cinema Technique Bridge 1.0
+See cinema-bridge/README.md. Four pinned portable source modules; the Neural Signals lab demonstrates opt-in native portrait composition. Do not copy entire Cinema renderers or infer export approval from source identity.
