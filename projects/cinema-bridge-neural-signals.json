@@ -1,0 +1,57 @@
+{
+  "id": "cinema-bridge-neural-signals",
+  "renderer": "custom",
+  "series": "Cinema Technique Bridge",
+  "revision": "1.0",
+  "thumbnailTime": 10,
+  "title": "Neural Signals · Cinema Bridge",
+  "brief": "Portrait adaptation of Cinema's illustrative summation model. Technical lab, not measured neural data.",
+  "rights": "rights-cleared",
+  "style": {
+    "id": "cinema-bridge-neural",
+    "name": "Scientific Cinema",
+    "version": 1,
+    "bg": "#081821",
+    "ink": "#e9efea",
+    "accent": "#75d9ce",
+    "description": "Conceptual input integration and threshold trace",
+    "grain": 0,
+    "safeTop": 220,
+    "safeBottom": 450,
+    "rules": "Original portrait composition; shared numerical model, no measured data; review before release.",
+    "history": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "One input",
+      "caption": "",
+      "seconds": 6
+    },
+    {
+      "id": "s2",
+      "title": "Two inputs",
+      "caption": "",
+      "seconds": 6
+    },
+    {
+      "id": "s3",
+      "title": "With inhibition",
+      "caption": "",
+      "seconds": 6
+    },
+    {
+      "id": "s4",
+      "title": "Repeated input",
+      "caption": "",
+      "seconds": 6
+    }
+  ],
+  "assets": [],
+  "voiceGain": 1,
+  "musicGain": 0.18,
+  "feedback": [],
+  "description": "Four illustrative synaptic conditions, shared Cinema model, original sound.",
+  "keywords": "neuroscience, neural signals, technique bridge",
+  "approved": false
+}
