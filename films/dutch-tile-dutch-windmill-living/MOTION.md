@@ -1,0 +1,1 @@
+42s paint, 3s still, 10s moving pigment. Static glaze. Rotor pivot 400,308.
