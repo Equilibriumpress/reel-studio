@@ -1,0 +1,11 @@
+{
+  "artwork": "Original schematic windmill and polder motif; no named landmark or external pixels",
+  "assets": [],
+  "references": [],
+  "referenceComparison": "pending; generic motif, not a surveyed real object",
+  "upstream": {
+    "repository": "https://github.com/alexgreensh/anidoodle",
+    "revision": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+    "license": "Apache-2.0"
+  }
+}

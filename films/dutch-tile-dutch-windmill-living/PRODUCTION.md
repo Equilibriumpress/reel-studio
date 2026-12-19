@@ -1,0 +1,1 @@
+Episode 5 revision. Original procedural art. Review seek, hub alignment, landscape motion and MP4 before approval. Full redraw in finale, timing unmeasured.
