@@ -10,7 +10,8 @@ async function worker(){while(queue.length){
  try{
  const results=await (await get('https://images-api.nasa.gov/search?media_type=image&q='+encodeURIComponent(terms[i]))).json()
  const items=results.collection.items
- const candidates=items.filter(x=>{const d=x.data[0];return !/copyright|all rights reserved|Getty|Alamy|AFP|Reuters/i.test([d.description,d.photographer].join(' '))&&/NASA|JPL|GSFC|JSC|KSC|ARC|HQ/i.test(d.center+' '+d.photographer+' '+d.description)})
+ const candidates=items.filter(x=>{const d=x.data[0];const match={4:/apollo 11.*(lift|launch)|saturn v.*apollo 11/i,9:/earthrise/i,10:/aldrin/i,11:/blue marble|earth/i,18:/footprint|bootprint/i,19:/earth/i,20:/mars/i,23:/jupiter/i,24:/neptune/i,25:/saturn/i,26:/spiral galaxy/i}
+ return match[i].test(d.title+' '+d.description)&& !/copyright|all rights reserved|Getty|Alamy|AFP|Reuters/i.test([d.description,d.photographer].join(' '))&&/NASA|JPL|GSFC|JSC|KSC|ARC|HQ/i.test(d.center+' '+d.photographer+' '+d.description)})
  candidates.sort((a,b)=>Number(b.data[0].nasa_id===id)-Number(a.data[0].nasa_id===id))
  let saved=false
  for(const x of candidates.slice(0,3)){
