@@ -60,10 +60,19 @@ if __name__=='__main__':
     for p in [source,*paths]:
         if not p.is_file(): raise FileNotFoundError(p)
     dest.mkdir(parents=True,exist_ok=True)
-    src=rgb2lab(read(source))
+    plate=ImageOps.fit(ImageOps.exif_transpose(Image.open(source)).convert('RGB'),(1080,1920))
+    plate.save(dest/'plate.jpg',quality=95)
+    src=rgb2lab(np.asarray(plate.resize((360,640)),dtype=float).reshape(-1,3)/255)
+    from PIL import ImageFilter
+    y,x=np.ogrid[-1:1:1920j,-1:1:1080j]
+    vignette=1-.055*(x*x+y*y)
+    grain=np.random.default_rng(42).normal(0,1.15,(1920,1080))
     manifest={}
     for path in paths:
         lut=bake(src,rgb2lab(read(path)))
+        graded=plate.filter(ImageFilter.Color3DLUT(33,lut.ravel().tolist()))
+        pixels=np.asarray(graded)*vignette[:,:,None]+grain[:,:,None]
+        Image.fromarray(np.clip(pixels,0,255).astype('uint8')).save(dest/(path.stem+'.jpg'),quality=94)
         np.savetxt(dest/(path.stem+'.cube'),lut,fmt='%.7f',header='LUT_3D_SIZE 33',comments='')
         manifest[path.name]=hashlib.sha256(path.read_bytes()).hexdigest()
     manifest['source']=hashlib.sha256(source.read_bytes()).hexdigest()
