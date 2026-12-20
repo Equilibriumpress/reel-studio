@@ -21,7 +21,7 @@ async function still(){
  return a
  }finally{v.removeAttribute('src');v.load()}
 }
-function look(src:HTMLCanvasElement,i:number){
+async function look(src:HTMLCanvasElement,i:number){
  const a=surface(),c=a.getContext('2d')!
  const table=['LUT_3D_SIZE 3']
  for(let b=0;b<3;b++)for(let g=0;g<3;g++)for(let r=0;r<3;r++){
@@ -31,7 +31,7 @@ function look(src:HTMLCanvasElement,i:number){
  const lut=parseCube(table.join('\n'))
  c.drawImage(src,0,0)
  const data=c.getImageData(0,0,900,900)
- for(let y=0;y<900;y+=30)applyCube(new ImageData(data.data.subarray(y*3600,(y+30)*3600),900,30),lut)
+ for(let y=0;y<900;y+=30){if(y%120===0)await new Promise(r=>setTimeout(r,0));applyCube(new ImageData(data.data.subarray(y*3600,(y+30)*3600),900,30),lut)}
  c.putImageData(data,0,0);return a
 }
 export function make(id:string):FilmModule{
@@ -46,7 +46,7 @@ export function make(id:string):FilmModule{
  await map.prepare()
  }
  if(photo){img=await still();if(code.startsWith('1-'))paper=paperTexture('#f3e7d0',81)
- if(!code.startsWith('1-')||code==='1-1'){grades=[];for(let i=0;i<(['3-3','0-4'].includes(code)?3:1);i++){await new Promise(r=>setTimeout(r,0));grades.push(look(img,i))}}}
+ if(code!=='5-1'&&(!code.startsWith('1-')||code==='1-1')){grades=[];for(let i=0;i<(['3-3','0-4'].includes(code)?3:1);i++){await new Promise(r=>setTimeout(r,0));grades.push(await look(img,i))}}}
  },
  async beforeFrame(r){if(map)await map.frame(r.time,r)},
  release(){model?.dispose();model=undefined;map?.release();map=undefined;grades=[];img=undefined;paper=undefined},
@@ -74,7 +74,7 @@ export function make(id:string):FilmModule{
  stick(c,240+300*ramp(t/2),890,t,pose,cream,1.65);caption=pose
  }else if(img){
  const x=90,y=430
- if(code==='1-0'){cutout(c,img,125,510,830,830,t,-.055,41);markerCircle(c,530,900,240,190,Math.max(0,t-2));c.textAlign='left';typeOn(c,'Botanical study',150,1420,t-4,56);underline(c,150,1490,425,Math.max(0,t-5))}
+ if(code==='1-0'){cutout(c,img,125,510,830,830,t,-.055,41);markerCircle(c,530,900,240,190,Math.max(0,t-2));c.textAlign='left';typeOn(c,'Botanical study',150,1420,Math.max(0,t-4),56);underline(c,150,1490,425,Math.max(0,t-5))}
  else if(code==='1-1'){c.shadowBlur=32;c.shadowColor='#21202366';c.shadowOffsetY=16
  for(let j=0;j<3;j++){c.save();c.translate(540+(j+1)*16*Math.sin(t*.47),890);c.rotate((j-1)*.07);const n=435-j*76;c.fillStyle=cream;c.fillRect(-n-10,-n-10,2*n+20,2*n+20);c.shadowBlur=0;c.drawImage(j===1?grades[0]:img,450-n,450-n,n*2,n*2,-n,-n,n*2,n*2);c.restore()}c.shadowColor='transparent';caption='Three independently moving planes'}
  else if(code==='1-2'){const z=900+180*ramp(u);c.save();c.beginPath();c.rect(x,y,900,900);c.clip();c.drawImage(img,x-(z-900)*.7,y-(z-900)*.35,z,z);c.restore();caption='Slow push · fixed crop'}
