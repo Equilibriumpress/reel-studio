@@ -1,7 +1,7 @@
 {
-  "id": "dutch-tile-1-1",
-  "name": "Dutch Tile",
-  "version": "1.1.0",
+  "id": "dutch-tile-1-2",
+  "name": "Dutch Tile 1.2 · Living Tiles",
+  "version": "1.2.0",
   "status": "draft",
   "client": "ReelCraft",
   "brand": "Delftware-inspired ceramic painting",
@@ -30,7 +30,7 @@
       "ornaments",
       "finished hold"
     ],
-    "default_s": 45
+    "default_s": 55
   },
   "script_voice": {
     "voice": "none",
@@ -121,7 +121,7 @@
     ]
   },
   "end_card": {
-    "rule": "Default three-second finished hold; explicit duration override"
+    "rule": "Four seconds still followed by thirteen seconds of motion."
   },
   "kit": [
     "motion/custom-styles/dutch-tile-v1.1/brushes.ts",
@@ -129,16 +129,20 @@
     "motion/custom-styles/dutch-tile-v1.1/materials.ts",
     "motion/custom-styles/dutch-tile-v1.1/timing.ts",
     "motion/custom-styles/dutch-tile-v1.1/engine.ts",
-    "motion/custom-styles/dutch-tile-v1.1/film.ts"
+    "motion/custom-styles/dutch-tile-v1.1/film.ts",
+    "motion/custom-styles/dutch-tile-v1.2/LivingLandscape.ts",
+    "motion/custom-styles/dutch-tile-v1.2/LivingObjects.ts",
+    "motion/custom-styles/dutch-tile-v1.2/PersistentPaintingState.ts",
+    "motion/custom-styles/dutch-tile-v1.2/TileSceneDirector.ts"
   ],
   "examples": [
-    "dutch-tile-dutch-windmill"
+    "dutch-tile-dutch-windmill-living"
   ],
   "approved": [],
   "rejected": [],
-  "description": "Generic subject factory, pressure-controlled brush geometry, clipped polygon washes, dry bristles, hatch groups, ceramic variants, three ornament families and deterministic adaptive timing. New work only.",
+  "description": "Six continuous painting scenes with rotating sails, drifting clouds, water and reeds.",
   "referenceProjects": [
-    "dutch-tile-dutch-windmill"
+    "dutch-tile-dutch-windmill-living"
   ],
   "style": {
     "bg": "#f0e9d8",

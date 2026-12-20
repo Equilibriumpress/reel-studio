@@ -4,7 +4,7 @@ import {probeRect,type Ctx,type Env,type Layer} from '../../.anidoodle-generated
 import {surface,glaze,SIZE,type Ceramic} from '../../motion/custom-styles/dutch-tile-v1.1/materials'
 import {paintMark,clamp} from '../../motion/custom-styles/dutch-tile-v1.1/brushes'
 import type {Plan} from '../../motion/custom-styles/dutch-tile-v1.1/timing'
-export const STYLE={id:'dutch-tile',version:'1.1.0',medium:'Cobalt pigment on glazed ivory ceramic'} as const
+export const STYLE={id:'dutch-tile',version:'1.2.0',medium:'Cobalt pigment on glazed ivory ceramic'} as const
 type Cache={base:Layer,work:Layer,done:number,plan:Plan,seed:number,ceramic:Ceramic,scale:number}
 const KEY='living-mill'
 function reset(s:Cache){const c=s.base.ctx;c.setTransform(s.scale,0,0,s.scale,0,0);c.clearRect(0,0,SIZE,SIZE);surface(c,s.seed,s.ceramic);s.done=0}

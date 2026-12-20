@@ -5,17 +5,17 @@
   "revision": "2.1",
   "thumbnailTime": 49,
   "title": "The Dutch Windmill · Living Tile",
-  "brief": "Original traditional Dutch tower mill in a polder landscape, with four lattice sails, cobalt washes and oxhead-inspired corners. A Dutch Tile 1.1 proof.",
+  "brief": "Six scenes from blank ceramic to a moving Dutch windmill and polder.",
   "description": "A traditional Dutch windmill takes shape in cobalt blue, from its masonry tower and lattice sails to the surrounding polder. Original digital Delftware-inspired illustration, not a depiction of a named mill. The painted sails turn, reeds sway and clouds drift in the final thirteen seconds.",
   "rights": "rights-cleared",
   "style": {
-    "id": "dutch-tile-1-1",
-    "name": "Dutch Tile",
-    "version": 1.1,
+    "id": "dutch-tile-1-2",
+    "name": "Dutch Tile 1.2 · Living Tiles",
+    "version": 1.2,
     "bg": "#f2ebda",
     "ink": "#153665",
     "accent": "#6588af",
-    "description": "Generic subject factory, pressure-controlled brush geometry, clipped polygon washes, dry bristles, hatch groups, ceramic variants, three ornament families and deterministic adaptive timing. New work only.",
+    "description": "Six continuous painting scenes with rotating sails, drifting clouds, water and reeds.",
     "grain": 0,
     "safeTop": 150,
     "safeBottom": 330,
@@ -69,21 +69,19 @@
   "library": {
     "group": "dutch-tile-stories",
     "section": "productions",
-    "episode": 5,
+    "episode": 6,
     "status": "review",
     "techniques": [
       "Anidoodle",
-      "Dutch Tile 1.1",
-      "Polygon washes",
-      "Dry brush",
-      "Progressive brush paths"
+      "Dutch Tile 1.2",
+      "Living Tile",
+      "Six scenes"
     ],
     "publication": {
       "status": "draft",
       "hook": "A Dutch windmill, painted one stroke at a time.",
       "tiktok": "A blank ceramic tile becomes a traditional Dutch windmill. Look for its four lattice sails, tapered tower and the small details of the polder landscape. The cobalt brushwork builds slowly, from contours and washes to the final corner ornaments. An original digital illustration inspired by Delftware. Which Dutch subject should become the next tile?",
       "instagram": "A traditional Dutch windmill in cobalt blue. An original Dutch Tile Stories painting."
-    },
-    "revisionOf": "dutch-tile-dutch-windmill"
+    }
   }
 }
