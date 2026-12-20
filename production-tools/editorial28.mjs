@@ -2,7 +2,7 @@ import {readFile,mkdir,writeFile} from 'node:fs/promises'
 const rows=JSON.parse(await readFile('studio/editorial28.json','utf8'))
 const dir='public/media/editorial28'
 await mkdir(dir,{recursive:true})
-const terms={4:'Apollo 11 launch Saturn V',9:'Earthrise Apollo 8',10:'Aldrin moon surface Apollo 11',11:'Blue Marble Apollo 17',19:'Apollo 11 footprint',20:'Earth Apollo 11',21:'Mars globe',24:'Jupiter Voyager',25:'Neptune Voyager',26:'Saturn rings',27:'spiral galaxy'}
+const terms={4:'Apollo 11 launch Saturn V',9:'Earthrise Apollo 8',10:'Aldrin moon surface Apollo 11',11:'Blue Marble Apollo 17',18:'Apollo 11 footprint',19:'Earth Apollo 11',20:'Mars globe',23:'Jupiter Voyager',24:'Neptune Voyager',25:'Saturn rings',26:'spiral galaxy'}
 const queue=rows.map((r,i)=>[i,r[4]]).filter(x=>x[1])
 const get=async url=>{const r=await fetch(url,{signal:AbortSignal.timeout(14000)});if(!r.ok)throw Error(r.status+' '+url);return r}
 async function worker(){while(queue.length){
