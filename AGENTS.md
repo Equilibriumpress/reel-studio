@@ -49,3 +49,7 @@ Production preview 4.3: export native asset-free source films through nativeAnid
 
 ## Dutch Tile 1.1
 For new Dutch Tile Stories films use browser-skills/dutch-tile/SKILL.md and motion/custom-styles/dutch-tile-v1.1/film.ts generic factory. Preserve all original 1.0 films and source. New version has its own style record and locks. No automatic migration or approval. Use real reference observations for named subjects and the existing publication QA, no new Actions.
+
+## Production Director 2.0
+For every new production read skills/producer/SKILL.md first, then skills/director/SKILL.md and skills/production/SKILL.md. Follow studio/director.tsx routing on the brief and read each relevant SKILL.md and required references before authoring. Respect browser constraints over external services. Read studio/director-memory/*.json for exact series matches. Only record explicit user decisions there, one file per series with {series,approved:string[],rejected:string[]}. Never infer approval.
+Write a shot plan before animation: frame ranges, intent, composition, camera, transition, sound, text safe area and asset rights. Apply approved cues through existing scene fields or custom film renderer, never silently retime audio. Read skills/qa-delivery/SKILL.md before delivery. Report actual applied skills with source paths, checks performed, missing checks and deviations separately from Director recommendations. Inspect rendered scene boundaries, clipping, overlap and motion and verify exported MP4 when available. Never mark untested checks passed.
