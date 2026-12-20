@@ -1,5 +1,7 @@
 import type {FilmModule,FilmFrame} from './film'
-import * as legacy from './original-film'
+import {phone} from '../motion/ui'
+import {showcase} from '../motion/showcase'
+import {particleField} from '../motion/reconstruction'
 import {createBreakdown,type Part} from '../motion/breakdown'
 import {graph,minimal,stick} from '../motion/animator'
 import {paperTexture,cutout,markerCircle,typeOn,underline} from '../motion/vox'
@@ -35,7 +37,8 @@ async function look(src:HTMLCanvasElement,i:number){
  c.putImageData(data,0,0);return a
 }
 export function make(id:string):FilmModule{
- const code=id.slice('original-lab-'.length),photo=['1-0','1-1','1-2','3-3','5-0','5-1','6-0','0-4'].includes(code)
+ const code=id.slice('original-lab-'.length),photo=['1-0','1-1','1-2','3-3','5-0','5-1','6-0','0-4','3-1','3-2','7-0'].includes(code)
+ let field:ReturnType<typeof particleField>|undefined,portrait:HTMLCanvasElement|undefined
  let model:ReturnType<typeof createBreakdown>|undefined,map:ReturnType<typeof createMapRoute>|undefined
  let img:HTMLCanvasElement|undefined,paper:ReturnType<typeof paperTexture>|undefined,grades:HTMLCanvasElement[]=[]
  return {
@@ -45,11 +48,20 @@ export function make(id:string):FilmModule{
  map=createMapRoute({from:{name:'Amsterdam',lon:4.9041,lat:52.3676},to:{name:'Lisbon',lon:-9.1393,lat:38.7223},route:greatCircle([4.9041,52.3676],[-9.1393,38.7223]),duration:duration(p),mode:'fly',style:'light',attribution:'© OpenStreetMap contributors · OpenFreeMap · OpenMapTiles',provenance:'City centres · great-circle illustration'})
  await map.prepare()
  }
- if(photo){img=await still();if(code.startsWith('1-'))paper=paperTexture('#f3e7d0',81)
- if(code!=='5-1'&&(!code.startsWith('1-')||code==='1-1')){grades=[];for(let i=0;i<(['3-3','0-4'].includes(code)?3:1);i++){await new Promise(r=>setTimeout(r,0));grades.push(await look(img,i))}}}
+ if(code==='3-0'){
+ portrait=surface();const q=portrait.getContext('2d')!
+ q.fillStyle=blue;q.fillRect(0,0,900,900)
+ for(const [x,y,r,f] of [[450,970,365,sea],[450,350,236,amber],[370,345,19,blue],[530,345,19,blue]] as const){q.beginPath();q.arc(x,y,r,0,Math.PI*2);q.fillStyle=f;q.fill()}
+ q.beginPath();q.arc(450,395,80,.2,2.94);q.strokeStyle=blue;q.lineWidth=12;q.stroke()
+ }
+ if(photo){img=await still();
+ if(code==='7-0'){const sprite=surface(22,22);sprite.getContext('2d')!.drawImage(img,432,432,22,22,0,0,22,22)
+ field=particleField({image:img,sprite,box:[90,420,900,900],pitch:12,density:.32,seed:27,release:[0,2],lifetime:[1.2,2.8],spriteMatte:'alpha'})}
+ if(code.startsWith('1-'))paper=paperTexture('#f3e7d0',81)
+ if(['0-4','3-3','1-1','6-0','5-0'].includes(code)){grades=[];for(let i=0;i<(['3-3','0-4'].includes(code)?3:1);i++){await new Promise(r=>setTimeout(r,0));grades.push(await look(img,i))}}}
  },
  async beforeFrame(r){if(map)await map.frame(r.time,r)},
- release(){model?.dispose();model=undefined;map?.release();map=undefined;grades=[];img=undefined;paper=undefined},
+ release(){field=undefined;portrait=undefined;model?.dispose();model=undefined;map?.release();map=undefined;grades=[];img=undefined;paper=undefined},
  draw(f:FilmFrame){
  const {ctx:c,time:t,project:p}=f,T=duration(p),u=t/T
  if(map){map.draw(c);return}
@@ -62,7 +74,14 @@ export function make(id:string):FilmModule{
  const ink=paper?blue:cream
  text(p.title,290,74,ink)
  let caption=''
- if(code==='2-0'){
+ if(code==='0-7'||code==='4-0'){
+ const edit=code==='0-7',done=u>.72
+ c.textAlign='left';phone(c,{title:edit?'Edit duration':'Choose a look',rows:(edit?['Duration','Frame rate','Size']:['Natural','Warm','Cool']).map((name,i)=>({name,value:edit?[Math.round(10+14*ramp((u-.22)*2))+' seconds','30 fps','1080 × 1920'][i]:i===Math.min(2,Math.floor(u*4))?'Selected':'Preview',selected:edit?i===0:i===Math.min(2,Math.floor(u*4))})),action:done?'Saved':'Apply',done},t);caption=done?'Change saved':'Preview the change'
+ }else if(code==='7-0'&&field){field.draw(c,4.7*(1-u));caption='Source-derived particles';text('MDN Flower · CC0',1580,26)}
+ else if(['3-0','3-1','3-2'].includes(code)){
+ const kinds=code==='3-0'?['digital-zoom','doodle-boil','sticky-text','before-after'] as const:code==='3-1'?['held-card','paper-cut','frame-break','depth-scatter'] as const:['orbit','green-screen','comment-cta','grade-ledger'] as const
+ c.textAlign='left';showcase(c,kinds[Math.min(3,Math.floor(u*4))],t%(T/4),(portrait||img)!);text(p.title,1510,44,blue);if(img)text('MDN Flower · CC0',1580,26,blue);return
+ }else if(code==='2-0'){
  if(!model){const parts:Part[]=['Crown','Shell','Rotor','Bearing','Base'].map((name,i)=>({name,shape:i===1||i===3?'ring':'cylinder',size:i===1||i===3?[1.23,.14,0]:[i===2?.86:1.46,.21,0],position:[0,(2-i)*.32,0],explode:[0,(2-i)*.94,0],color:[0xb2c6cb,0xeaab55,0x458694,0xeaab55,0x687a8b][i],metalness:.63,roughness:.27}));model=createBreakdown(parts,1000,1000)}
  model.draw(c,t,40,395,ramp((u-.12)/.28)-ramp((u-.72)/.25));caption=u<.3?'Assembly':u<.72?'Five component layers':'Reassembly'
  }else if(code==='2-1'){
@@ -88,7 +107,22 @@ export function make(id:string):FilmModule{
  phrase(c,words.map((text,i)=>({text,start:i*.5,end:i*.5+.5})),t%(words.length*.5),110,770,860,{size:168,highlight:amber});caption='One word per beat'
  }else if(code==='8-0'||code==='0-8'){
  for(let j=0;j<3;j++){let v=t*[.5,2,4][j];c.fillStyle=[amber,sea,cream][j];c.fillRect(120,590+j*220,120+700*Math.exp(-5*(v%1)),85)}caption='Downbeat · pulse · subdivision'
- }else{legacy.draw({...f,time:12*u});return}
+ }else if(code==='0-0'){
+ for(let j=0;j<36;j++){const v=ramp((u-.01*j)*2),x=540+360*Math.sin(j*13+t*.2),y=910+350*Math.cos(j*7+t*.2);c.fillStyle=[amber,cream,sea][j%3];c.beginPath();c.arc(x+(210+60*Math.floor(j/3)-x)*v,y+(660+240*(j%3)-y)*v,22,0,Math.PI*2);c.fill()}
+ caption=u<.45?'Which property connects them?':'Colour determines the row'
+ }else if(code==='0-1'){
+ const a=ramp(u*4)-ramp((u-.77)*4),x=175+730*ramp(u*1.6);const gradient=c.createLinearGradient(x-480,600,x+480,1100)
+ ;['#76462f','#be8250','#ffe2ab','#a16a38','#593625'].forEach((v,i)=>gradient.addColorStop(i/4,v))
+ c.fillStyle=gradient;c.fillRect(175,900-365*a,730,730*a);if(a>.98)text('FORM',930,110,blue);caption='Brushed bronze · light study'
+ }else if(code==='0-5'){
+ for(let j=0;j<9;j++){const offset=j===4?300*(1-ramp((u-.25)*2)):0;c.fillStyle=j===4?amber:sea;c.fillRect(145+90*j,850-offset,68,124)}
+ caption=u<.7?'Only one part moves':'Eight positions preserved'
+ }else if(code==='0-3'||code==='0-6'){
+ const data=[20,40,60,80,100]
+ if(code==='0-6'&&u>.5){for(let j=0;j<5;j++){c.fillStyle=sea;for(let i=0;i<data[j]/5;i++){c.beginPath();c.arc(240+j*150,1200-27*i*ramp((u-.5)*4),10,0,Math.PI*2);c.fill()}}}
+ else graph(c,data.map((value,i)=>({label:'ABCDE'[i],value})),t,[160,600,760,620],'bars',sea,cream)
+ caption=code==='0-6'?'20 · 40 · 60 · 80 · 100   /   each dot = 5':'All five bars start at zero'
+ }else throw Error('Unknown reference study '+code)
  if(caption)text(caption,1480,43,ink)
  }finally{c.restore()}
  },
