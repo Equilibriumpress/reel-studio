@@ -1,0 +1,2 @@
+import type {Ctx} from '../../../.anidoodle-generated/engine/src/canvas-core/core'
+export function rotor(a:Ctx,u:number,x:number,y:number,speed:number){a.translate(x,y);a.rotate(speed*u);a.translate(-x,-y)}

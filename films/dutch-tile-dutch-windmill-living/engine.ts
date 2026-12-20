@@ -1,3 +1,5 @@
+import {rotor} from '../../motion/custom-styles/dutch-tile-v1.2/LivingObjects'
+import {landscape} from '../../motion/custom-styles/dutch-tile-v1.2/LivingLandscape'
 import {probeRect,type Ctx,type Env,type Layer} from '../../../.anidoodle-generated/engine/src/canvas-core/core'
 import {surface,glaze,SIZE,type Ceramic} from '../../motion/custom-styles/dutch-tile-v1.1/materials'
 import {paintMark,clamp} from '../../motion/custom-styles/dutch-tile-v1.1/brushes'
@@ -15,14 +17,12 @@ export function renderTile(c:Ctx,e:Env,frame:number,plan:Plan,seed:number,cerami
  const live=frame>=1260
  if(live){
  reset(s)
- const t=Math.max(0,(frame-1350)/30),u=t<1?t*t/2:t-.5
+ const t=Math.max(0,(frame-1260)/30),u=t<1?t*t/2:t-.5
  for(const {mark} of ops){
  const k=(mark as any).motion,a=s.base.ctx
  a.save()
- if(k==='rotor'){a.translate(400,308);a.rotate(-u*.54);a.translate(-400,-308)}
- if(k==='sky')a.translate(u*3,0)
- if(k==='water')a.translate(3*Math.sin(u*2),Math.sin(u*3))
- if(k?.startsWith('reed')){const y=Number(k.slice(4)),v=.105*Math.sin(u*2.1);a.transform(1,0,v,1,-v*y,0)}
+ if(k==='rotor')rotor(a,u,400,308,-.54)
+ else landscape(a,k,u)
  paintMark(a,mark,1);a.restore()
  }
  s.done=ops.length

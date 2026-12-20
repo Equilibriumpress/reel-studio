@@ -2,11 +2,11 @@
   "id": "dutch-tile-dutch-windmill-living",
   "renderer": "custom",
   "series": "Dutch Tile Stories",
-  "revision": "2.0",
+  "revision": "2.1",
   "thumbnailTime": 49,
   "title": "The Dutch Windmill · Living Tile",
   "brief": "Original traditional Dutch tower mill in a polder landscape, with four lattice sails, cobalt washes and oxhead-inspired corners. A Dutch Tile 1.1 proof.",
-  "description": "A traditional Dutch windmill takes shape in cobalt blue, from its masonry tower and lattice sails to the surrounding polder. Original digital Delftware-inspired illustration, not a depiction of a named mill. The painted sails turn, reeds sway and clouds drift in the final ten seconds.",
+  "description": "A traditional Dutch windmill takes shape in cobalt blue, from its masonry tower and lattice sails to the surrounding polder. Original digital Delftware-inspired illustration, not a depiction of a named mill. The painted sails turn, reeds sway and clouds drift in the final thirteen seconds.",
   "rights": "rights-cleared",
   "style": {
     "id": "dutch-tile-1-1",
@@ -24,10 +24,40 @@
   },
   "scenes": [
     {
+      "title": "Blank Canvas",
+      "id": "blank",
+      "seconds": 3,
+      "caption": ""
+    },
+    {
+      "title": "The Drawing",
+      "id": "drawing",
+      "seconds": 10,
+      "caption": ""
+    },
+    {
+      "title": "The Painting",
       "id": "painting",
-      "title": "Painting the windmill",
-      "caption": "",
-      "seconds": 55
+      "seconds": 13,
+      "caption": ""
+    },
+    {
+      "title": "The Details",
+      "id": "details",
+      "seconds": 12,
+      "caption": ""
+    },
+    {
+      "title": "The Masterpiece",
+      "id": "finished",
+      "seconds": 4,
+      "caption": ""
+    },
+    {
+      "title": "The Living Tile",
+      "id": "living",
+      "seconds": 13,
+      "caption": ""
     }
   ],
   "assets": [],

@@ -1,1 +1,1 @@
-42s paint, 3s still, 10s moving pigment. Static glaze. Rotor pivot 400,308.
+Six shots in global frames: 0,90,390,780,1140,1260 through 1649. Fixed camera, shared paint state. 1.1 pigment with 1.2 direction.
