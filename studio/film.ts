@@ -1,3 +1,4 @@
+import {masters} from './masters'
 import {examples} from './original-examples'
 import type {Project,Scene} from './model'
 import {at} from './model'
@@ -6,6 +7,7 @@ export type FrameRequest={project:Project,scene:Scene,index:number,time:number,l
 export type NativePreview={canvas:HTMLCanvasElement,draw:(frame:number)=>HTMLCanvasElement,release:()=>void}
 export type FilmModule={createPreview?:(target:HTMLCanvasElement,scale:number)=>NativePreview,beforeFrame?:(request:FrameRequest)=>Promise<void>,release?:()=>void,draw:(frame:FilmFrame)=>void,prepare?:(project:Project)=>Promise<void>,audio?:(context:OfflineAudioContext,project:Project)=>void}
 const loaders=import.meta.glob<FilmModule>('../films/*/film.ts')
+for(const m of masters)loaders['../films/'+m.id+'/film.ts']=()=>import('./master-render')
 for(const study of examples)loaders['../films/'+study.id+'/film.ts']=async()=> (await import('./native-examples')).make(study.id)
 const modules=new Map<string,FilmModule>(),loading=new Map<string,Promise<FilmModule>>(),prepared=new Set<string>()
 const key=(p:Project)=>'../films/'+p.id+'/film.ts'
