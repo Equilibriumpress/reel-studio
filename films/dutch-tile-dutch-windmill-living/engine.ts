@@ -14,10 +14,10 @@ export function renderTile(c:Ctx,e:Env,frame:number,plan:Plan,seed:number,cerami
  let s=e.cache.get(KEY) as Cache|undefined
  if(!s||s.plan!==plan||s.seed!==seed||s.ceramic!==ceramic||s.base.canvas.width!==Math.max(1,Math.round(SIZE*e.scale))){if(s)dispose(s);s=make(e,plan,seed,ceramic);e.cache.set(KEY,s)}
  const {ops}=plan;let lo=0,hi=ops.length;while(lo<hi){const mid=(lo+hi)>>1;if(ops[mid].to<=frame)lo=mid+1;else hi=mid}const done=lo
- const live=frame>=1260
+ const live=frame>=1200
  if(live){
  reset(s)
- const t=Math.max(0,(frame-1260)/30),u=t<1?t*t/2:t-.5
+ const t=Math.max(0,(frame-1200)/30),u=t<1?t*t/2:t-.5
  for(const {mark} of ops){
  const k=(mark as any).motion,a=s.base.ctx
  a.save()
