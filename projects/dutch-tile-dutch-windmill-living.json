@@ -2,11 +2,11 @@
   "id": "dutch-tile-dutch-windmill-living",
   "renderer": "custom",
   "series": "Dutch Tile Stories",
-  "revision": "2.1",
+  "revision": "2.2",
   "thumbnailTime": 49,
   "title": "The Dutch Windmill · Living Tile",
   "brief": "Six scenes from blank ceramic to a moving Dutch windmill and polder.",
-  "description": "A traditional Dutch windmill takes shape in cobalt blue, from its masonry tower and lattice sails to the surrounding polder. Original digital Delftware-inspired illustration, not a depiction of a named mill. The painted sails turn, reeds sway and clouds drift in the final thirteen seconds.",
+  "description": "A traditional Dutch windmill takes shape in cobalt blue, from its masonry tower and lattice sails to the surrounding polder. Original digital Delftware-inspired illustration, not a depiction of a named mill. The painted sails turn, reeds sway and clouds drift in the final fifteen seconds.",
   "rights": "rights-cleared",
   "style": {
     "id": "dutch-tile-1-2",
@@ -26,7 +26,7 @@
     {
       "title": "Blank Canvas",
       "id": "blank",
-      "seconds": 3,
+      "seconds": 1,
       "caption": ""
     },
     {
@@ -56,7 +56,7 @@
     {
       "title": "The Living Tile",
       "id": "living",
-      "seconds": 13,
+      "seconds": 15,
       "caption": ""
     }
   ],

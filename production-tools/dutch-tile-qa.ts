@@ -1,3 +1,4 @@
+import {film as living} from '../films/dutch-tile-dutch-windmill-living/film'
 import {validate} from '../.anidoodle-generated/engine/src/canvas-core/film'
 import {design} from '../motion/custom-styles/dutch-tile-v1.1/brushes'
 import {makeTileFilm} from '../motion/custom-styles/dutch-tile-v1.1/film'
@@ -18,6 +19,20 @@ export function browserQA(){
  const same=(a:Uint8ClampedArray,b:Uint8ClampedArray)=>a.every((v,i)=>v===b[i]);const seq=[0,420,810,1259,1349,810,420,1349],samples=[];let first:Uint8ClampedArray|undefined,last:Uint8ClampedArray|undefined
  for(const f of seq){const a=sample(cached,f),b=sample(exact,f);if(!same(a.v,b.v))throw Error('Cache/redraw mismatch '+scale+' frame '+f);if(f===0)first=a.v;if(f===1349){if(last&&!same(last,a.v))throw Error('Seek repeat mismatch');last=a.v}samples.push({frame:f,cachedMs:a.ms,redrawMs:b.ms})}
  if(!first||!last||same(first,last)||!same(last,sample(cached,1260).v))throw Error('Reveal or final hold failed')
- out.push({scale,samples,exactParity:true,hold:true,seekRepeat:true})
+ const live=createArtRenderer(living,scale)
+ try{
+ if(living.shots.length!==6)throw Error('Missing living scenes')
+ const frame=(n:number)=>sample(live,n).v
+ const blank=frame(0)
+ for(const n of [390,780,1140,1200]){
+ const before=frame(n-1),after=frame(n)
+ let delta=0,ink=0
+ for(let i=0;i<after.length;i+=16){delta+=Math.abs(after[i]-before[i]);ink+=Math.abs(after[i]-blank[i])}
+ if(!ink||delta>ink*.15)throw Error('Living tile discontinuity '+n)
+ }
+ const still=frame(1140),end=frame(1649)
+ if(!same(still,frame(1199))||same(still,end)||!same(end,frame(1649)))throw Error('Living hold, motion or seek failed')
+ }finally{live.release()}
+ out.push({livingScenes:6,scale,samples,exactParity:true,hold:true,seekRepeat:true})
  }finally{cached.release();exact.release()}}return out
 }
