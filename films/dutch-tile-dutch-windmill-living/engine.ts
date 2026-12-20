@@ -1,6 +1,6 @@
 import {rotor} from '../../motion/custom-styles/dutch-tile-v1.2/LivingObjects'
 import {landscape} from '../../motion/custom-styles/dutch-tile-v1.2/LivingLandscape'
-import {probeRect,type Ctx,type Env,type Layer} from '../../../.anidoodle-generated/engine/src/canvas-core/core'
+import {probeRect,type Ctx,type Env,type Layer} from '../../.anidoodle-generated/engine/src/canvas-core/core'
 import {surface,glaze,SIZE,type Ceramic} from '../../motion/custom-styles/dutch-tile-v1.1/materials'
 import {paintMark,clamp} from '../../motion/custom-styles/dutch-tile-v1.1/brushes'
 import type {Plan} from '../../motion/custom-styles/dutch-tile-v1.1/timing'
