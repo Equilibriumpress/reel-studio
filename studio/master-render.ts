@@ -1,3 +1,19 @@
+import type {FrameRequest} from './film'
+const plates=new Map<string,HTMLImageElement>()
+const keyAt=(t:number)=>t>=24.5?'plate':String(1+Math.min(19,Math.floor(t<23?t*20/23:(t-23)*20/1.5))).padStart(2,'0')
+const sources=import.meta.glob('./orm-plates/*.jpg',{query:'?url',import:'default',eager:true}) as Record<string,string>
+export async function beforeFrame(r:FrameRequest){
+ if(r.project.id!=='orm-04'||!Object.keys(sources).length)return
+ const key=keyAt(r.time)
+ if(plates.has(key))return
+ const src=sources['./orm-plates/'+key+'.jpg']
+ if(!src)throw Error('Missing ORM-04 plate '+key)
+ const img=new Image();img.src=src;await img.decode()
+ if(r.signal?.aborted)return
+ if(plates.size>=3)plates.delete([...plates.keys()][0])
+ plates.set(key,img)
+}
+export function release(){plates.clear()}
 import type {FilmFrame} from './film'
 import type {Project} from './model'
 import {names} from './masters'
@@ -53,7 +69,9 @@ export function draw({ctx:c,project:p,scene,local,time}:FilmFrame){
  if(i===0&&k>=0){c.save();c.translate(0,455);c.scale(1.8,1.8);effect(scene.title);c.restore()}
  else{box(0,0,1080,1920,'#354861');face(540,969,1.32)}
  const recap=i===3&&time>=23&&time<24.5
- if(i===3&&(k>=0||recap)){const k=recap?Math.min(19,Math.floor((time-23)*20/1.5)):list.indexOf(scene.title);c.save();c.globalCompositeOperation=k===5||k===13?'color':'overlay';box(0,0,1080,1920,'hsl('+hues[k]+' '+(k===5||k===13?0:64)+'% '+(k===13?22:47)+'%)');c.restore();if(k===13)box(0,0,1080,1920,'#0005');if(!recap)txt(String(k+1).padStart(2,'0')+'   '+list[k],540,1540,64);else return}
+ const photo=i===3?plates.get(keyAt(time)):undefined
+ if(photo){c.drawImage(photo,0,0,1080,1920);if(recap)return;if(k>=0)txt(scene.title,540,1540,64)}
+ else if(i===3&&(k>=0||recap)){const k=recap?Math.min(19,Math.floor((time-23)*20/1.5)):list.indexOf(scene.title);c.save();c.globalCompositeOperation=k===5||k===13?'color':'overlay';box(0,0,1080,1920,'hsl('+hues[k]+' '+(k===5||k===13?0:64)+'% '+(k===13?22:47)+'%)');c.restore();if(k===13)box(0,0,1080,1920,'#0005');if(!recap)txt(String(k+1).padStart(2,'0')+'   '+list[k],540,1540,64);else return}
  if(k<0){
  if(time<2||i===3){box(50,1280,980,154,'#0e1726da',35);txt(scene.title,540,1377,54,gold,900);return}
  const f=Math.floor((time-[477,544,700][i]/30)*30+.001)
