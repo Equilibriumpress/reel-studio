@@ -103,10 +103,10 @@ export function make(id:string):FilmModule{
  else{const i=Math.min(3,Math.floor(u*4));const n=code==='0-4'?900+i*120:900;c.save();c.beginPath();c.rect(x,y,900,900);c.clip();c.drawImage([img,...grades][i],540-n/2,880-n/2,n,n);c.restore();caption=['Source','Warm','Cool','Monochrome'][i]}
  text(credit,1580,28,ink)
  }else if(code==='4-1'||code==='0-2'){
- c.textAlign='left';const words=(code==='4-1'?'Shape the pause before the final word':'One two three hold and repeat').split(' ')
+ c.textAlign='left';const words=(code==='4-1'?'Shape the pause before the final word':'One two three ').split(' ')
  phrase(c,words.map((text,i)=>({text,start:i*.5,end:i*.5+.5})),t%(words.length*.5),110,770,860,{size:168,highlight:amber});caption='One word per beat'
  }else if(code==='8-0'||code==='0-8'){
- for(let j=0;j<3;j++){let v=t*[.5,2,4][j];c.fillStyle=[amber,sea,cream][j];c.fillRect(120,590+j*220,120+700*Math.exp(-5*(v%1)),85)}caption='Downbeat · pulse · subdivision'
+ for(let j=0;j<3;j++){let v=t*[4,2,.5][j];c.fillStyle=[amber,sea,cream][j];c.fillRect(120,590+j*220,120+700*Math.exp(-5*(v%1)),85)}caption='Downbeat · pulse · subdivision'
  }else if(code==='0-0'){
  for(let j=0;j<36;j++){const v=ramp((u-.01*j)*2),x=540+360*Math.sin(j*13+t*.2),y=910+350*Math.cos(j*7+t*.2);c.fillStyle=[amber,cream,sea][j%3];c.beginPath();c.arc(x+(210+60*Math.floor(j/3)-x)*v,y+(660+240*(j%3)-y)*v,22,0,Math.PI*2);c.fill()}
  caption=u<.45?'Which property connects them?':'Colour determines the row'
@@ -126,6 +126,6 @@ export function make(id:string):FilmModule{
  if(caption)text(caption,1480,43,ink);narration(411)
  }finally{c.restore()}
  },
- audio(ctx,p){let start=0;for(const [i,s] of p.scenes.entries()){if(i)cue(ctx,ctx.destination,start,[220,294,392][i],.026,.35);start+=s.seconds}const beat=['8-0','0-8','0-2','4-1'].includes(code);for(let i=0;i<duration(p)*4;i++){const t=i/4;if(beat){if(i%8===0)cue(ctx,ctx.destination,t,98,.07,.35);if(i%2===0)cue(ctx,ctx.destination,t,330,.035,.15);if(code==='8-0'||code==='0-8')cue(ctx,ctx.destination,t,1250,.012,.05)}else if(i%12===0)cue(ctx,ctx.destination,t,165+Number(code[0])*15,.022,.28)}}
+ audio(ctx,p){let start=0;for(const [i,s] of p.scenes.entries()){if(i&&code!=='0-2')cue(ctx,ctx.destination,start,[220,294,392][i],.026,.35);start+=s.seconds}const beat=['8-0','0-8','0-2','4-1'].includes(code);for(let i=0;i<duration(p)*4;i++){const t=i/4;if(beat){if(code==='0-2'&&i%8>=6)continue;if(i%8===0)cue(ctx,ctx.destination,t,98,.07,.35);if(i%2===0)cue(ctx,ctx.destination,t,330,.035,.15);if(code==='8-0'||code==='0-8')cue(ctx,ctx.destination,t,1250,.012,.05)}else if(i%12===0)cue(ctx,ctx.destination,t,165+Number(code[0])*15,.022,.28)}}
  }
 }
